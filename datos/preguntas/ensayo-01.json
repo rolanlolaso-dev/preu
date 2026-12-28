@@ -1013,31 +1013,31 @@
    "unidad": "Chile durante el siglo XIX",
    "habilidad": "Pensamiento temporal y espacial",
    "fuentes": [],
-   "enunciado": "Entre 1830 y 1870 aumentaron las exportaciones chilenas de plata, cobre y trigo, estas últimas con destinos como California y Australia. ¿Cómo se insertó la economía chilena en el comercio mundial de ese período?",
+   "enunciado": "En septiembre de 1861 una delegación de artesanos pidió al nuevo Presidente un impuesto de 70 % a todas las manufacturas importadas. En esos años, los productos europeos llegaban en gran cantidad a los puertos chilenos. ¿Qué conflicto económico se expresa en esta petición?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "Como potencia financiera, dedicada a prestar capitales a Europa.",
+     "texto": "La disputa entre dueños de minas y obreros por el pago de salarios.",
      "correcta": false,
-     "explicacion": "Los capitales y préstamos venían principalmente del extranjero."
+     "explicacion": "La petición la hicieron artesanos y trataba sobre productos importados, no sobre salarios mineros."
     },
     {
      "letra": "B",
-     "texto": "Como exportadora de manufacturas, protegida de la competencia externa.",
+     "texto": "La rivalidad entre el Estado y la Iglesia por el cobro de los diezmos.",
      "correcta": false,
-     "explicacion": "Chile importaba manufacturas, sobre todo desde Europa."
+     "explicacion": "El impuesto pedido recaía sobre las importaciones. No tenía relación con la Iglesia."
     },
     {
      "letra": "C",
-     "texto": "Como exportadora de materias primas, dependiente de la demanda externa.",
+     "texto": "La tensión entre la apertura comercial y la defensa de la producción local.",
      "correcta": true,
-     "explicacion": "Chile vendía minerales y alimentos e importaba manufacturas. La apertura y el cierre de mercados como California mostraron cuánto dependía el país de factores externos."
+     "explicacion": "El comercio exterior abarataba los productos europeos. Los artesanos pedían protección porque competían con ellos."
     },
     {
      "letra": "D",
-     "texto": "Como economía cerrada, orientada solo al abastecimiento interno.",
+     "texto": "El rechazo de los exportadores de trigo a vender en mercados extranjeros.",
      "correcta": false,
-     "explicacion": "El auge descrito se basó en las ventas al exterior."
+     "explicacion": "Los exportadores se beneficiaban de vender afuera. Los artesanos pedían limitar las compras al extranjero."
     }
    ],
    "hitos": [
