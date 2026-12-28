@@ -26,7 +26,12 @@ Importa el repositorio en https://vercel.com/new, deja «Framework Preset» en �
 | Temas para profundizar | `procesos/datos-temas.js` |
 | Preguntas | `datos/preguntas/` |
 | Hitos de las líneas de tiempo | `lineas-de-tiempo/datos-chile.js` y `datos-universal.js` |
+| Población, moneda, salario, salud y economía de Chile | `lineas-de-tiempo/indicadores-chile.js` |
 | Enlaces a pruebas de DEMRE | `datos/pruebas-oficiales.json` |
+
+## Editar hitos
+
+Cada hito lleva sus fuentes en `fu`, una lista de `[nombre, enlace]`. Los libros van sin enlace. Si un dato no se pudo confirmar, se explica en `nc` y la página lo muestra. Después de editar, ejecuta `node herramientas/revisar-hitos.mjs`.
 
 ## Agregar preguntas
 
