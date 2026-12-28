@@ -47,7 +47,7 @@ function ficha(p) {
   main.innerHTML = `<section class="banda rosa cabeza"><div class="in">
     <p><a href="#">Todas las fichas</a></p>
     <h1>${esc(p.n)}</h1>
-    <dl class="datos">${p.m ? `<div><dt>Gobierno</dt><dd>${esc(mandatosLargos(p))}</dd></div><div><dt>Sector</dt><dd>${esc(p.pt)}</dd></div>` : `<div><dt>Quién fue</dt><dd>${esc(p.o)}</dd></div>`}<div><dt>Vida</dt><dd>${esc(p.v)}</dd></div></dl>
+    <dl class="datos">${p.m ? `<div><dt>Gobierno</dt><dd>${cita(`${mandatosLargos(p)}{1}`, p.s)}</dd></div><div><dt>Sector</dt><dd>${esc(p.pt)}</dd></div>` : `<div><dt>Quién fue</dt><dd>${esc(p.o)}</dd></div>`}<div><dt>Vida</dt><dd>${esc(p.v)}</dd></div></dl>
     <p class="entrada">${esc(p.r)}</p>
     ${vida ? '<p><a class="btn" href="#historia" data-ir="historia">Leer su historia</a></p>' : ''}
   </div></section>

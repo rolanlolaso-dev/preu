@@ -25,7 +25,7 @@ if (p) {
     </div>
   </div></section>
   ${temas.length ? `<section class="banda rosa" id="profundizar"><div class="in"><h2>Para profundizar</h2><p class="nota">Abre el tema que te interese. Cada párrafo indica de dónde sale.</p>
-    ${temas.map(t => `<details class="tema" id="${t.id}"><summary><b>${esc(t.t)}</b><span>${esc(t.b)}</span></summary><div class="relato">${t.l.map(x => `<p>${cita(x, t.fu, t.id)}</p>`).join('')}
+    ${temas.map(t => `<details class="ahonda" id="${t.id}"><summary><b>${esc(t.t)}</b><span>${esc(t.b)}</span></summary><div class="relato">${t.l.map(x => `<p>${cita(x, t.fu, t.id)}</p>`).join('')}
       ${t.g.length ? `<h3>Quiénes aparecen</h3>${enlacesPersonas(t.g.map(persona))}` : ''}<h3>Fuentes</h3>${fuentes(t.fu, t.id)}</div></details>`).join('')}</div></section>` : ''}
   <section class="banda"><div class="in"><div class="tres">
     <div><h2>Causas</h2>${lista(p.c)}</div><div><h2>Qué cambió</h2>${lista(p.k)}</div><div><h2>Qué siguió igual</h2>${lista(p.m)}</div>

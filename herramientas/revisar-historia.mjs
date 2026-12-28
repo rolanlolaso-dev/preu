@@ -10,8 +10,8 @@ const hitos = ids(CHILE.hitos), presidentes = ids(PRESIDENTES), personajes = ids
 const revisar = (de, lista, validos, que) => { for (const id of lista) if (!validos.has(id)) errores.push(`${de}: ${que} "${id}" no existe`); };
 const fuentes = (de, l) => { if (!l?.length) errores.push(`${de}: faltan fuentes`); for (const f of l || []) if (!f[0] || (f[1] && !f[1].startsWith('https://'))) errores.push(`${de}: fuente mal escrita`); };
 // Cada texto debe citar al menos una fuente de su lista, y cada fuente debe estar citada.
-const citas = (de, textos, l) => {
-  const usadas = new Set();
+const citas = (de, textos, l, citadas = []) => {
+  const usadas = new Set(citadas);
   for (const t of textos) {
     const marcas = [...t.matchAll(/\{(\d+(?:,\d+)*)\}/g)].flatMap(m => m[1].split(',').map(Number));
     if (!marcas.length || /[{}]/.test(t.replace(/\{\d+(?:,\d+)*\}/g, ''))) errores.push(`${de}: sin cita o mal escrita en «${t.slice(0, 60)}»`);
@@ -27,7 +27,7 @@ for (const x of [...PRESIDENTES, ...PERSONAJES]) {
   x.h.forEach((h, i) => { if (i && h[0] < x.h[i - 1][0]) errores.push(`${x.id}: los hechos no están en orden (${h[0]})`); });
   revisar(x.id, x.h.map(h => h[2]).filter(Boolean), hitos, 'el hito');
   fuentes(x.id, x.s);
-  citas(x.id, [...x.h.map(h => h[1]), ...(x.l || []).map(l => l[2]), x.q], x.s);
+  citas(x.id, [...x.h.map(h => h[1]), ...(x.l || []).map(l => l[2]), x.q], x.s, x.m ? [1] : []); // la ficha cita la fuente 1 junto a las fechas del mandato
 }
 for (const x of PRESIDENTES) for (const [a, z] of x.m) if (!/^\d{4}-\d\d-\d\d$/.test(a) || (z && z <= a)) errores.push(`${x.id}: mandato mal escrito`);
 for (const x of PERSONAJES) { revisar(x.id, x.pr, presidentes, 'el presidente'); revisar(x.id, x.e, procesos, 'el proceso'); }
