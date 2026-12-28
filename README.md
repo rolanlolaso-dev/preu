@@ -24,6 +24,8 @@ Importa el repositorio en https://vercel.com/new, deja «Framework Preset» en �
 | Historias de vida | `personajes/datos-vidas.js` |
 | Procesos históricos | `procesos/datos-procesos.js` |
 | Temas para profundizar | `procesos/datos-temas.js` |
+| Historiadores | `historiadores/datos-historiadores.js` |
+| Nombres con que se reconoce a cada historiador en una fuente | `assets/js/autores.js` |
 | Preguntas | `datos/preguntas/` |
 | Hitos de las líneas de tiempo | `lineas-de-tiempo/datos-chile.js` y `datos-universal.js` |
 | Población, moneda, salario, salud y economía de Chile | `lineas-de-tiempo/indicadores-chile.js` |
@@ -52,6 +54,10 @@ Los campos están explicados al inicio de cada archivo de datos. Las fichas, los
 Las citas se escriben dentro del texto: `{1}` o `{1,3}` enlaza a la primera o a la primera y tercera fuente de la lista de esa ficha, proceso, tema o historia. El mismo revisor avisa si un párrafo no tiene cita o si una fuente quedó sin usar.
 
 Los textos son propios y citan sus fuentes. No se copian párrafos de libros ni de sitios.
+
+## Editar historiadores
+
+Cada ficha tiene vida, ideas, críticas y obras con sus fuentes citadas como en las demás secciones. Las claves de lectura (`cl`) y el consejo (`p`) son propios del sitio y van sin cita. Para que una pregunta enlace a la ficha, el nombre del autor debe estar en `assets/js/autores.js` y en la `referencia` de la fuente. El enlace no se muestra en el ensayo con reloj hasta que termina. Después de editar, ejecuta `node herramientas/revisar-historiadores.mjs`.
 
 ## Lo que falta
 
