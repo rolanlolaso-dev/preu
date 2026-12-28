@@ -1051,36 +1051,35 @@
    "unidad": "Chile durante el siglo XIX",
    "habilidad": "Pensamiento temporal y espacial",
    "fuentes": [],
-   "enunciado": "Durante la guerra del Pacífico, el Congreso chileno discutió qué hacer con las salitreras de Tarapacá, que el Perú había nacionalizado en 1875. Para quedarse con ellas, el Estado debía asumir una deuda cercana a 4 millones de libras. En 1881 decidió entregarlas a particulares. ¿Qué razones ayudan a explicar esta decisión?",
+   "enunciado": "El Tratado de Ancón (1883) entregó Tarapacá a Chile y dejó Tacna y Arica bajo ocupación chilena por diez años, tras los cuales un plebiscito decidiría su soberanía. La votación nunca se realizó. En 1929 un nuevo tratado devolvió Tacna al Perú y dejó Arica en Chile. ¿Qué permite concluir esta secuencia?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "El costo de la deuda y el rechazo a que el Estado fuera dueño de empresas.",
+     "texto": "El tratado de paz dejó una disputa territorial que duró décadas.",
      "correcta": true,
-     "explicacion": "El país seguía en guerra y la suma era enorme. Además, predominaba la idea de que el Estado podía fomentar la economía, pero no poseer los medios de producción."
+     "explicacion": "El destino de Tacna y Arica quedó pendiente. La disputa afectó las relaciones con el Perú hasta el acuerdo directo de 1929."
     },
     {
      "letra": "B",
-     "texto": "La baja demanda mundial y el agotamiento de los yacimientos de Tarapacá.",
+     "texto": "El plebiscito resolvió de inmediato la soberanía de ambas ciudades.",
      "correcta": false,
-     "explicacion": "El salitre estaba en expansión: las exportaciones se duplicaron en los primeros años de la década de 1880."
+     "explicacion": "El plebiscito acordado nunca se realizó."
     },
     {
      "letra": "C",
-     "texto": "La presión de los sindicatos y la promesa de repartir las oficinas a los obreros.",
+     "texto": "La guerra terminó sin cambios en las fronteras de los dos países.",
      "correcta": false,
-     "explicacion": "En esos años no había sindicatos salitreros con ese peso, y las oficinas pasaron a empresarios."
+     "explicacion": "El Perú cedió Tarapacá en 1883, y Arica quedó en Chile en 1929."
     },
     {
      "letra": "D",
-     "texto": "La exigencia del Perú de recuperar las salitreras y el fin de la ocupación.",
+     "texto": "El acuerdo de 1929 devolvió al Perú todo lo que perdió en la guerra.",
      "correcta": false,
-     "explicacion": "Chile mantuvo el control de Tarapacá, que el Perú le cedió por el Tratado de Ancón de 1883."
+     "explicacion": "Solo volvió Tacna. Tarapacá y Arica siguieron en Chile."
     }
    ],
    "hitos": [
-    "chile-pacifico",
-    "chile-salitre"
+    "chile-pacifico"
    ]
   },
   {
@@ -1256,31 +1255,31 @@
    "unidad": "Chile durante el siglo XIX",
    "habilidad": "Pensamiento temporal y espacial",
    "fuentes": [],
-   "enunciado": "En 1910 había en Santiago unos 1.600 conventillos, donde vivían cerca de 75.000 personas. Sus piezas solían carecer de ventanas y alcantarillado. Aun así, arrendarlas era un gran negocio. ¿Qué factor explica esta situación?",
+   "enunciado": "En 1906 una ley creó el Consejo de Habitaciones Obreras para enfrentar los problemas de vivienda. Pocos años después, el profesor Alejandro Venegas denunció que era un organismo que existía solo en el papel. ¿Qué muestra este caso sobre la respuesta del Estado a la cuestión social?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "El Estado fijaba arriendos altos para financiar obras sanitarias.",
+     "texto": "El Estado resolvió el problema de la vivienda con una sola ley.",
      "correcta": false,
-     "explicacion": "No existía esa política. Los arriendos subían por la escasez de viviendas."
+     "explicacion": "La crítica de Venegas y la persistencia de los conventillos muestran que el problema siguió."
     },
     {
      "letra": "B",
-     "texto": "Los trabajadores preferían vivir fuera de la ciudad y arrendar por temporadas.",
+     "texto": "El Estado prohibió que los intelectuales opinaran sobre la pobreza.",
      "correcta": false,
-     "explicacion": "Los conventillos alojaban de forma permanente a quienes llegaban a trabajar a la ciudad."
+     "explicacion": "Venegas publicó su denuncia. El caso no trata de una prohibición."
     },
     {
      "letra": "C",
-     "texto": "La ley obligaba a los dueños a mejorar las piezas antes de arrendarlas.",
+     "texto": "El Estado entregó a los obreros la dirección de las políticas sociales.",
      "correcta": false,
-     "explicacion": "La ley de habitaciones obreras de 1906 tuvo un efecto muy limitado."
+     "explicacion": "Los trabajadores no dirigían estas políticas, que se decidían en un Congreso dominado por la élite."
     },
     {
      "letra": "D",
-     "texto": "La llegada de población aumentó la demanda por viviendas escasas.",
+     "texto": "El Estado comenzó a legislar, pero sus medidas tuvieron poco efecto.",
      "correcta": true,
-     "explicacion": "La migración desde el campo superó la oferta de viviendas. Los dueños podían subir los arriendos aunque las piezas fueran insalubres."
+     "explicacion": "Hubo una primera intervención, pero aislada y débil. Una legislación social más amplia se aprobó recién en 1924."
     }
    ],
    "hitos": [
