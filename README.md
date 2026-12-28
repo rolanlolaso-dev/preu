@@ -22,6 +22,8 @@ Importa el repositorio en https://vercel.com/new, deja «Framework Preset» en �
 | Colores | inicio de `assets/css/sitio.css` |
 | Preguntas | `datos/preguntas/` |
 | Hitos de las líneas de tiempo | `lineas-de-tiempo/datos-chile.js` y `datos-universal.js` |
+| Fichas de presidentes y personajes | `personajes/datos-presidentes.js` y `datos-personajes.js` |
+| Procesos históricos | `procesos/datos-procesos.js` |
 | Enlaces a pruebas de DEMRE | `datos/pruebas-oficiales.json` |
 
 ## Agregar preguntas
@@ -33,6 +35,12 @@ Importa el repositorio en https://vercel.com/new, deja «Framework Preset» en �
 Campos de cada pregunta: `id` (único, no se cambia nunca, porque el progreso lo usa), `tema` (`chile`, `mundo`, `ciudadania` o `economia`), `unidad`, `habilidad`, `fuentes`, `enunciado`, `alternativas` con su explicación y `hitos` de la línea de tiempo para repasar.
 
 No se publican preguntas de DEMRE, ni iguales ni parafraseadas. Solo se enlaza a su página.
+
+## Editar presidentes, personajes y procesos
+
+Los campos están explicados al inicio de cada archivo de datos. Las fichas, los procesos y la línea de tiempo se enlazan por `id`, así que no conviene cambiarlos. Después de editar, ejecuta `node herramientas/revisar-historia.mjs`, que avisa si un enlace apunta a algo que no existe o si falta una fuente.
+
+Los textos son propios y citan sus fuentes. No se copian párrafos de libros ni de sitios.
 
 ## Lo que falta
 

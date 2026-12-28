@@ -42,6 +42,11 @@ button:disabled{opacity:.35;cursor:default}
 #track{position:relative}
 .per{position:absolute;top:0;bottom:0;background:var(--b1)}.per:nth-child(even){background:var(--b2)}
 .per b{position:sticky;left:10px;display:inline-block;max-width:100%;padding:8px 10px 0;font-size:15px;line-height:1.15;color:var(--mainInk)}
+.gob{position:absolute;top:64px;height:28px;border:1px solid var(--bg);border-width:0 1px 0 0;background:var(--main);color:#fff;font-size:13px;line-height:28px;padding:0 6px;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gob:nth-child(even){background:#8f0c22}.gob:hover{text-decoration:underline}.gob.sinficha{background:#6d6873}
+.gob:focus-visible{outline-offset:-3px;outline-color:#fff}
+.gente{margin-top:22px}.gente a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 14px;border:1.5px solid var(--main);border-radius:8px;text-decoration:none;margin:8px 8px 0 0}
+.gente a:hover{background:var(--b1)}.gente b{color:var(--mainInk)}
 .tick{position:absolute;top:44px;bottom:0;border-left:1px solid color-mix(in srgb,var(--ink) 14%,transparent);padding-left:4px;font-size:13px;color:var(--soft);line-height:1}
 .ev{position:absolute;border:0;background:none;padding:0;text-align:left;font-size:14px;line-height:1.2}
 .ev i{display:block;height:9px;min-width:14px;border-radius:5px;background:var(--k);margin-bottom:4px}
@@ -91,7 +96,7 @@ footer.tlp p{max-width:85ch;margin:0 0 8px}
 <script src="/assets/js/marco.js"></script>
 <header class="tl"><div class="in">
   <h1>Líneas de tiempo</h1>
-  <p>Toca un hito para ver sus causas, sus consecuencias y cómo estudiarlo. Desliza hacia los lados para avanzar en el tiempo.</p>
+  <p>Toca un hito para ver sus causas, sus consecuencias y cómo estudiarlo. En la de Chile, la franja roja muestra quién gobernaba. Desliza hacia los lados para avanzar en el tiempo.</p>
   <div class="tabs" role="tablist" aria-label="Línea de tiempo">
     <button role="tab" id="tab-universal" data-l="universal">Historia universal</button>
     <button role="tab" id="tab-chile" data-l="chile">Historia de Chile</button>
@@ -119,6 +124,9 @@ footer.tlp p{max-width:85ch;margin:0 0 8px}
 </footer>
 <script src="datos-universal.js"></script>
 <script src="datos-chile.js"></script>
+<script src="/personajes/datos-presidentes.js"></script>
+<script src="/personajes/datos-personajes.js"></script>
+<script src="/procesos/datos-procesos.js"></script>
 <script>
 {
 const $ = id => document.getElementById(id);
@@ -142,6 +150,25 @@ const PRACTICA = {
 PRACTICA.e = PRACTICA.f = PRACTICA.g = PRACTICA.d;
 // Un hito puede estar en varias unidades: se prefiere la propia de cada línea.
 const unidadPractica = h => PRACTICA[[...h.u].find(k => (st.l === 'chile' ? 'bhi' : 'acdefg').includes(k)) || h.u[0]];
+// Quién gobernaba: años con decimales para ubicar cada mandato en la línea de Chile.
+const enAnios = f => { const [a, m, d] = f.split('-').map(Number); return a + (m - 1) / 12 + (d - 1) / 365; };
+const GOBIERNOS = [
+  ...PRESIDENTES.flatMap(p => p.m.map(([a, z]) => ({ a: enAnios(a), z: z ? enAnios(z) : CHILE.periodos.at(-1).z, t: p.c, n: p.n, id: p.id }))),
+  ...GOBIERNOS_BREVES.map(([a, z, t, id]) => ({ a, z, t, n: t, id }))
+].sort((x, y) => x.a - y.a);
+const franja = (ini, px) => `<nav aria-label="Quién gobernaba">${GOBIERNOS.map(g => {
+  const x = Math.max(0, (g.a - ini) * px), w = (g.z - ini) * px - x, ancho = w > 34 ? esc(g.t) : '';
+  const comun = `style="left:${x}px;width:${Math.max(3, w)}px${ancho ? '' : ';padding:0'}" title="${esc(g.n)}"`;
+  return g.id ? `<a class="gob" href="/personajes/#${g.id}" draggable="false" aria-label="${esc(g.n)}" ${comun}>${ancho}</a>` : `<span class="gob sinficha" ${comun}>${ancho}</span>`;
+}).join('')}</nav>`;
+// Personas de un hito: las que lo tienen en su ficha y, si no hay ningún presidente, quien gobernaba ese año.
+function gente(h) {
+  const suyo = p => p.h.some(x => x[2] === h.id), otros = PERSONAJES.filter(suyo);
+  let pres = PRESIDENTES.filter(suyo);
+  if (!pres.length) pres = PRESIDENTES.filter(p => p.m.some(([a, z]) => a.slice(0, 4) <= h.a && (!z || z.slice(0, 4) >= h.a)));
+  const proceso = PROCESOS.find(p => p.hi.includes(h.id));
+  return `<div class="gente"><h3>Presidentes, personajes y proceso</h3>${[...pres, ...otros].map(p => `<a href="/personajes/#${p.id}">${esc(p.c)}</a>`).join('')}<a href="/procesos/${proceso.id}/"><b>Proceso:</b> ${esc(proceso.t)}</a></div>`;
+}
 const PRIMERO = { universal: 'crisis29', chile: 'agraria' };
 for (const L of Object.values(LINEAS)) {
   L.hitos.sort((a, b) => a.a - b.a || (a.z || a.a) - (b.z || b.a));
@@ -171,7 +198,7 @@ function dibujar() {
   let ticks = '';
   for (let y = Math.ceil(ini / paso) * paso; y < fin; y += paso) ticks += `<div class="tick" style="left:${(y - ini) * px}px">${y}</div>`;
   $('track').style.width = (fin - ini) * px + 'px';
-  $('track').innerHTML = `<div>${P.map(p => `<div class="per" style="left:${(p.a - ini) * px}px;width:${(p.z - p.a) * px}px"><b>${p.t}</b></div>`).join('')}</div>${ticks}` +
+  $('track').innerHTML = `<div>${P.map(p => `<div class="per" style="left:${(p.a - ini) * px}px;width:${(p.z - p.a) * px}px"><b>${p.t}</b></div>`).join('')}</div>${ticks}${st.l === 'chile' ? franja(ini, px) : ''}` +
     hs.map(h => `<button class="ev" data-id="${h.id}" style="--k:var(--${h.k});left:${(h.a - ini) * px}px" aria-pressed="${h.id === st.sel}"><i style="width:${((h.z || h.a) - h.a) * px}px"></i><span><b>${anios(h)}</b>${esc(h.t)}</span></button>`).join('');
   // Cada hito son dos rectángulos: la barra de duración y su etiqueta. Se ubica en el primer espacio libre.
   const W = (fin - ini) * px, puestos = [], els = [...$('track').querySelectorAll('.ev')];
@@ -182,7 +209,7 @@ function dibujar() {
     const [x, bw, sw, sh] = med[i], lx = Math.min(x, Math.max(0, W - 8 - sw));
     if (lx !== x) e.lastElementChild.style.marginLeft = lx - x + 'px';
     const rs = [[x, 0, x + bw, 9], [lx, 9, lx + sw, 13 + sh]];
-    let y = TOP;
+    let y = st.l === 'chile' ? TOP + 38 : TOP;
     while (rs.some(r => choca(r, y))) y += 4;
     for (const r of rs) puestos.push([r[0], r[1] + y, r[2], r[3] + y]);
     e.style.top = y + 'px';
@@ -211,6 +238,7 @@ function detalle() {
   <div class="cq"><div><h3>Causas</h3><ul>${h.c.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div><div><h3>Consecuencias</h3><ul>${h.q.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div></div>
   <div class="paes"><h3>Para la PAES</h3><p>${esc(h.p)}</p></div>
   ${rel.length ? `<div class="rel"><h3>${otra === 'chile' ? 'Conexión con Chile' : 'Conexión con el mundo'}</h3>${rel.map(r => `<button data-go="${otra}" data-id="${r.id}"><b>${r.a}</b> ${esc(r.t)}</button>`).join('')}</div>` : ''}
+  ${st.l === 'chile' ? gente(h) : ''}
   <p class="practicar"><a class="btn" href="/practica/?unidad=${encodeURIComponent(unidadPractica(h))}">Practicar esta unidad</a></p>
   <p class="foot">${h.ctx ? 'Contexto' : 'Temario'}: ${[...h.u].map(k => UNIDADES[k]).join('; ')}.${h.s ? ` Fuente: <a href="${esc(h.s[1])}">${esc(h.s[0])}</a>.` : ''}</p>`;
 }
@@ -260,7 +288,7 @@ $('stage').addEventListener('keydown', e => {
   const hs = visibles(), n = hs[hs.findIndex(h => h.id === st.sel) + (e.key === 'ArrowRight' ? 1 : -1)];
   if (n) { e.preventDefault(); elegir(n.id, { centro: 1 }); }
 });
-$('track').addEventListener('click', e => { const b = e.target.closest('.ev'); if (b && !movio) elegir(b.dataset.id, { ver: 1 }); });
+$('track').addEventListener('click', e => { if (movio) e.preventDefault(); const b = e.target.closest('.ev'); if (b && !movio) elegir(b.dataset.id, { ver: 1 }); });
 $('list').addEventListener('click', e => {
   if (e.target.id === 'limpiar') { st.q = ''; st.u = ''; st.off = []; controles(); filtrar(); return; }
   const b = e.target.closest('[data-id]'); if (b) elegir(b.dataset.id, { centro: 1, ver: 1 });
