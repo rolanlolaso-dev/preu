@@ -22,6 +22,7 @@ Importa el repositorio en https://vercel.com/new, deja «Framework Preset» en �
 | Colores | inicio de `assets/css/sitio.css` |
 | Preguntas | `datos/preguntas/` |
 | Hitos de las líneas de tiempo | `lineas-de-tiempo/datos-chile.js` y `datos-universal.js` |
+| Población, moneda, salario, salud y economía de Chile | `lineas-de-tiempo/indicadores-chile.js` |
 | Enlaces a pruebas de DEMRE | `datos/pruebas-oficiales.json` |
 
 ## Agregar preguntas

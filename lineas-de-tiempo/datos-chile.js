@@ -8,17 +8,17 @@ const BCNREF = ['Biblioteca del Congreso Nacional', 'https://obtienearchivo.bcn.
 const CHILE = {
   nombre: 'Historia de Chile',
   periodos: [
-    { t: 'Emancipación', a: 1808, z: 1823 },
-    { t: 'Organización', a: 1823, z: 1831 },
-    { t: 'Período conservador', a: 1831, z: 1861 },
+    { t: 'Emancipación', a: 1810, z: 1823 },
+    { t: 'Organización', a: 1823, z: 1830 },
+    { t: 'Período conservador', a: 1830, z: 1861 },
     { t: 'Período liberal', a: 1861, z: 1891 },
     { t: 'Parlamentarismo', a: 1891, z: 1925 },
     { t: 'Presidencialismo', a: 1925, z: 1938 },
     { t: 'Gobiernos radicales', a: 1938, z: 1952 },
     { t: 'Proyectos de cambio', a: 1952, z: 1973 },
     { t: 'Dictadura', a: 1973, z: 1990 },
-    { t: 'Concertación', a: 1990, z: 2010 },
-    { t: 'Chile actual', a: 2010, z: 2027 }
+    { t: 'Concertación', a: 1990, z: 2004 },
+    { t: 'Chile actual', a: 2004, z: 2027 }
   ],
   hitos: [
     { id: 'junta', a: 1810, f: '18 de septiembre de 1810', t: 'Primera Junta de Gobierno', k: 'pol', u: 'ab', x: ['napoleon', 'indep-america'],
