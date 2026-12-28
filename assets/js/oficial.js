@@ -68,7 +68,7 @@ $('tabla').addEventListener('click', e => { const id = e.target.dataset.borrar; 
 
 try {
   pruebas = await (await fetch('/datos/pruebas-oficiales.json')).json();
-  $('pruebas').innerHTML = pruebas.map(p => `<li><div><h3>${esc(p.titulo)}</h3><p>${p.preguntas === 45 ? 'Selección de 45 preguntas' : `${p.preguntas} preguntas`} · ${enlaces(p)}</p></div><button class="btn claro" type="button" data-crono="${p.id}" aria-label="Cronometrarme con ${esc(p.titulo)}">Cronometrarme</button></li>`).join('');
+  $('pruebas').innerHTML = pruebas.map(p => `<li><div><h3>${esc(p.titulo)}</h3><p>${p.preguntas === 45 ? '45 de las 65 preguntas, con la numeración original' : `${p.preguntas} preguntas`} · ${enlaces(p)}</p></div><button class="btn claro" type="button" data-crono="${p.id}" aria-label="Cronometrarme con ${esc(p.titulo)}">Cronometrarme</button></li>`).join('');
   $('f-prueba').innerHTML = pruebas.map(p => `<option value="${p.id}">${esc(p.titulo)}</option>`).join('') + '<option value="otro">Otro material oficial</option>';
   llenar(pruebas[0]);
 } catch (e) { console.error(e); $('pruebas').innerHTML = '<li>No se pudo cargar la lista. Vuelve a cargar la página.</li>'; }
