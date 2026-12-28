@@ -1,0 +1,399 @@
+{
+ "titulo": "Proyectos de cambio",
+ "proceso": "proyectos",
+ "preguntas": [
+  {
+   "id": "proyectos-01",
+   "tema": "chile",
+   "unidad": "Chile a mediados del siglo XX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«Nuestro camino es instaurar las libertades sociales mediante el ejercicio de las libertades políticas».",
+     "referencia": "Salvador Allende, primer mensaje al Congreso Pleno, 21 de mayo de 1971."
+    }
+   ],
+   "enunciado": "¿Qué rasgo distinguía a la «vía chilena al socialismo», de acuerdo con esta cita?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Buscaba cambiar la sociedad por medio de la democracia.",
+     "correcta": true,
+     "explicacion": "Allende proponía llegar al socialismo usando las libertades políticas existentes, como el voto, y no una revolución armada."
+    },
+    {
+     "letra": "B",
+     "texto": "Buscaba eliminar las libertades políticas para acelerar los cambios.",
+     "correcta": false,
+     "explicacion": "La cita plantea ejercer esas libertades, no suprimirlas."
+    },
+    {
+     "letra": "C",
+     "texto": "Buscaba imitar el camino seguido por Rusia después de 1917.",
+     "correcta": false,
+     "explicacion": "En el mismo mensaje Allende afirma que las circunstancias de Rusia en 1917 y de Chile eran muy distintas."
+    },
+    {
+     "letra": "D",
+     "texto": "Buscaba mantener el modelo económico sin cambios en la propiedad.",
+     "correcta": false,
+     "explicacion": "El programa incluía nacionalizaciones y un área de propiedad social."
+    }
+   ],
+   "hitos": [
+    "chile-up"
+   ],
+   "respaldo": [
+    [
+     "Mensaje de Salvador Allende, 21 de mayo de 1971, Marxists Internet Archive",
+     "https://www.marxists.org/espanol/allende/1971/21-5-71.htm"
+    ],
+    [
+     "Memoria Chilena: El gobierno de la Unidad Popular (1970-1973)",
+     "https://www.memoriachilena.gob.cl/602/w3-article-31433.html"
+    ]
+   ]
+  },
+  {
+   "id": "proyectos-02",
+   "tema": "chile",
+   "unidad": "Chile a mediados del siglo XX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "tabla",
+     "filas": [
+      [
+       "Año",
+       "Electores en Chile"
+      ],
+      [
+       "1958",
+       "1.156.576"
+      ],
+      [
+       "1964",
+       "2.915.114"
+      ]
+     ],
+     "referencia": "Tabla elaborada con cifras de Simon Collier y William F. Sater, Historia de Chile, 1808-2017."
+    }
+   ],
+   "enunciado": "Muchos de los nuevos votantes eran pobres de la ciudad y del campo. ¿Qué efecto tuvo este cambio en la competencia política?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Los partidos dejaron de competir por los votos del centro político.",
+     "correcta": false,
+     "explicacion": "La Democracia Cristiana, un partido de centro, ganó la elección presidencial de 1964."
+    },
+    {
+     "letra": "B",
+     "texto": "Los partidos de izquierda perdieron importancia en las elecciones.",
+     "correcta": false,
+     "explicacion": "La izquierda siguió siendo una fuerza principal y llegó al gobierno en 1970."
+    },
+    {
+     "letra": "C",
+     "texto": "Los terratenientes aumentaron su control sobre el voto rural.",
+     "correcta": false,
+     "explicacion": "La cédula única de 1958 redujo ese control."
+    },
+    {
+     "letra": "D",
+     "texto": "Los partidos debieron dirigir propuestas a pobladores y campesinos.",
+     "correcta": true,
+     "explicacion": "Con más del doble de electores, la reforma agraria, la vivienda y la organización popular ganaron espacio en los programas."
+    }
+   ],
+   "hitos": [
+    "chile-cedula",
+    "chile-frei"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 9 y 11"
+    ]
+   ]
+  },
+  {
+   "id": "proyectos-03",
+   "tema": "chile",
+   "unidad": "Chile a mediados del siglo XX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En los asentamientos de la reforma agraria, los principales beneficiados fueron los antiguos inquilinos jefes de hogar. Los trabajadores de temporada, llamados afuerinos, casi siempre quedaron fuera, y pocas mujeres recibieron tierra. ¿Qué permite concluir este antecedente?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La reforma benefició por igual a todos quienes trabajaban en el campo.",
+     "correcta": false,
+     "explicacion": "El enunciado indica que afuerinos y mujeres quedaron en gran parte excluidos."
+    },
+    {
+     "letra": "B",
+     "texto": "La reforma entregó las tierras a empresas agrícolas extranjeras.",
+     "correcta": false,
+     "explicacion": "Los predios pasaron a asentamientos y organismos del Estado, no a empresas extranjeras."
+    },
+    {
+     "letra": "C",
+     "texto": "La reforma amplió derechos, pero no benefició a todos por igual.",
+     "correcta": true,
+     "explicacion": "El latifundio retrocedió y miles de familias mejoraron su situación, pero no todos los que trabajaban el campo accedieron a la tierra."
+    },
+    {
+     "letra": "D",
+     "texto": "La reforma mantuvo sin cambios la gran propiedad agrícola tradicional.",
+     "correcta": false,
+     "explicacion": "La gran propiedad retrocedió con fuerza: en 1972 le quedaba una mínima parte de la tierra."
+    }
+   ],
+   "hitos": [
+    "chile-agraria"
+   ],
+   "respaldo": [
+    [
+     "Heidi Tinsman, La tierra para el que la trabaja. Género, sexualidad y movilizaciones campesinas en la Reforma Agraria chilena (LOM, 2009)"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 11 y 12"
+    ],
+    [
+     "Memoria Chilena: La Reforma Agraria (1962-1973)",
+     "https://www.memoriachilena.gob.cl/602/w3-article-3536.html"
+    ]
+   ]
+  },
+  {
+   "id": "proyectos-04",
+   "tema": "economia",
+   "unidad": "Modelos de desarrollo y política económica",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Eduardo Frei Montalva impulsó la «chilenización» del cobre y Salvador Allende, su nacionalización. ¿Qué diferencia hay entre ambas políticas?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La primera prohibió exportar cobre y la segunda autorizó venderlo afuera.",
+     "correcta": false,
+     "explicacion": "El cobre se exportó durante los dos gobiernos."
+    },
+    {
+     "letra": "B",
+     "texto": "La primera entregó las minas a privados chilenos y la segunda a extranjeros.",
+     "correcta": false,
+     "explicacion": "En ambos casos aumentó la participación del Estado."
+    },
+    {
+     "letra": "C",
+     "texto": "La primera asoció al Estado con las empresas y la segunda le dio la propiedad.",
+     "correcta": true,
+     "explicacion": "Frei compró una parte mayoritaria de las acciones de las compañías. En 1971 la gran minería pasó por completo al Estado."
+    },
+    {
+     "letra": "D",
+     "texto": "La primera se aprobó por plebiscito y la segunda por decreto presidencial.",
+     "correcta": false,
+     "explicacion": "La nacionalización fue una reforma constitucional aprobada por unanimidad en el Congreso."
+    }
+   ],
+   "hitos": [
+    "chile-cobre",
+    "chile-frei"
+   ],
+   "respaldo": [
+    [
+     "Memoria Chilena: La nacionalización de la gran minería del cobre (1964-1971)",
+     "https://www.memoriachilena.gob.cl/602/w3-article-3622.html"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 11 y 12"
+    ]
+   ]
+  },
+  {
+   "id": "proyectos-05",
+   "tema": "economia",
+   "unidad": "Formación económica: mercado y Estado",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Un gobierno fija por ley un precio muy bajo para el aceite, mientras los salarios suben y las personas quieren comprar más. Al poco tiempo faltan productos en las tiendas y aparecen vendedores que cobran varias veces el precio oficial. ¿Qué explica esta situación?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La cantidad demandada superó a la ofrecida al precio fijado.",
+     "correcta": true,
+     "explicacion": "A un precio bajo se quiere comprar más y conviene producir menos. La escasez resultante alimenta un mercado negro, como ocurrió en Chile entre 1972 y 1973."
+    },
+    {
+     "letra": "B",
+     "texto": "La cantidad ofrecida superó a la demandada al precio fijado.",
+     "correcta": false,
+     "explicacion": "Si sobraran productos, no habría escasez ni ventas a un precio mayor que el oficial."
+    },
+    {
+     "letra": "C",
+     "texto": "La competencia entre las tiendas redujo el precio de equilibrio.",
+     "correcta": false,
+     "explicacion": "El precio lo fijó la ley, y en el mercado paralelo subió."
+    },
+    {
+     "letra": "D",
+     "texto": "La falta de dinero redujo las compras de los consumidores.",
+     "correcta": false,
+     "explicacion": "Los salarios habían subido y las personas querían comprar más."
+    }
+   ],
+   "hitos": [
+    "chile-up"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 12"
+    ]
+   ]
+  },
+  {
+   "id": "proyectos-06",
+   "tema": "chile",
+   "unidad": "Chile a mediados del siglo XX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En octubre de 1972 camioneros, comerciantes y profesionales pararon contra el gobierno. Trabajadores de izquierda respondieron ocupando fábricas y coordinándose en cordones industriales. ¿Qué característica del período muestra este episodio?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La población se mantuvo al margen de la disputa entre poderes.",
+     "correcta": false,
+     "explicacion": "Participaron cientos de miles de personas."
+    },
+    {
+     "letra": "B",
+     "texto": "El conflicto político se extendió a gremios, fábricas y barrios.",
+     "correcta": true,
+     "explicacion": "La disputa ya no estaba solo entre partidos: organizaciones sociales de ambos lados se movilizaron."
+    },
+    {
+     "letra": "C",
+     "texto": "El conflicto político se resolvió mediante un acuerdo entre los partidos.",
+     "correcta": false,
+     "explicacion": "El paro terminó con militares en el gabinete, pero la división siguió y los diálogos de 1973 fracasaron."
+    },
+    {
+     "letra": "D",
+     "texto": "Los trabajadores actuaron unidos y en una misma posición política.",
+     "correcta": false,
+     "explicacion": "El episodio muestra trabajadores y gremios movilizados en bandos opuestos."
+    }
+   ],
+   "hitos": [
+    "chile-up"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 12"
+    ]
+   ]
+  },
+  {
+   "id": "proyectos-07",
+   "tema": "chile",
+   "unidad": "Chile a mediados del siglo XX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "En 1957 cientos de familias ocuparon terrenos en Santiago y fundaron La Victoria. En 1968 se reconocieron por ley las juntas de vecinos. ¿Qué proceso del período relaciona ambos hechos?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La prohibición de las organizaciones populares por parte del Estado.",
+     "correcta": false,
+     "explicacion": "La ley de 1968 hizo lo contrario: las reconoció."
+    },
+    {
+     "letra": "B",
+     "texto": "La solución definitiva del problema de la vivienda en la capital.",
+     "correcta": false,
+     "explicacion": "Las tomas continuaron en los años siguientes porque la falta de vivienda no se resolvió."
+    },
+    {
+     "letra": "C",
+     "texto": "La salida de los habitantes de las ciudades hacia las zonas rurales.",
+     "correcta": false,
+     "explicacion": "La migración iba del campo a la ciudad y aumentó la falta de viviendas."
+    },
+    {
+     "letra": "D",
+     "texto": "La organización de los pobladores como actores sociales y políticos.",
+     "correcta": true,
+     "explicacion": "Primero actuaron por su cuenta para conseguir vivienda. Después el Estado reconoció y promovió sus organizaciones."
+    }
+   ],
+   "hitos": [
+    "chile-la-victoria",
+    "chile-frei"
+   ],
+   "respaldo": [
+    [
+     "Mario Garcés, Tomando su sitio. El movimiento de pobladores de Santiago, 1957-1970 (LOM, 2002)"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 11"
+    ]
+   ]
+  },
+  {
+   "id": "proyectos-08",
+   "tema": "chile",
+   "unidad": "Chile a mediados del siglo XX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«Fue la democracia chilena la que permitió a la oposición hacer valer sus derechos entre 1970 y 1973».",
+     "referencia": "Cristián Gazmuri, Historia de Chile 1891-1994, 2012."
+    }
+   ],
+   "enunciado": "¿Cuál de los siguientes hechos utilizarías para respaldar la afirmación del autor?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El aumento de la inflación y del mercado negro desde 1972.",
+     "correcta": false,
+     "explicacion": "Son datos económicos. No prueban que la oposición pudiera ejercer sus derechos."
+    },
+    {
+     "letra": "B",
+     "texto": "Las elecciones parlamentarias competitivas de marzo de 1973.",
+     "correcta": true,
+     "explicacion": "La oposición compitió y obtuvo cerca del 55 % de los votos, lo que muestra que las instituciones democráticas funcionaban."
+    },
+    {
+     "letra": "C",
+     "texto": "La clausura del Congreso después del 11 de septiembre de 1973.",
+     "correcta": false,
+     "explicacion": "Ese hecho terminó con la democracia, por lo que no respalda la afirmación."
+    },
+    {
+     "letra": "D",
+     "texto": "La aprobación unánime de la nacionalización del cobre en 1971.",
+     "correcta": false,
+     "explicacion": "Muestra un acuerdo entre sectores, pero no el ejercicio de derechos frente al gobierno."
+    }
+   ],
+   "hitos": [
+    "chile-up",
+    "chile-golpe"
+   ],
+   "respaldo": [
+    [
+     "Cristián Gazmuri, Historia de Chile 1891-1994 (RIL, 2012), sección 6.13"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 12"
+    ]
+   ]
+  }
+ ]
+}

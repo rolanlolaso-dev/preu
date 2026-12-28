@@ -1,7 +1,7 @@
 import { $, esc, TEMAS, reloj, ultimas, guardarSesion, contarEstudio } from './comun.js';
 import { cargar, dibujarPregunta, dibujarResultado, evaluar, errorCarga } from './preguntas.js';
 
-let todas = [], lista = [], resp = [], i = 0, seg = 0, sesion = null, corriendo = false;
+let todas = [], procesos = [], lista = [], resp = [], i = 0, seg = 0, sesion = null, corriendo = false;
 const valor = n => document.querySelector(`[name=${n}]:checked`).value;
 const temas = () => [...document.querySelectorAll('[name=tema]:checked')].map(x => x.value);
 const ver = id => { for (const x of ['elegir', 'juego', 'fin']) $(x).hidden = x !== id; scrollTo({ top: 0, behavior: 'instant' }); };
@@ -17,8 +17,8 @@ function unidades(elegida = $('unidad').value) {
   $('unidad').value = us.includes(elegida) ? elegida : '';
 }
 function candidatas() {
-  const ts = temas(), u = $('unidad').value, c = valor('cuales'), ya = ultimas();
-  return todas.filter(q => ts.includes(q.tema) && (!u || q.unidad === u) && (c === 'todas' || (c === 'nuevas' ? !(q.id in ya) : ya[q.id] === false)));
+  const ts = temas(), u = $('unidad').value, p = $('proceso').value, c = valor('cuales'), ya = ultimas();
+  return todas.filter(q => ts.includes(q.tema) && (!u || q.unidad === u) && (!p || q.proceso === p) && (c === 'todas' || (c === 'nuevas' ? !(q.id in ya) : ya[q.id] === false)));
 }
 function contar() {
   const hay = candidatas().length, n = Math.min(hay, +valor('n'));
@@ -48,7 +48,7 @@ $('form').addEventListener('submit', e => {
   if (!lista.length) return;
   resp = []; i = 0; seg = 0; corriendo = true;
   const ts = temas();
-  sesion = { id: 'p-' + Date.now(), tipo: 'practica', titulo: $('unidad').value || (ts.length === 4 ? 'Todos los temas' : ts.map(t => TEMAS[t]).join(', ')), fecha: Date.now() };
+  sesion = { id: 'p-' + Date.now(), tipo: 'practica', titulo: procesos.find(p => p.id === $('proceso').value)?.t || $('unidad').value || (ts.length === 4 ? 'Todos los temas' : ts.map(t => TEMAS[t]).join(', ')), fecha: Date.now() };
   $('reloj').hidden = !$('ver-reloj').checked;
   $('reloj').textContent = reloj(0);
   ver('juego'); mostrar(); $('pregunta').focus({ preventScroll: true });
@@ -71,9 +71,12 @@ setInterval(() => { if (corriendo && !document.hidden) $('reloj').textContent = 
 contarEstudio(() => corriendo || !$('fin').hidden);
 
 try {
-  ({ todas } = await cargar());
+  ({ todas, procesos } = await cargar());
   const p = new URLSearchParams(location.search), u = p.get('unidad'), dada = todas.find(q => q.unidad === u);
   const pedidos = u && dada ? [...new Set(todas.filter(q => q.unidad === u).map(q => q.tema))] : TEMAS[p.get('tema')] ? [p.get('tema')] : Object.keys(TEMAS);
   $('temas').innerHTML = Object.entries(TEMAS).map(([k, t]) => `<label class="op" style="--k:var(--${k})"><input type="checkbox" name="tema" value="${k}" ${pedidos.includes(k) ? 'checked' : ''}><span>${t} <em>${todas.filter(q => q.tema === k).length}</em></span></label>`).join('');
-  unidades(u || ''); contar();
+  unidades(u || '');
+  $('proceso').innerHTML = '<option value="">Todos los procesos</option>' + procesos.map(x => `<option value="${esc(x.id)}">${esc(x.t)}</option>`).join('');
+  if (procesos.some(x => x.id === p.get('proceso'))) $('proceso').value = p.get('proceso');
+  contar();
 } catch (e) { console.error(e); errorCarga($('form')); }

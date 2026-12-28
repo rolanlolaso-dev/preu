@@ -33,7 +33,7 @@ if (p) {
   <section class="banda rosa"><div class="in">
     <h2>Sus hitos en la línea de tiempo</h2><div class="separa">${enlacesHitos(p.hi.map(hito).sort((a, b) => a.a - b.a))}</div>
     <div class="aviso separa"><h3>Para la PAES</h3><p>${esc(p.p)}</p></div>
-    <p><a class="btn" href="/practica/?unidad=${encodeURIComponent(p.u)}">Practicar esta unidad</a></p>
+    <p><a class="btn" href="/practica/?proceso=${p.id}">Practicar este proceso</a> <a class="btn claro" href="/practica/?unidad=${encodeURIComponent(p.u)}">Practicar la unidad completa</a></p>
     <h3 class="separa">Fuentes</h3>${fuentes(p.fu)}
   </div></section>
   <nav class="in vecinos" aria-label="Más procesos">${ant ? `<a href="/procesos/${ant.id}/"><small>Anterior</small>${esc(ant.t)}</a>` : '<span></span>'}${sig ? `<a href="/procesos/${sig.id}/"><small>Siguiente</small>${esc(sig.t)}</a>` : ''}</nav>`;

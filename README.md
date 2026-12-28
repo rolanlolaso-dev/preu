@@ -36,6 +36,8 @@ Importa el repositorio en https://vercel.com/new, deja «Framework Preset» en �
 
 Campos de cada pregunta: `id` (único, no se cambia nunca, porque el progreso lo usa), `tema` (`chile`, `mundo`, `ciudadania` o `economia`), `unidad`, `habilidad`, `fuentes`, `enunciado`, `alternativas` con su explicación y `hitos` de la línea de tiempo para repasar.
 
+Hay un banco por cada proceso de la historia de Chile. Llevan además `proceso` (el nombre de su carpeta en `procesos/`) y `titulo` al inicio, y cada pregunta tiene `respaldo`: la lista de fuentes `[texto, enlace]` que se muestra después de responder. El enlace es opcional.
+
 No se publican preguntas de DEMRE, ni iguales ni parafraseadas. Solo se enlaza a su página.
 
 ## Editar presidentes, personajes y procesos
