@@ -8,6 +8,38 @@ const F_MC = (n, titulo) => [`Memoria Chilena: ${titulo}`, `https://www.memoriac
 const F_CS = cap => [`Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo ${cap}`];
 const F_GZ = sec => [`Cristián Gazmuri, Historia de Chile 1891-1994 (RIL, 2012), sección ${sec}`];
 const F_LEY = n => [`Ley Chile, ley ${n}`, `https://www.bcn.cl/leychile/navegar?idLey=${n.replace('.', '')}`];
+// Libros. Se citan por autor, título y capítulo o tema.
+const L_EDU1 = cap => [`Sol Serrano, Macarena Ponce de León y Francisca Rengifo, Historia de la educación en Chile (1810-2010), tomo I (Taurus, 2012), capítulos ${cap}`];
+const L_JAK = ['Iván Jaksić, Rebeldes académicos. La filosofía chilena desde la Independencia hasta 1989 (Ediciones UDP, 2013), capítulo I'];
+const L_VILLAP = ['Sergio Villalobos, Portales, una falsificación histórica (Editorial Universitaria, 1989)'];
+const L_SALP = ['Gabriel Salazar, Diego Portales. Monopolista, sedicioso, demoledor (Editorial Universidad de Santiago, 2010)'];
+const L_VILLA10 = ['Sergio Villalobos, Tradición y reforma en 1810 (1961; RIL, 2006)'];
+const L_INDEP = ['Alfredo Jocelyn-Holt, La Independencia de Chile (1992)'];
+const L_SANM = ['Guillermo Máximo Cao, San Martín y el cruce de los Andes (Bärenhaus, 2019)'];
+const L_CONFED = ['Gonzalo Serrano del Pozo, Chile contra la Confederación. La guerra en provincias (RIL, 2017)'];
+const L_COPIAPO = ['Joaquín Fernández Abara, Regionalismo, liberalismo y rebelión. Copiapó en la Guerra Civil de 1859 (RIL, 2016)'];
+const L_PUEBLOS = ['La memoria olvidada. Historia de los pueblos indígenas de Chile (Publicaciones del Bicentenario, 2004)'];
+const L_CORRESP = ['Piero Castagneto, Corresponsales en campaña en la Guerra del Pacífico (RIL, 2015)'];
+const L_RECA = ['Julio Pinto Vallejos, Luis Emilio Recabarren. Una biografía histórica (LOM, 2013)'];
+const L_MUJERES = ['Ana María Stuven y Joaquín Fermandois (eds.), Historia de las mujeres en Chile, tomo 2 (Taurus, 2013)'];
+const L_MISTRAL = ['Jaime Quezada (comp.), Siete presidentes de Chile en la vida de Gabriela Mistral (Catalonia, 2018)'];
+const L_HURTADO = ['Alberto Hurtado, Un fuego que enciende otros fuegos, textos y reseña biográfica'];
+const L_GREMIAL = ['Verónica Valdivia, Nacionales y gremialistas. El parto de la nueva derecha política chilena, 1964-1973 (LOM, 2008)'];
+const L_OCULTA = ['Ascanio Cavallo, La historia oculta de la transición. Chile 1990-1998 (Uqbar, 2012)'];
+const L_TINSMAN = ['Heidi Tinsman, La tierra para el que la trabaja. Género, sexualidad y movilizaciones campesinas en la Reforma Agraria chilena (LOM, 2009)'];
+const L_MAYOL = ['Alberto Mayol, Big Bang. Estallido social 2019 (Catalonia, 2019)'];
+const L_DESPERTO = ['Chile despertó. Lecturas desde la Historia del estallido social de octubre (Universidad de Chile, 2019)'];
+const L_TOMANDO = ['Mario Garcés, Tomando su sitio. El movimiento de pobladores de Santiago, 1957-1970 (LOM, 2002)'];
+const L_MILITAR = ['Ascanio Cavallo, Manuel Salazar y Óscar Sepúlveda, La historia oculta del régimen militar'];
+const F_HLEY = (ley, n) => [`Historia de la Ley ${ley}, Biblioteca del Congreso Nacional`, `https://www.bcn.cl/historiadelaley/nc/historia-de-la-ley/${n}/`];
+const F_GOLPE = ['Biblioteca del Congreso Nacional, 50 años del golpe', 'https://www.bcn.cl/conmemoracion50-septiembre-1973/golpe_estado.html'];
+const F_DL3500 = ['Ley Chile, decreto ley 3.500 de 1980', 'https://www.bcn.cl/leychile/navegar?idNorma=7147'];
+const F_PENAL = ['Biblioteca del Congreso Nacional, Ley Fácil: reforma procesal penal', 'https://www.bcn.cl/portal/leyfacil/recurso/reforma-procesal-penal'];
+const F_ACUERDO = ['Biblioteca del Congreso Nacional, Acuerdo por la Paz Social y la Nueva Constitución', 'https://www.bcn.cl/procesoconstituyente/detalle_cronograma?id=f_cronograma-1'];
+const F_PLEB2020 = ['Biblioteca del Congreso Nacional, plebiscito nacional de 2020', 'https://www.bcn.cl/procesoconstituyente/plebiscito2020'];
+const F_PLEB2022 = ['Biblioteca del Congreso Nacional, plebiscito constitucional de 2022', 'https://www.bcn.cl/procesoconstituyente/plebiscito2022'];
+const F_PLEB2023 = ['La Tercera, 17 de diciembre de 2023: segundo rechazo a una propuesta constitucional', 'https://www.latercera.com/politica/noticia/gano-el-en-contra-chile-rechaza-por-segunda-vez-una-propuesta-constitucional/SQJKND5XNBFGTG5RY7OAN2VQTE/'];
+const F_PER90 = ['Biblioteca del Congreso Nacional, Historia política desde 1990', 'https://www.bcn.cl/historiapolitica/hitos_periodo/detalle_periodo.html?per=1990-2022'];
 
 const PRESIDENTES = [
   { id: 'blanco-encalada', n: 'Manuel Blanco Encalada', c: 'Blanco Encalada', v: '1790-1876', pt: 'Marino, con apoyo pipiolo', m: [['1826-07-09', '1826-09-09']],

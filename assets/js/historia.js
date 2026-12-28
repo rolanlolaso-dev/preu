@@ -12,6 +12,20 @@ export const aniosProceso = p => p.z ? `${p.a}–${p.z}` : `Desde ${p.a}`;
 export const persona = id => PRESIDENTES.find(p => p.id === id) || PERSONAJES.find(p => p.id === id);
 export const hito = id => CHILE.hitos.find(h => h.id === id);
 export const lista = l => `<ul>${l.map(t => `<li>${esc(t)}</li>`).join('')}</ul>`;
-export const fuentes = l => `<ul class="fuentes">${l.map(([t, u]) => `<li>${u ? `<a href="${esc(u)}">${esc(t)}</a>` : esc(t)}</li>`).join('')}</ul>`;
+// «{1,3}» dentro de un texto cita las fuentes 1 y 3 de su propia lista. `clave` distingue las listas que comparten página.
+const MARCA = /\{(\d+(?:,\d+)*)\}/g;
+export const sinCitas = t => t.replace(MARCA, '');
+export const cita = (t, l, clave = 'f') => esc(t).replace(MARCA, (_, n) => `<sup class="cita">${n.split(',').map(i => `<a href="#${clave}-${i}" data-ir="${clave}-${i}" title="${esc(l[i - 1][0])}" aria-label="Fuente ${i}">${i}</a>`).join(' ')}</sup>`);
+export const fuentes = (l, clave = 'f') => `<ol class="fuentes">${l.map(([t, u], i) => `<li id="${clave}-${i + 1}" tabindex="-1">${u ? `<a href="${esc(u)}">${esc(t)}</a>` : esc(t)}</li>`).join('')}</ol>`;
+export const enlacesTemas = l => `<ul class="temas">${l.map(t => `<li><a href="/procesos/${t.pr}/#${t.id}"><b>${esc(t.t)}</b><span>${esc(t.b)}</span></a></li>`).join('')}</ul>`;
+// En las fichas el # de la dirección indica la persona: estos enlaces se mueven dentro de la página sin cambiarlo.
+document.addEventListener('click', e => {
+  const a = e.target.closest('[data-ir]');
+  if (!a) return;
+  e.preventDefault();
+  const d = document.getElementById(a.dataset.ir);
+  d.scrollIntoView({ block: d.matches('li') ? 'center' : 'start' });
+  d.focus({ preventScroll: true });
+});
 export const enlacesPersonas = l => `<ul class="gente">${l.map(p => `<li><a href="/personajes/#${p.id}"><b>${esc(p.n)}</b><span>${p.m ? mandatos(p) : esc(p.o)}</span></a></li>`).join('')}</ul>`;
 export const enlacesHitos = l => `<ul class="hitos" style="--k:var(--chile)">${l.map(h => `<li><a href="/lineas-de-tiempo/#chile-${h.id}"><b>${h.a}</b> ${esc(h.t)}</a></li>`).join('')}</ul>`;

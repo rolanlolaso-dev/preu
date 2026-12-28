@@ -34,6 +34,25 @@
 .leyes dd{margin:2px 0 0}
 .fuentes{margin:0;padding-left:20px;font-size:16px;color:var(--suave)}
 .fuentes li{margin-bottom:7px}
+.fuentes li:focus{outline:2px solid var(--chile);outline-offset:4px}
+.cita{font-size:.68em;line-height:0;margin-left:1px;font-variant-numeric:tabular-nums}
+.cita a{padding:6px 2px;text-decoration:none;color:var(--chile);font-weight:700}
+.cita a:hover{text-decoration:underline}
+.temas{list-style:none;margin:0 0 8px;padding:0}
+.temas a,.tema summary{display:block;padding:12px 0;line-height:1.35;text-decoration:none}
+.temas a{border-bottom:1px solid var(--linea)}
+.temas a:hover b{text-decoration:underline}
+.temas b,.tema summary b{display:block}
+.temas span,.tema summary span{color:var(--suave);font-size:16px}
+.tema{border-top:2px solid var(--tinta);scroll-margin-top:12px}
+.tema summary{cursor:pointer;position:relative;padding-right:44px;list-style:none}
+.tema summary::-webkit-details-marker{display:none}
+.tema summary::after{content:"+";position:absolute;right:8px;top:8px;font-size:28px;font-weight:700;line-height:1;color:var(--chile)}
+.tema[open] summary::after{content:"−"}
+.tema summary b{font-size:21px}
+.tema .relato{max-width:68ch;padding:4px 0 30px}
+.vida{max-width:760px}
+#historia:focus{outline:none}
 .vecinos{display:flex;justify-content:space-between;gap:24px;padding-block:0 48px}
 .vecinos a{font-weight:750;padding:10px 0;line-height:1.3}
 .vecinos a:last-child{text-align:right}

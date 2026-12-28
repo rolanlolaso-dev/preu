@@ -1,11 +1,11 @@
 import { $, esc, contarEstudio } from './comun.js';
-import { mandatos, mandatosLargos, aniosProceso, persona, hito, fuentes, enlacesPersonas } from './historia.js';
+import { mandatos, mandatosLargos, aniosProceso, persona, hito, fuentes, cita, sinCitas, enlacesPersonas, enlacesTemas } from './historia.js';
 
 const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const main = document.getElementById('contenido');
 const titulo = document.title;
 const procesosDe = p => PROCESOS.filter(x => p.m ? x.pr.includes(p.id) : p.e.includes(x.id));
-for (const p of [...PRESIDENTES, ...PERSONAJES]) p.busca = norm([p.n, p.pt, p.o, p.r, p.q, ...p.h.map(h => h[1]), ...(p.l || []).flat()].join(' '));
+for (const p of [...PRESIDENTES, ...PERSONAJES]) p.busca = norm(sinCitas([p.n, p.pt, p.o, p.r, p.q, ...p.h.map(h => h[1]), ...(p.l || []).flat(), ...(VIDAS[p.id]?.l || []).flat(2)].join(' ')));
 const st = { q: '', tipo: 'todos' };
 
 const tarjeta = p => `<li><a href="#${p.id}"><b>${esc(p.n)}</b><span>${p.m ? mandatos(p) : esc(p.o)}</span></a></li>`;
@@ -43,26 +43,31 @@ function ficha(p) {
   document.title = `${p.n} | ${titulo}`;
   const grupo = p.m ? PRESIDENTES : PERSONAJES, i = grupo.indexOf(p), ant = grupo[i - 1], sig = grupo[i + 1];
   const relacionados = p.m ? PERSONAJES.filter(x => x.pr.includes(p.id)) : p.pr.map(persona);
+  const vida = VIDAS[p.id], temas = TEMAS.filter(t => t.g.includes(p.id));
   main.innerHTML = `<section class="banda rosa cabeza"><div class="in">
     <p><a href="#">Todas las fichas</a></p>
     <h1>${esc(p.n)}</h1>
     <dl class="datos">${p.m ? `<div><dt>Gobierno</dt><dd>${esc(mandatosLargos(p))}</dd></div><div><dt>Sector</dt><dd>${esc(p.pt)}</dd></div>` : `<div><dt>Quién fue</dt><dd>${esc(p.o)}</dd></div>`}<div><dt>Vida</dt><dd>${esc(p.v)}</dd></div></dl>
     <p class="entrada">${esc(p.r)}</p>
+    ${vida ? '<p><a class="btn" href="#historia" data-ir="historia">Leer su historia</a></p>' : ''}
   </div></section>
   <section class="banda"><div class="in ficha-cuerpo">
     <div>
       <h2>${p.m ? 'Principales hitos' : 'Qué hizo'}</h2>
-      <ol class="hechos">${p.h.map(([a, t, id]) => `<li><b>${a}</b><div><p>${esc(t)}</p>${id ? `<a href="/lineas-de-tiempo/#chile-${id}">${esc(hito(id).t)} en la línea de tiempo</a>` : ''}</div></li>`).join('')}</ol>
-      ${p.l?.length ? `<h2>Leyes y normas</h2><dl class="leyes">${p.l.map(([a, n, t]) => `<div><dt><span>${a}</span> ${esc(n)}</dt><dd>${esc(t)}</dd></div>`).join('')}</dl>` : ''}
+      <ol class="hechos">${p.h.map(([a, t, id]) => `<li><b>${a}</b><div><p>${cita(t, p.s)}</p>${id ? `<a href="/lineas-de-tiempo/#chile-${id}">${esc(hito(id).t)} en la línea de tiempo</a>` : ''}</div></li>`).join('')}</ol>
+      ${p.l?.length ? `<h2>Leyes y normas</h2><dl class="leyes">${p.l.map(([a, n, t]) => `<div><dt><span>${a}</span> ${esc(n)}</dt><dd>${cita(t, p.s)}</dd></div>`).join('')}</dl>` : ''}
     </div>
     <div>
-      <h2>${p.m ? 'Para entender su gobierno' : 'Por qué importa'}</h2><p>${esc(p.q)}</p>
+      <h2>${p.m ? 'Para entender su gobierno' : 'Por qué importa'}</h2><p>${cita(p.q, p.s)}</p>
       <div class="aviso"><h3>Para la PAES</h3><p>${esc(p.p)}</p></div>
       <h3>${procesosDe(p).length > 1 ? 'Sus procesos' : 'Su proceso'}</h3><ul class="gente">${procesosDe(p).map(x => `<li><a href="/procesos/${x.id}/"><b>${esc(x.t)}</b><span>${aniosProceso(x)}</span></a></li>`).join('')}</ul>
       ${relacionados.length ? `<h3>${p.m ? 'Personajes relacionados' : 'Presidentes relacionados'}</h3>${enlacesPersonas(relacionados)}` : ''}
+      ${temas.length ? `<h3>Para profundizar</h3>${enlacesTemas(temas)}` : ''}
       <h3>Fuentes</h3>${fuentes(p.s)}
     </div>
   </div></section>
+  ${vida ? `<section class="banda rosa" id="historia" tabindex="-1"><div class="in relato vida"><h2>Su historia</h2>${vida.l.map(([t, l]) => `<h3>${esc(t)}</h3>${l.map(x => `<p>${cita(x, vida.fu, 'v')}</p>`).join('')}`).join('')}
+    <h3>Fuentes de esta historia</h3>${fuentes(vida.fu, 'v')}</div></section>` : ''}
   <nav class="in vecinos" aria-label="Más fichas">${ant ? `<a href="#${ant.id}"><small>Anterior</small>${esc(ant.n)}</a>` : '<span></span>'}${sig ? `<a href="#${sig.id}"><small>Siguiente</small>${esc(sig.n)}</a>` : ''}</nav>`;
 }
 
