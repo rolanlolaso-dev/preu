@@ -198,6 +198,8 @@ function dibujar() {
 }
 function periodo(h) { const P = linea().periodos; let r = 0; P.forEach((p, i) => { if (h.a >= p.a) r = i; }); return r; }
 
+// Fuentes de un hito. Los libros van sin enlace; «nc» dice qué dato no se pudo confirmar.
+const fuentes = h => `<p class="foot">Fuentes: ${h.fu.map(([n, url]) => url ? `<a href="${esc(url)}">${esc(n)}</a>` : esc(n)).join('; ')}.${h.nc ? ` <b>Sin confirmar:</b> ${esc(h.nc)}` : ''}</p>`;
 function detalle() {
   const h = hito(st.l, st.sel), hs = visibles(), i = hs.findIndex(x => x.id === h.id);
   const ant = i < 0 ? null : hs[i - 1], sig = i < 0 ? hs[0] : hs[i + 1];
@@ -212,6 +214,7 @@ function detalle() {
   <div class="paes"><h3>Para la PAES</h3><p>${esc(h.p)}</p></div>
   ${rel.length ? `<div class="rel"><h3>${otra === 'chile' ? 'Conexión con Chile' : 'Conexión con el mundo'}</h3>${rel.map(r => `<button data-go="${otra}" data-id="${r.id}"><b>${r.a}</b> ${esc(r.t)}</button>`).join('')}</div>` : ''}
   <p class="practicar"><a class="btn" href="/practica/?unidad=${encodeURIComponent(unidadPractica(h))}">Practicar esta unidad</a></p>
+  ${fuentes(h)}
   <p class="foot">${h.ctx ? 'Contexto' : 'Temario'}: ${[...h.u].map(k => UNIDADES[k]).join('; ')}.${h.s ? ` Fuente: <a href="${esc(h.s[1])}">${esc(h.s[0])}</a>.` : ''}</p>`;
 }
 function centrar(suave) {
