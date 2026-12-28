@@ -2,20 +2,22 @@
 // Cada dato rige desde su año «a» hasta el dato siguiente. Toda cifra lleva su fuente en «s».
 // Si no hay una cifra confiable, se dice. No se estiman valores intermedios.
 {
-  const mc = (n, t) => ['Memoria Chilena, ' + t, 'https://www.memoriachilena.gob.cl/602/w3-article-' + n + '.html'];
+  const mc = (n, t, h = '') => ['Memoria Chilena, ' + t, 'https://www.memoriachilena.gob.cl/602/w3-article-' + n + '.html' + h];
+  const CR = '#cronologia'; // la cifra está en la cronología de esa página
   const ley = (n, t) => ['BCN, ' + t, 'https://www.bcn.cl/leychile/navegar?idLey=' + n];
   const norma = (n, t) => ['BCN, ' + t, 'https://www.bcn.cl/leychile/navegar?idNorma=' + n];
   const F = {
-    censos: mc(31530, 'Los censos de población en Chile'),
+    censos: mc(31530, 'Los censos de población en Chile, cronología', CR),
     censosIne: ['INE, Retratos de los censos', 'https://www.ine.gob.cl/docs/default-source/ine-ciudadano/definiciones-estad%C3%ADsticas/censo/tabla-retratos-de-los-censos.pdf'],
-    urbana: mc(750, 'Migración campo ciudad'),
+    urbana: mc(750, 'Migración campo ciudad, cronología', CR),
     censo2002: ['INE, Síntesis del censo 2002', 'https://www.ine.gob.cl/docs/default-source/censo-de-poblacion-y-vivienda/publicaciones-y-anuarios/2002/sintesiscensal-2002.pdf'],
     censo2017: ['INE, Síntesis del censo 2017', 'https://www.ine.gob.cl/docs/default-source/censo-de-poblacion-y-vivienda/publicaciones-y-anuarios/2017/publicaci%C3%B3n-de-resultados/sintesis-de-resultados-censo2017.pdf'],
     censo2024: ['INE, Primeros resultados del censo 2024', 'https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2025/03/27/primeros-resultados-del-censo-2024-18.480.432-personas-fueron-censadas-en-chile-manteni%C3%A9ndose-la-tendencia-de-envejecimiento-de-la-poblaci%C3%B3n'],
     cmf: ['CMF Educa, ¿Desde cuándo el peso es la moneda nacional?', 'https://www.cmfchile.cl/educa/621/w3-article-27157.html'],
-    inflacion: mc(3462, 'Inflación en Chile (1878-2002)'),
+    inflacion: mc(3462, 'Inflación en Chile (1878-2002), cronología', CR),
     hacienda: ['Ministerio de Hacienda, 200 años de historia, capítulo II', 'https://biblio.hacienda.cl/200-anos-del-ministerio-de-hacienda-de-la-republica-de-chile/capitulo-ii-1880-1925-el-ministerio-de-hacienda-durante-el-periodo-parlamentario'],
-    jornales: ['Agricultural workers’ standard of living during central Chile’s agrarian expansion, Revista de Historia Económica', 'https://doi.org/10.1017/S0212610921000100'],
+    bengoa: ['José Bengoa, Historia rural de Chile central, tomo II, LOM, 2015'],
+    inquilinos: ['Tancredo Pinochet, Inquilinos en la hacienda de Su Excelencia, 1916 (LOM, 2010)'],
     yanez: ['Juan Carlos Yáñez, Cuando los médicos hablaron de economía, 2019', 'https://scielo.org.mx/pdf/alhe/v26n2/2007-3496-alhe-26-02-955.pdf'],
     campesinos: ['Dirección del Trabajo, estudio sobre la sindicalización campesina', 'https://www.dt.gob.cl/portal/1629/articles-114046_recurso_1.pdf'],
     haciendaRural: mc(695, 'La hacienda (1830-1930)'),
@@ -23,10 +25,10 @@
     vitales: ['INE, Estadísticas vitales', 'https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2025/03/17/estad%C3%ADsticas-vitales-fecundidad-en-chile-sigue-bajo-del-nivel-de-reemplazo-generacional'],
     infantil: ['Llorca-Jaña y otros, Mortalidad general e infantil en Chile, Revista Médica de Chile, 2021', 'https://www.revistamedicadechile.cl/index.php/rmedica/article/download/8901/7133/113294'],
     epidemias: mc(93708, 'Epidemias'),
-    vacuna: mc(545921, 'La vacunación en Chile (1805-1923)'),
-    medicina: mc(31485, 'Profesionalización de la medicina en Chile'),
+    vacuna: mc(545921, 'La vacunación en Chile (1805-1923), cronología', CR),
+    medicina: mc(31485, 'Profesionalización de la medicina en Chile, cronología', CR),
     saludPob: mc(97698, 'Salud de la población'),
-    laboral: mc(3633, 'Orígenes de la legislación laboral en Chile'),
+    laboral: mc(3633, 'Orígenes de la legislación laboral en Chile, cronología', CR),
     minsal: ['Ministerio de Salud, Hitos de la salud chilena', 'https://www.minsal.cl/hitos-de-la-salud-chilena/'],
     trigo: mc(94448, 'Exportación de trigo'),
     ciclos: mc(727, 'Los ciclos mineros del cobre y la plata (1820-1880)'),
@@ -34,9 +36,11 @@
     granMineria: mc(3632, 'Origen de la gran minería del cobre'),
     nacionalizacion: mc(3622, 'La nacionalización de la gran minería del cobre'),
     corfo: mc(3508, 'Corporación de Fomento a la Producción'),
-    pinto: ['Gabriel Salazar y Julio Pinto, Historia contemporánea de Chile III, LOM, 2002'],
+    pinto: ['Gabriel Salazar y Julio Pinto, Historia contemporánea de Chile, tomo III, LOM, 2002'],
     bcentral: ['Banco Central, 100 años de política económica y comercio exterior', 'https://www.bcentral.cl/w/blog/100-anios-de-politica-economica-y-comercio-exterior-de-chile']
   };
+
+  const conPag = ([t, u], n, pre = 'p. ') => [`${t}, ${pre}${n}`, u];
 
   const POBLACION = [
     { a: 1813, n: 823685, parcial: 1, d: 'El censo de 1813 no incluyó Santiago ni Concepción, por lo que el país tenía más habitantes que esa cifra.', s: [F.censos] },
@@ -62,26 +66,27 @@
   ];
 
   const MONEDA = [
-    { a: 1810, v: 'Reales y pesos de plata', c: 'Sistema heredado de la Colonia', d: 'En 1817, tras la Independencia, se acuñaron las primeras monedas de plata de un peso.', s: [F.cmf] },
+    { a: 1810, v: 'Reales y pesos de plata', c: 'Sistema heredado de la Colonia', d: 'En 1817, durante la Independencia, se acuñaron las primeras monedas de plata de un peso.', s: [F.cmf] },
     { a: 1851, v: 'Peso decimal', c: 'Un peso se divide en 100 centavos', d: 'Desde 1860 los bancos privados también emitieron billetes, que se podían cambiar por oro o plata.', s: [F.cmf] },
     { a: 1878, v: 'Peso de papel', c: 'El billete ya no se cambia por metal', d: 'La inconvertibilidad se decretó en la crisis de 1878. Se volvió al oro en 1895, pero duró solo hasta 1898. El peso perdió valor durante el período.', s: [F.inflacion, F.hacienda] },
     { a: 1925, v: 'Peso del Banco Central', c: 'El Banco Central se creó en 1925', d: 'El patrón oro terminó en 1932. Desde mediados de los años cuarenta la inflación se volvió crónica.', s: [F.cmf, F.inflacion] },
     { a: 1960, v: 'Escudo (E°)', c: '1 escudo = 1.000 pesos antiguos', d: 'La Ley 13.305 de 1959 creó la nueva unidad y comenzó a usarse en 1960. En 1973 la inflación anual llegó a 606,1%.', s: [ley(13305, 'Ley 13.305'), F.cmf, F.inflacion] },
-    { a: 1975, v: 'Peso actual ($)', c: '1 peso = 1.000 escudos', d: 'Rige desde el 29 de septiembre de 1975. Un peso actual equivale legalmente a 1.000.000 de pesos anteriores a 1960. La inflación bajó a un dígito en los años noventa.', s: [norma(6492, 'Decreto Ley 1.123'), F.inflacion] }
+    { a: 1975, v: 'Peso actual ($)', c: '1 peso = 1.000 escudos', d: 'Rige desde el 29 de septiembre de 1975. Un peso actual equivale legalmente a 1.000.000 de pesos anteriores a 1960. La inflación bajó a un dígito en 1998.', s: [norma(6492, 'Decreto Ley 1.123'), F.inflacion] }
   ];
 
   const NO = 'No existía';
   const SALARIO = [
     { a: 1810, v: NO, c: 'Sin cifra nacional confiable de salarios', d: 'En el campo, muchos inquilinos recibían regalías, como el uso de tierra, en vez de dinero.', s: [F.haciendaRural] },
-    { a: 1846, v: NO, c: 'Un peón ganaba de 20 a 25 centavos al día (1846-1850)', d: 'Estimación del historiador Arnold Bauer para 1846-1850. Los inquilinos recibían sobre todo regalías y no dinero.', s: [F.jornales, F.haciendaRural] },
-    { a: 1873, v: NO, c: 'Un peón ganaba de 50 a 80 centavos al día (1873-1876)', d: 'Estimaciones de la época para peones agrícolas entre 1873 y 1876.', s: [F.jornales] },
-    { a: 1896, v: NO, c: 'Un peón ganaba de 40 a 45 centavos al día (1896-1900)', d: 'Estimación de Arnold Bauer para 1896-1900. Otra fuente de 1899 registra de 50 a 70 centavos durante la cosecha.', s: [F.jornales] },
-    { a: 1924, v: 'En la ley, no en la práctica', c: 'Primeras leyes laborales', d: 'La legislación de 1924 incluyó una fórmula de salario mínimo que casi no se aplicó.', s: [F.yanez, F.laboral] },
-    { a: 1934, v: 'Solo para el salitre', c: 'Ley 5.350, obreros salitreros', d: 'La ley ordenó que comisiones mixtas fijaran el mínimo, pero estas tardaron en instalarse.', s: [F.yanez] },
-    { a: 1937, v: 'Sueldo vital', c: 'Solo para empleados particulares', d: 'La Ley 6.020 dejó fuera a los obreros. El salario medio en la industria de Santiago era de $14,40 diarios en 1937.', s: [F.yanez] },
-    { a: 1953, v: 'Mínimo agrícola', c: 'Se suma al sueldo vital de los empleados', d: 'El DFL 244 fijó un régimen de salario mínimo para obreros agrícolas. Era inferior al que tendrían después los obreros urbanos.', s: [F.campesinos] },
+    { a: 1885, v: NO, c: 'Peón de 25 a 30 centavos al día en un fundo de Talca', d: 'Es el jornal máximo del peón que cada inquilino debía aportar a la hacienda Numpay; a otros se les podía pagar más. Es el caso de un solo fundo, no un promedio nacional.', s: [conPag(F.bengoa, 100), F.haciendaRural] },
+    { a: 1892, v: NO, c: 'Peón: 65 centavos al día en Macul', d: 'Lo cuenta el viajero Octavio Velasco del Real, en un libro de 1892 sobre la hacienda Cousiño Macul. Los inquilinos ganaban 55 centavos, pero tenían vivienda y un pedazo de tierra. Es un solo fundo, no un promedio nacional.', s: [conPag(F.bengoa, 63)] },
+    { a: 1910, v: NO, c: 'Peón: 70 centavos al día en Yáquil', d: 'En esa hacienda de Colchagua, el inquilino ganaba 60 centavos y tenía casa, tierra para sembrar y comida los días de trabajo. Es un solo fundo, no un promedio nacional.', s: [conPag(F.bengoa, 137)] },
+    { a: 1916, v: NO, c: 'Peón: $1 al día en la hacienda del Presidente', d: 'El periodista Tancredo Pinochet visitó disfrazado la hacienda del Presidente Sanfuentes. El mayordomo le dijo que el trabajador de afuera ganaba un peso y el inquilino, 60 centavos. Es un solo fundo, no un promedio nacional.', s: [conPag(F.inquilinos, 'crónica del 17 de marzo de 1916', '')] },
+    { a: 1924, v: 'En la ley, no en la práctica', c: 'Ley 4.053, primeras leyes laborales', d: 'El artículo 22 ordenaba un mínimo de entre dos tercios y tres cuartos del salario normal, fijado cada año por una comisión de obreros y patrones. No cubría la agricultura, el servicio doméstico ni el comercio, y casi no se aplicó.', s: [ley(4053, 'Ley 4.053, artículos 1 y 22'), F.yanez] },
+    { a: 1934, v: '$10 al día, solo en el salitre', c: '$15 para casados y padres de familia', d: 'La Ley 5.350 fijó ese mínimo transitorio para los obreros del salitre, mientras se aplicaba el sistema de comisiones mixtas de patrones y obreros.', s: [ley(5350, 'Ley 5.350, artículo 48 y transitorio')] },
+    { a: 1937, v: 'Sueldo vital', c: 'Solo para empleados particulares', d: 'La Ley 6.020 cubría a los empleados particulares, no a los obreros. El salario medio en la industria de Santiago era de $14,40 diarios en 1937.', s: [ley(6020, 'Ley 6.020, artículo 1'), F.yanez] },
+    { a: 1953, v: 'Mínimo agrícola', c: 'Se suma al sueldo vital de los empleados', d: 'El DFL 244 creó un salario mínimo para los obreros agrícolas. Al menos el 25% debía pagarse en dinero.', s: [norma(5174, 'DFL 244'), F.campesinos] },
     { a: 1956, v: '$50 por hora', c: 'Monto de 1956 para obreros urbanos', d: 'Regía para la industria, el comercio y los servicios del Estado, y después se reajustó. Son pesos anteriores al escudo. Los obreros agrícolas siguieron con un mínimo aparte y más bajo.', s: [ley(12006, 'Ley 12.006'), F.campesinos] },
-    { a: 1965, v: 'Igual en campo y ciudad', c: 'Obreros agrícolas e industriales', d: 'La Ley 16.250 igualó el mínimo agrícola con el de la industria y el comercio. No incluimos el monto, porque cambiaba con frecuencia.', s: [F.campesinos] },
+    { a: 1965, v: 'Igual en campo y ciudad', c: 'Obreros agrícolas e industriales', d: 'Desde el 1 de mayo de 1965, la Ley 16.250 extendió al campo el mínimo de la industria y el comercio, con al menos un 75% pagado en dinero. No incluimos el monto, porque cambiaba con frecuencia.', s: [ley(16250, 'Ley 16.250, artículo 80'), F.campesinos] },
     { a: 1974, v: 'E° 18.000 al mes', c: 'Nace el ingreso mínimo mensual', d: 'Se fijó para la jornada completa desde enero de 1974. Con el cambio de moneda de 1975, 18.000 escudos pasaron a ser 18 pesos.', s: [norma(5929, 'Decreto Ley 275')] },
     { a: 1987, m: 11335, s: [ley(18647, 'Ley 18.647')] },
     { a: 1990, m: 26000, d: 'En junio de 1990 subió de $18.000 a $26.000.', s: [['Ley 18.981', 'https://docs.chile.justia.com/nacionales/leyes/ley-n-18-981.pdf']] },
@@ -129,7 +134,7 @@
     { a: 1825, v: 'Cobre y plata', c: 'Chañarcillo se descubre en 1832', d: 'La demanda británica impulsó los envíos de cobre. La plata de Chañarcillo enriqueció a Copiapó.', s: [F.ciclos] },
     { a: 1848, v: 'Trigo, plata y cobre', c: 'Se vende a California, Australia e Inglaterra', d: 'Tres productos concentraban la exportación. Gran Bretaña compraba entre el 50% y el 75% del total. En la década de 1870 Chile fue el primer exportador mundial de cobre.', s: [F.trigo, F.ciclos, F.pinto] },
     { a: 1874, v: 'Crisis de las exportaciones', c: 'Caen el trigo, la plata y el cobre', d: 'Bajaron los precios internacionales. Estados Unidos y Argentina producían trigo más barato.', s: [F.ciclos, F.trigo] },
-    { a: 1880, v: 'Salitre', c: 'Casi la mitad de los ingresos del Estado hacia 1890', d: 'La Guerra del Pacífico entregó a Chile las provincias salitreras. En 1902 el salitre era el 76,4% de las exportaciones. El salitre sintético y la crisis de 1929 cerraron el ciclo.', s: [F.salitre, F.hacienda] },
+    { a: 1880, v: 'Salitre', c: 'Casi la mitad de los ingresos del Estado hacia 1890', d: 'La Guerra del Pacífico entregó a Chile las provincias salitreras. Durante el gobierno de Germán Riesco (1901-1906), su ministro de Hacienda calculó que el salitre era el 76,4% de las exportaciones. El salitre sintético y la crisis de 1929 cerraron el ciclo.', s: [F.salitre, F.hacienda, F.bcentral] },
     { a: 1930, v: 'Fin del ciclo del salitre', c: 'Las exportaciones cayeron 78,3% hasta 1932', d: 'La caída se mide respecto de 1927-1929. El cobre ya era el principal producto exportado desde la segunda mitad de los años veinte.', s: [F.pinto, F.bcentral] },
     { a: 1939, v: 'Cobre e industria nacional', c: 'La Corfo se crea en 1939', d: 'El Estado impulsó la electricidad (Endesa), el acero (CAP) y el petróleo (ENAP). A mediados de los años cincuenta la gran minería del cobre aportaba cerca del 60% de las exportaciones.', s: [F.corfo, F.pinto] },
     { a: 1971, v: 'Cobre nacionalizado', c: 'Ley aprobada el 11 de julio de 1971', d: 'El Congreso aprobó por unanimidad la nacionalización de la gran minería. Los demás productos eran solo el 9,5% de las exportaciones.', s: [F.nacionalizacion, F.pinto] },
@@ -154,11 +159,11 @@
   function datos(y) {
     const p = en(POBLACION, y) || POBLACION[0], w = en(SALARIO, y), sa = en(SALUD, y), vi = en(VIDA, y), mi = en(INFANTIL, y);
     let vida = 'Sin cifras nacionales', bebes = 'No hay registros comparables', sf = [];
-    if (y >= 1850) { vida = 'Hasta 28 años de vida'; bebes = 'Morían más de 300 de cada 1.000 bebés'; sf = [F.epidemias]; }
+    if (y >= 1850) { vida = 'Hasta 28 años de vida'; bebes = 'Sin registro exacto de muertes de bebés'; sf = [F.epidemias, F.saludPob]; }
     if (mi) { bebes = `${num(mi.n)} de cada 1.000 bebés ${mi.a === 2022 ? 'mueren' : 'morían'} antes del año`; sf.push(mi.a === 2022 ? F.vitales : F.infantil); }
-    if (vi) { vida = `${num(vi.n, 1)} años de vida`; sf = sf.filter(f => f !== F.epidemias); if (!mi) sf.push(F.epidemias); sf.push(vi.a === 2022 ? F.vitales : F.tablas); }
+    if (vi) { vida = `${num(vi.n, 1)} años de vida`; sf = mi ? sf.filter(f => f !== F.epidemias && f !== F.saludPob) : sf; sf.push(vi.a === 2022 ? F.vitales : F.tablas); }
     const medida = vi ? `Esperanza de vida al nacer de ${vi.t}. ` : y >= 1850 ? 'La esperanza de vida es la de los hombres en la segunda mitad del siglo XIX. ' : '';
-    const bebesNota = mi && mi.z > mi.a ? `La mortalidad infantil es el promedio de ${mi.a}-${mi.z}. ` : mi ? `La mortalidad infantil es de ${mi.a}. ` : '';
+    const bebesNota = mi && mi.z > mi.a ? `La mortalidad infantil es el promedio de ${mi.a}-${mi.z}. ` : mi ? `La mortalidad infantil es de ${mi.a}. ` : y >= 1850 ? 'Las muertes de menores de un año no se registraban aparte. Memoria Chilena menciona más de 300 por cada 1.000, pero en una página las refiere a nacidos vivos y en otra a menores de diez años, por eso no usamos esa cifra. ' : '';
     return [
       ficha('Población', num(p.n), `Censo de ${p.a}${p.parcial ? ', incompleto' : ''}${p.u ? `. ${num(p.u, p.u % 1 ? 1 : 0)}% urbana` : ''}`, { s: p.s, d: `La cifra es la del último censo hecho hasta ese año${p.a > y ? '; como no hay uno anterior, se muestra el de 1813' : ''}. ${p.d || ''}` }),
       ficha('Moneda', en(MONEDA, y).v, en(MONEDA, y).c, en(MONEDA, y)),
@@ -168,6 +173,10 @@
     ];
   }
   const fuentes = s => s.map(([t, u]) => u ? `<a href="${u}">${t}</a>` : t).join('; ');
+
+  // Cita breve bajo cada dato: «Memoria Chilena, INE». La referencia completa va en el detalle.
+  const cita = s => [...new Map([...s].reverse().map(([t, u]) => [t.split(',')[0], [t, u]])).entries()].reverse()
+    .map(([n, [t, u]]) => u ? `<a href="${u}" title="${t}">${n}</a>` : n).join(', ');
 
   const INI = 1810;
   const tira = document.getElementById('ind'), cambio = document.getElementById('cambio');
@@ -252,7 +261,7 @@
     const f = datos(anio), r = document.getElementById('ind-r');
     document.getElementById('ind-y').textContent = anio;
     r.value = anio;
-    document.getElementById('ind-f').innerHTML = f.map(x => `<div><dt>${x.t}</dt><dd><b>${x.v}</b><span>${x.c}</span></dd></div>`).join('');
+    document.getElementById('ind-f').innerHTML = f.map(x => `<div><dt>${x.t}</dt><dd><b>${x.v}</b><span>${x.c}</span><small>Fuente: ${cita(x.s)}</small></dd></div>`).join('');
     document.getElementById('ind-d').innerHTML = f.map(x => `<section><h3>${x.t}</h3><p>${x.d}</p><p class="nota">Fuente: ${fuentes(x.s)}.</p></section>`).join('');
     graficos();
   }
