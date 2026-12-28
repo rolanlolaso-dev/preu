@@ -20,10 +20,10 @@ Importa el repositorio en https://vercel.com/new, deja «Framework Preset» en �
 | --- | --- |
 | Nombre del preu y menú | `assets/js/marco.js` |
 | Colores | inicio de `assets/css/sitio.css` |
-| Preguntas | `datos/preguntas/` |
-| Hitos de las líneas de tiempo | `lineas-de-tiempo/datos-chile.js` y `datos-universal.js` |
 | Fichas de presidentes y personajes | `personajes/datos-presidentes.js` y `datos-personajes.js` |
 | Procesos históricos | `procesos/datos-procesos.js` |
+| Preguntas | `datos/preguntas/` |
+| Hitos de las líneas de tiempo | `lineas-de-tiempo/datos-chile.js` y `datos-universal.js` |
 | Enlaces a pruebas de DEMRE | `datos/pruebas-oficiales.json` |
 
 ## Agregar preguntas
