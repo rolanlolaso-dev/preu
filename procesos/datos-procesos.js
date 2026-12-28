@@ -42,7 +42,8 @@ const PROCESOS = [
   { id: 'conservador', t: 'Período conservador', a: 1830, z: 1861, x: 'Orden, autoridad presidencial y expansión económica',
     r: 'Los vencedores de Lircay construyeron un Estado centralizado con presidentes muy poderosos. El país creció y se modernizó, mientras la oposición exigía libertades.',
     s: [
-      ['El orden portaliano', ['Diego Portales controló el ejército, formó milicias civiles y persiguió a los opositores. La Constitución de 1833 dio al presidente un mandato de cinco años con reelección, amplias facultades y la posibilidad de gobernar con estados de sitio. Solo votaban hombres con propiedad o ingresos y que supieran leer.{1,2}']],
+      ['El orden portaliano', ['Diego Portales controló el ejército, formó milicias civiles y persiguió a los opositores. La Constitución de 1833 dio al presidente un mandato de cinco años con reelección, amplias facultades y la posibilidad de gobernar con estados de sitio. Solo votaban hombres con propiedad o ingresos y que supieran leer.{1,2}',
+        'No todos aceptan la imagen de un Estado fuerte creado por Portales. Alfredo Jocelyn-Holt sostiene que el orden se apoyó sobre todo en la jerarquía social y en la élite, y que fue más frágil de lo que se cree.{7}']],
       ['Guerra y prestigio', ['La Confederación Perú-Boliviana parecía una amenaza política y comercial. La guerra comenzó en 1836. El asesinato de Portales en 1837 aumentó el apoyo al conflicto, y la victoria de Yungay en 1839 fortaleció al gobierno.{1,6}']],
       ['Plata, trigo y ferrocarriles', ['Chañarcillo dio plata desde 1832 y el cobre del Norte Chico se vendió en Europa. El trigo llegó a California y Australia. En 1851 comenzó a operar el tren de Caldera a Copiapó. Valparaíso se convirtió en un gran puerto del Pacífico.{1}']],
       ['Educación, leyes y territorio', ['La Universidad de Chile y la Escuela Normal nacieron en 1842. El Código Civil se aprobó en 1855 y la ley de instrucción primaria en 1860. El Estado se instaló en Magallanes y llevó colonos alemanes a Valdivia y Llanquihue, en tierras que a menudo ya estaban habitadas.{1,5}']],
@@ -55,7 +56,7 @@ const PROCESOS = [
     d: [['Autoritarismo presidencial', 'Predominio del presidente sobre el Congreso, las provincias y las elecciones.'], ['Voto censitario', 'Derecho a voto condicionado a propiedad o renta.'], ['Patronato', 'Facultad que el Estado reclamaba para intervenir en nombramientos de la Iglesia.']],
     pr: ['prieto', 'bulnes', 'manuel-montt'], hi: ['plata', 'const1833', 'confederacion', 'uch', 'colonizacion', 'trigo', 'ferrocarril', 'guerras-montt', 'cod-civil', 'sacristan', 'instr1860'],
     p: 'Combina siempre las dos caras: estabilidad y crecimiento junto a exclusión política y represión.', u: 'Chile durante el siglo XIX',
-    fu: [F_CS('3 y 4'), F_MC(3358, 'Diego Portales'), F_CS(5), F_MC(3591, 'Manuel Montt'), F_MC(676, 'La colonización alemana'), L_CONFED] },
+    fu: [F_CS('3 y 4'), F_MC(3358, 'Diego Portales'), F_CS(5), F_MC(3591, 'Manuel Montt'), F_MC(676, 'La colonización alemana'), L_CONFED, L_PESO('I, III y IV')] },
 
   { id: 'liberal', t: 'Período liberal', a: 1861, z: 1891, x: 'Más libertades, un Estado laico en formación y un territorio que se expande',
     r: 'Los liberales redujeron el poder presidencial y el de la Iglesia. Al mismo tiempo, Chile ocupó la Araucanía y conquistó el norte salitrero en la Guerra del Pacífico.',

@@ -15,6 +15,7 @@ const L_JAK = ['Iván Jaksić, Rebeldes académicos. La filosofía chilena desde
 const L_VILLAP = ['Sergio Villalobos, Portales, una falsificación histórica (Editorial Universitaria, 1989)'];
 const L_SALP = ['Gabriel Salazar, Diego Portales. Monopolista, sedicioso, demoledor (Editorial Universidad de Santiago, 2010)'];
 const L_VILLA10 = ['Sergio Villalobos, Tradición y reforma en 1810 (1961; RIL, 2006)'];
+const L_PESO = cap => [`Alfredo Jocelyn-Holt, El peso de la noche. Nuestra frágil fortaleza histórica (Ariel-Planeta, 1997; ed. digital 2014), capítulo ${cap}`];
 const L_INDEP = ['Alfredo Jocelyn-Holt, La Independencia de Chile (1992)'];
 const L_SANM = ['Guillermo Máximo Cao, San Martín y el cruce de los Andes (Bärenhaus, 2019)'];
 const L_CONFED = ['Gonzalo Serrano del Pozo, Chile contra la Confederación. La guerra en provincias (RIL, 2017)'];

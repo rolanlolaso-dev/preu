@@ -18,8 +18,11 @@ const VIDAS = {
         'Regresó al ministerio en septiembre de 1835 y empujó la guerra contra la Confederación Perú-Boliviana.{4}']],
       ['Quillota y el cerro Barón', ['La guerra era impopular y Portales la sostuvo con consejos de guerra y ejecuciones. El 3 de junio de 1837 fue a pasar revista al regimiento Maipú, en Quillota. Lo mandaba el coronel José Antonio Vidaurre, un hombre de su confianza, que se sublevó y lo tomó preso.{1,4}',
         'Los rebeldes avanzaron hacia Valparaíso con él engrillado. En la madrugada del 6 de junio, cuando comenzaba el combate en el Barón, lo bajaron del coche y lo mataron. Tenía 35 heridas de bayoneta.{4}',
-        'Tuvo un funeral de Estado, pero no todos lo lloraron. El culto a su figura creció recién desde la década de 1850.{4}']]],
-    fu: [F_MC(3358, 'Diego Portales Palazuelos (1793-1837)'), L_VILLAP, L_SALP, F_CS(3)] },
+        'Tuvo un funeral de Estado, pero no todos lo lloraron. El culto a su figura creció recién desde la década de 1850.{4}']],
+      ['El Portales de Jocelyn-Holt', ['Alfredo Jocelyn-Holt le dedica dos capítulos de El peso de la noche. Lo llama «un romántico, escéptico del poder». Se apoya en sus cartas, que son cerca de seiscientas: ahí se burla de los que mandan, desconfía de las leyes y repite que lo suyo son los negocios.{5}',
+        'Para él, Portales fue un dictador en el sentido clásico: alguien que toma el mando para resolver una crisis y después lo suelta. No fue un caudillo, porque le faltaba carisma y no representaba a un grupo en especial. Tampoco dejó un sistema propio. Sus ideas de fondo eran republicanas y liberales, aunque gobernara con mano dura.{5}',
+        'También baja su protagonismo. Actuó junto a Egaña, Rengifo, Tocornal, Bello y Prieto, y estuvo poco tiempo en el poder. Lo que creció después fue el mito, porque cada época usó a Portales para explicar la historia de Chile: unos como fundador del orden, otros como tirano.{5}']]],
+    fu: [F_MC(3358, 'Diego Portales Palazuelos (1793-1837)'), L_VILLAP, L_SALP, F_CS(3), L_PESO('III')] },
   'andres-bello': {
     l: [
       ['Caracas', ['Nació en Caracas el 29 de noviembre de 1781, hijo de un abogado. En 1797 entró a la universidad de su ciudad.{1} En 1810, cuando Caracas formó su propia junta, lo enviaron a Londres como secretario de una misión encabezada por Simón Bolívar.{1}']],
