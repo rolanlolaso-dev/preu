@@ -1,0 +1,1173 @@
+{
+ "preguntas": [
+  {
+   "id": "e3-c01",
+   "tema": "ciudadania",
+   "unidad": "Estado, democracia y ciudadanía",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«[…] que esta nación, bajo la guía de Dios, tenga un nuevo nacimiento de la libertad, y que el gobierno del pueblo, por el pueblo y para el pueblo no desaparezca de la Tierra».",
+     "referencia": "Abraham Lincoln, discurso de Gettysburg, 19 de noviembre de 1863 (traducción propia)."
+    }
+   ],
+   "enunciado": "¿Qué principio de la democracia expresa la frase «por el pueblo»?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Las decisiones deben quedar en manos de expertos.",
+     "correcta": false,
+     "explicacion": "El fragmento no entrega el gobierno a especialistas, sino al conjunto del pueblo."
+    },
+    {
+     "letra": "B",
+     "texto": "El gobierno debe orientarse al bienestar de todos.",
+     "correcta": false,
+     "explicacion": "Esa idea corresponde a «para el pueblo», que se refiere al fin del gobierno."
+    },
+    {
+     "letra": "C",
+     "texto": "La autoridad política proviene de un mandato divino.",
+     "correcta": false,
+     "explicacion": "La mención religiosa acompaña al discurso, pero el poder se atribuye al pueblo."
+    },
+    {
+     "letra": "D",
+     "texto": "La ciudadanía participa en el ejercicio del poder.",
+     "correcta": true,
+     "explicacion": "«Por el pueblo» indica quién gobierna: la ciudadanía, de forma directa o mediante representantes."
+    }
+   ],
+   "hitos": [
+    "universal-secesion"
+   ],
+   "respaldo": [
+    [
+     "Texto del discurso, National Constitution Center",
+     "https://constitutioncenter.org/declaration/primary-sources/gettysburg-address"
+    ]
+   ]
+  },
+  {
+   "id": "e3-c02",
+   "tema": "ciudadania",
+   "unidad": "Institucionalidad democrática en Chile",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En Chile, muchas leyes se aprueban con la mayoría de los parlamentarios presentes en la sala. En cambio, para reformar la Constitución se necesita el voto de cuatro séptimos de los diputados y senadores en ejercicio. ¿Qué busca esta diferencia?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Que las leyes comunes tengan mayor jerarquía que la Constitución.",
+     "correcta": false,
+     "explicacion": "Ocurre lo contrario: la Constitución es la norma superior y por eso cuesta más cambiarla."
+    },
+    {
+     "letra": "B",
+     "texto": "Que la Constitución permanezca sin cambios en el tiempo.",
+     "correcta": false,
+     "explicacion": "La norma permite reformarla. Solo exige más votos que una ley común."
+    },
+    {
+     "letra": "C",
+     "texto": "Que las reglas básicas del Estado cambien solo con acuerdos amplios.",
+     "correcta": true,
+     "explicacion": "Un quórum más alto da estabilidad a la Constitución y exige convencer a más sectores."
+    },
+    {
+     "letra": "D",
+     "texto": "Que el Presidente decida qué reformas se pueden discutir.",
+     "correcta": false,
+     "explicacion": "El quórum se refiere a los votos del Congreso, no a una decisión del Presidente."
+    }
+   ],
+   "hitos": [
+    "chile-const1980"
+   ],
+   "respaldo": [
+    [
+     "Ley 21.481, que fija el quórum de cuatro séptimos (2022)",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1180303"
+    ]
+   ]
+  },
+  {
+   "id": "e3-c03",
+   "tema": "ciudadania",
+   "unidad": "Institucionalidad democrática en Chile",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "El Congreso aprueba un proyecto que permite revisar la correspondencia privada sin orden judicial. Antes de que se promulgue, una cuarta parte de los diputados en ejercicio solicita que se declare contrario a la Constitución. ¿Qué institución debe resolver esta solicitud?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La Contraloría General, que audita el uso de recursos fiscales.",
+     "correcta": false,
+     "explicacion": "La Contraloría revisa la legalidad de los actos de la administración, no los proyectos de ley."
+    },
+    {
+     "letra": "B",
+     "texto": "El Servicio Electoral, que administra las votaciones populares.",
+     "correcta": false,
+     "explicacion": "El Servel organiza y supervisa elecciones y plebiscitos."
+    },
+    {
+     "letra": "C",
+     "texto": "El Ministerio Público, que dirige la investigación penal.",
+     "correcta": false,
+     "explicacion": "El Ministerio Público investiga delitos. No revisa si un proyecto respeta la Constitución."
+    },
+    {
+     "letra": "D",
+     "texto": "El Tribunal Constitucional, que controla los proyectos de ley.",
+     "correcta": true,
+     "explicacion": "Una de sus atribuciones es resolver cuestiones de constitucionalidad durante la tramitación de un proyecto."
+    }
+   ],
+   "hitos": [],
+   "respaldo": [
+    [
+     "Constitución, artículo 93 N° 3",
+     "https://iura.cl/cpr/93"
+    ]
+   ]
+  },
+  {
+   "id": "e3-c04",
+   "tema": "ciudadania",
+   "unidad": "Estado, democracia y ciudadanía",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«[…] se entiende por discriminación arbitraria toda distinción, exclusión o restricción que carezca de justificación razonable, efectuada por agentes del Estado o particulares, y que cause privación, perturbación o amenaza en el ejercicio legítimo de los derechos fundamentales […]».",
+     "referencia": "Ley 20.609, que establece medidas contra la discriminación, artículo 2, 2012."
+    }
+   ],
+   "enunciado": "¿Cuál de las siguientes situaciones corresponde a lo que define el artículo?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Un hospital atiende primero a los pacientes de mayor gravedad.",
+     "correcta": false,
+     "explicacion": "Hay una distinción, pero se justifica por la urgencia de cada caso."
+    },
+    {
+     "letra": "B",
+     "texto": "Un local niega la entrada a una persona por su origen étnico.",
+     "correcta": true,
+     "explicacion": "Es una exclusión sin justificación razonable, hecha por un particular, que afecta la igualdad de trato."
+    },
+    {
+     "letra": "C",
+     "texto": "Una universidad exige el título de enseñanza media para matricularse.",
+     "correcta": false,
+     "explicacion": "Es una distinción con una justificación razonable: acreditar los estudios previos."
+    },
+    {
+     "letra": "D",
+     "texto": "Una municipalidad rebaja el pasaje a las personas mayores.",
+     "correcta": false,
+     "explicacion": "Es un trato distinto con un fin razonable: facilitar el transporte a un grupo con menos ingresos."
+    }
+   ],
+   "hitos": [],
+   "respaldo": [
+    [
+     "Ley 20.609, artículo 2",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1042092"
+    ]
+   ]
+  },
+  {
+   "id": "e3-c05",
+   "tema": "ciudadania",
+   "unidad": "Democracia en la sociedad de la información",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Una aplicación gratuita de linterna para el celular pide permiso para acceder a los contactos, la ubicación y las fotografías. En letra pequeña indica que podrá vender esos datos a otras empresas. ¿Qué derecho se pone en riesgo cuando una persona acepta sin conocer estas condiciones?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La transparencia de los actos de los órganos del Estado.",
+     "correcta": false,
+     "explicacion": "El caso trata de una empresa privada, no de información pública."
+    },
+    {
+     "letra": "B",
+     "texto": "El control sobre el uso de su información personal.",
+     "correcta": true,
+     "explicacion": "Los datos personales están protegidos. Decidir sobre ellos supone saber quién los usa y para qué."
+    },
+    {
+     "letra": "C",
+     "texto": "La libertad de expresar opiniones en espacios digitales.",
+     "correcta": false,
+     "explicacion": "Nadie le impide opinar. Lo que se afecta es la protección de sus datos."
+    },
+    {
+     "letra": "D",
+     "texto": "El acceso igualitario a los avances de la tecnología.",
+     "correcta": false,
+     "explicacion": "La aplicación es gratuita y accesible. El problema es lo que hace con los datos."
+    }
+   ],
+   "hitos": [
+    "universal-internet"
+   ],
+   "respaldo": [
+    [
+     "Constitución, artículo 19 N° 4, que protege la vida privada y los datos personales",
+     "https://www.bcn.cl/leychile/navegar?idNorma=242302"
+    ]
+   ]
+  },
+  {
+   "id": "e3-c06",
+   "tema": "ciudadania",
+   "unidad": "Democracia en la sociedad de la información",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«Toda persona natural o jurídica ofendida o injustamente aludida por algún medio de comunicación social, tiene derecho a que su declaración o rectificación sea gratuitamente difundida, en las condiciones que la ley determine, por el medio de comunicación social en que esa información hubiera sido emitida».",
+     "referencia": "Constitución Política de la República de Chile, artículo 19 N° 12."
+    }
+   ],
+   "enunciado": "¿Qué equilibrio busca este derecho?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Entre la libertad de informar y la protección de las personas aludidas.",
+     "correcta": true,
+     "explicacion": "El medio puede publicar, pero la persona afectada también puede dar a conocer su versión."
+    },
+    {
+     "letra": "B",
+     "texto": "Entre los medios nacionales y los medios extranjeros de comunicación.",
+     "correcta": false,
+     "explicacion": "El artículo no distingue a los medios por su país de origen."
+    },
+    {
+     "letra": "C",
+     "texto": "Entre las ganancias de los medios y los impuestos que pagan.",
+     "correcta": false,
+     "explicacion": "El artículo dice que la difusión es gratuita, pero no trata de impuestos ni de ganancias."
+    },
+    {
+     "letra": "D",
+     "texto": "Entre la censura del Estado y la autonomía de los tribunales.",
+     "correcta": false,
+     "explicacion": "La norma no autoriza la censura. Permite responder después de la publicación."
+    }
+   ],
+   "hitos": [],
+   "respaldo": [
+    [
+     "Constitución, artículo 19 N° 12",
+     "https://www.bcn.cl/leychile/navegar?idNorma=242302"
+    ]
+   ]
+  },
+  {
+   "id": "e3-c07",
+   "tema": "ciudadania",
+   "unidad": "Estado, democracia y ciudadanía",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Un organismo internacional denuncia que el gobierno de un país ficticio encarcela a personas por practicar una religión minoritaria. El gobierno responde que se trata de una costumbre nacional y que ningún extranjero puede opinar sobre ella. ¿Qué característica de los derechos humanos contradice esta respuesta?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Su carácter temporal, porque rigen mientras dura cada gobierno.",
+     "correcta": false,
+     "explicacion": "Los derechos humanos no terminan con los cambios de gobierno."
+    },
+    {
+     "letra": "B",
+     "texto": "Su alcance electoral, porque dependen del voto de la mayoría.",
+     "correcta": false,
+     "explicacion": "Protegen también a las minorías, aunque la mayoría esté en contra."
+    },
+    {
+     "letra": "C",
+     "texto": "Su origen contractual, porque nacen de acuerdos entre particulares.",
+     "correcta": false,
+     "explicacion": "No surgen de contratos. Se reconocen por la dignidad de cada persona."
+    },
+    {
+     "letra": "D",
+     "texto": "Su universalidad, porque pertenecen a todas las personas en cualquier país.",
+     "correcta": true,
+     "explicacion": "Los derechos humanos no dependen de la nacionalidad ni de la costumbre, y su respeto interesa a la comunidad internacional."
+    }
+   ],
+   "hitos": [
+    "universal-dudh"
+   ],
+   "respaldo": [
+    [
+     "Situación ficticia. Se relaciona con los artículos 2 y 18 de la Declaración Universal de Derechos Humanos",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "e3-c08",
+   "tema": "ciudadania",
+   "unidad": "Institucionalidad democrática en Chile",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«El Estado reconoce y ampara a los grupos intermedios a través de los cuales se organiza y estructura la sociedad y les garantiza la adecuada autonomía para cumplir sus propios fines específicos».",
+     "referencia": "Constitución Política de la República de Chile, artículo 1."
+    }
+   ],
+   "enunciado": "¿Cuál de las siguientes acciones del Estado sería contraria a este artículo?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Registrar legalmente a las organizaciones que lo solicitan.",
+     "correcta": false,
+     "explicacion": "El registro reconoce a la organización, lo que es coherente con el artículo."
+    },
+    {
+     "letra": "B",
+     "texto": "Entregar fondos concursables a clubes deportivos.",
+     "correcta": false,
+     "explicacion": "Apoyar con recursos no impide que cada club decida sobre sus actividades."
+    },
+    {
+     "letra": "C",
+     "texto": "Designar a los dirigentes de una junta de vecinos.",
+     "correcta": true,
+     "explicacion": "Si el Estado nombra a sus dirigentes, la organización pierde la autonomía que el artículo le garantiza."
+    },
+    {
+     "letra": "D",
+     "texto": "Consultar a los sindicatos sobre un proyecto de ley.",
+     "correcta": false,
+     "explicacion": "Escuchar a las organizaciones no reemplaza sus decisiones internas."
+    }
+   ],
+   "hitos": [
+    "chile-const1980"
+   ],
+   "respaldo": [
+    [
+     "Constitución, artículo 1",
+     "https://www.bcn.cl/leychile/navegar?idNorma=242302"
+    ]
+   ]
+  },
+  {
+   "id": "e3-c09",
+   "tema": "ciudadania",
+   "unidad": "Acceso a la justicia",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Tras un incendio que causó gran conmoción, un grupo de autoridades propone crear un tribunal especial, formado por personas elegidas para la ocasión, que juzgue solo a los acusados de ese hecho. ¿Por qué esta propuesta es incompatible con el Estado de derecho?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Porque las autoridades políticas deben dictar la sentencia directamente.",
+     "correcta": false,
+     "explicacion": "Juzgar corresponde a los tribunales. Que lo hagan las autoridades sería aun más grave."
+    },
+    {
+     "letra": "B",
+     "texto": "Porque los incendios no pueden ser investigados por la justicia penal.",
+     "correcta": false,
+     "explicacion": "Un incendio puede ser delito. Lo cuestionable es el tribunal, no la investigación."
+    },
+    {
+     "letra": "C",
+     "texto": "Porque la conmoción pública obliga a suspender todos los juicios.",
+     "correcta": false,
+     "explicacion": "La conmoción no suspende la justicia. Exige cuidar más las garantías."
+    },
+    {
+     "letra": "D",
+     "texto": "Porque toda persona debe ser juzgada por un tribunal establecido antes del hecho.",
+     "correcta": true,
+     "explicacion": "La Constitución prohíbe las comisiones especiales. Un tribunal creado para un caso no asegura imparcialidad."
+    }
+   ],
+   "hitos": [],
+   "respaldo": [
+    [
+     "Constitución, artículo 19 N° 3, sobre las comisiones especiales",
+     "https://www.bcn.cl/leychile/navegar?idNorma=242302"
+    ]
+   ]
+  },
+  {
+   "id": "e3-m01",
+   "tema": "mundo",
+   "unidad": "Estado-nación en América y Europa, siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«[…] nada es tan peligroso como dejar permanecer largo tiempo en un mismo ciudadano el poder».",
+     "referencia": "Simón Bolívar, discurso ante el Congreso de Angostura, 1819."
+    }
+   ],
+   "enunciado": "¿Qué práctica republicana se puede defender a partir de esta afirmación?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El nombramiento de presidentes vitalicios.",
+     "correcta": false,
+     "explicacion": "Un cargo de por vida es justo el peligro que señala la frase."
+    },
+    {
+     "letra": "B",
+     "texto": "La entrega del poder al jefe militar más exitoso.",
+     "correcta": false,
+     "explicacion": "La frase desconfía de concentrar el poder en una persona, sea civil o militar."
+    },
+    {
+     "letra": "C",
+     "texto": "La restauración de una monarquía.",
+     "correcta": false,
+     "explicacion": "Una monarquía mantiene el poder en una persona y en su familia."
+    },
+    {
+     "letra": "D",
+     "texto": "La elección periódica de las autoridades.",
+     "correcta": true,
+     "explicacion": "Bolívar advierte sobre la permanencia en el poder. Las elecciones periódicas permiten renovarlo."
+    }
+   ],
+   "hitos": [
+    "universal-indep-america"
+   ],
+   "respaldo": [
+    [
+     "Discurso de Angostura, revista Storicamente",
+     "https://storicamente.org/sites/default/images/articles/media/1880/Bolivar_Discurso_de_Angostura.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "e3-m02",
+   "tema": "mundo",
+   "unidad": "Estado-nación en América y Europa, siglo XIX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Entre 1864 y 1871, Prusia venció a Dinamarca, Austria y Francia. Tras la última guerra, los Estados alemanes del sur se unieron a los del norte y el rey de Prusia fue proclamado emperador. El proceso fue dirigido por Otto von Bismarck, ministro de una monarquía conservadora. ¿Qué característica tuvo la unificación alemana?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Fue impuesta por Francia para debilitar el poder de Austria en Europa central.",
+     "correcta": false,
+     "explicacion": "Francia se oponía a una Alemania unida y fue derrotada en 1871."
+    },
+    {
+     "letra": "B",
+     "texto": "Se logró mediante un plebiscito organizado por los Estados del sur.",
+     "correcta": false,
+     "explicacion": "La unión se concretó tras la guerra contra Francia, no por un plebiscito."
+    },
+    {
+     "letra": "C",
+     "texto": "Fue el resultado de una revolución popular que derrocó al rey de Prusia.",
+     "correcta": false,
+     "explicacion": "El rey no fue derrocado. Terminó como emperador de Alemania."
+    },
+    {
+     "letra": "D",
+     "texto": "Fue conducida por el Estado prusiano mediante la guerra y la diplomacia.",
+     "correcta": true,
+     "explicacion": "Bismarck condujo el proceso «desde arriba» y aprovechó las guerras para reunir a los Estados alemanes."
+    }
+   ],
+   "hitos": [
+    "universal-alemania"
+   ],
+   "respaldo": [
+    [
+     "Hito «Unificación alemana» de la línea de tiempo universal de esta web",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "e3-m03",
+   "tema": "mundo",
+   "unidad": "Estado-nación en América y Europa, siglo XIX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "La reforma electoral británica de 1832 amplió el voto, pero lo mantuvo para quienes tenían propiedades. En 1838, los trabajadores del movimiento cartista pidieron el voto para todos los hombres adultos, el voto secreto y un sueldo para los parlamentarios. ¿Qué límite del liberalismo de la época criticaban estas demandas?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La exclusión política de quienes no tenían bienes.",
+     "correcta": true,
+     "explicacion": "Sin voto ni sueldo parlamentario, los trabajadores no podían elegir ni ser elegidos."
+    },
+    {
+     "letra": "B",
+     "texto": "La igualdad de derechos entre hombres y mujeres.",
+     "correcta": false,
+     "explicacion": "Esa igualdad no existía, y la petición cartista solo incluía a los hombres."
+    },
+    {
+     "letra": "C",
+     "texto": "La ausencia de un parlamento en el país.",
+     "correcta": false,
+     "explicacion": "El Parlamento existía. Se discutía quién podía elegirlo e integrarlo."
+    },
+    {
+     "letra": "D",
+     "texto": "La falta de libertad para comerciar con otros países.",
+     "correcta": false,
+     "explicacion": "Las peticiones mencionadas son electorales, no comerciales."
+    }
+   ],
+   "hitos": [
+    "universal-rev-liberales",
+    "universal-mov-obrero"
+   ],
+   "respaldo": [
+    [
+     "El movimiento cartista, Parlamento británico",
+     "https://webtest.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/chartists/overview/chartistmovement"
+    ]
+   ]
+  },
+  {
+   "id": "e3-m04",
+   "tema": "mundo",
+   "unidad": "Estado-nación en América y Europa, siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«Lleven la carga del hombre blanco. / Envíen a los mejores que han criado, / aten a sus hijos al exilio / para servir las necesidades de sus cautivos […]».",
+     "referencia": "Rudyard Kipling, «La carga del hombre blanco», 1899 (traducción propia)."
+    }
+   ],
+   "enunciado": "¿Qué argumento a favor del imperialismo se reconoce en estos versos?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La conquista se explica por el derecho de los pueblos a gobernarse.",
+     "correcta": false,
+     "explicacion": "El poema supone que los colonizados necesitan ser guiados por otros."
+    },
+    {
+     "letra": "B",
+     "texto": "La dominación se presenta como un sacrificio por los colonizados.",
+     "correcta": true,
+     "explicacion": "El poema habla de «servir» a los «cautivos», como si dominar fuera un deber moral."
+    },
+    {
+     "letra": "C",
+     "texto": "La colonización se defiende como un castigo por ataques anteriores.",
+     "correcta": false,
+     "explicacion": "No se menciona ningún ataque. Se habla de una supuesta misión."
+    },
+    {
+     "letra": "D",
+     "texto": "La expansión se justifica por la necesidad de vender productos industriales.",
+     "correcta": false,
+     "explicacion": "Ese fue un motivo real del imperialismo, pero no aparece en los versos."
+    }
+   ],
+   "hitos": [
+    "universal-imperialismo"
+   ],
+   "respaldo": [
+    [
+     "Texto del poema, Internet Modern History Sourcebook",
+     "https://sourcebooks.web.fordham.edu/mod/kipling.asp"
+    ]
+   ]
+  },
+  {
+   "id": "e3-m05",
+   "tema": "mundo",
+   "unidad": "Estado-nación en América y Europa, siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "tabla",
+     "filas": [
+      [
+       "Lengua",
+       "Población (%)"
+      ],
+      [
+       "Alemán",
+       "23"
+      ],
+      [
+       "Húngaro",
+       "20"
+      ],
+      [
+       "Checo",
+       "13"
+      ],
+      [
+       "Serbocroata",
+       "11"
+      ],
+      [
+       "Polaco",
+       "10"
+      ],
+      [
+       "Otras",
+       "23"
+      ]
+     ],
+     "referencia": "Lenguas del Imperio austrohúngaro según el censo de 1910. Porcentajes aproximados."
+    }
+   ],
+   "enunciado": "¿Qué dificultad política del Imperio austrohúngaro ayuda a comprender la tabla?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Los movimientos nacionales que pedían autonomía o independencia.",
+     "correcta": true,
+     "explicacion": "Con tantos pueblos y ninguna mayoría, el nacionalismo ponía en duda la unidad del imperio."
+    },
+    {
+     "letra": "B",
+     "texto": "El predominio de una sola nación sobre un territorio homogéneo.",
+     "correcta": false,
+     "explicacion": "Ningún grupo llega a un cuarto de la población. El territorio no era homogéneo."
+    },
+    {
+     "letra": "C",
+     "texto": "La falta de población para sostener un ejército numeroso.",
+     "correcta": false,
+     "explicacion": "La tabla muestra la diversidad de lenguas, no la cantidad total de habitantes."
+    },
+    {
+     "letra": "D",
+     "texto": "La emigración masiva de la población de habla alemana hacia América.",
+     "correcta": false,
+     "explicacion": "Los datos corresponden a un solo año y no informan sobre migraciones."
+    }
+   ],
+   "hitos": [
+    "universal-gm1"
+   ],
+   "respaldo": [
+    [
+     "Composición étnica de Austria-Hungría, censo de 1910",
+     "https://en.wikipedia.org/wiki/Ethnic_and_religious_composition_of_Austria-Hungary"
+    ]
+   ]
+  },
+  {
+   "id": "e3-m06",
+   "tema": "mundo",
+   "unidad": "Estado-nación en América y Europa, siglo XIX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En 1876, Argentina dictó una ley que ofrecía a los inmigrantes alojamiento gratuito al llegar, viaje en tren al interior y acceso a tierras públicas. En 1914, cerca de un tercio de la población del país había nacido en el extranjero. ¿Qué idea de las élites de la época inspiraba esta política?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Mantener aislado al país protegería las costumbres coloniales.",
+     "correcta": false,
+     "explicacion": "La ley abre el país a la llegada de extranjeros."
+    },
+    {
+     "letra": "B",
+     "texto": "Reducir la población urbana evitaría la expansión del comercio exterior.",
+     "correcta": false,
+     "explicacion": "El país buscaba más población y más exportaciones, no lo contrario."
+    },
+    {
+     "letra": "C",
+     "texto": "Entregar el gobierno a extranjeros resolvería los conflictos internos.",
+     "correcta": false,
+     "explicacion": "La ley ofrece trabajo y tierras, no cargos de gobierno."
+    },
+    {
+     "letra": "D",
+     "texto": "Poblar el territorio con europeos favorecería el progreso del país.",
+     "correcta": true,
+     "explicacion": "Las élites asociaban la inmigración europea con trabajo, modernización y ocupación del territorio."
+    }
+   ],
+   "hitos": [
+    "universal-estados-latam"
+   ],
+   "respaldo": [
+    [
+     "Historia de la migración en Argentina, Agencia Federal de Educación Cívica de Alemania",
+     "https://www.bpb.de/themen/migration-integration/regionalprofile/english-version-country-profiles/203942/historical-developments-of-immigration-and-emigration/"
+    ]
+   ]
+  },
+  {
+   "id": "e3-m07",
+   "tema": "mundo",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«Los Gobiernos aliados y asociados afirman, y Alemania acepta, la responsabilidad de Alemania y de sus aliados por haber causado todas las pérdidas y los daños […] como consecuencia de la guerra que les fue impuesta por la agresión de Alemania y de sus aliados».",
+     "referencia": "Tratado de Versalles, artículo 231, 1919 (traducción propia)."
+    }
+   ],
+   "enunciado": "¿Cómo influyó este artículo en la política alemana de las décadas siguientes?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Impulsó la unión inmediata de Alemania con las potencias aliadas.",
+     "correcta": false,
+     "explicacion": "El artículo profundizó el resentimiento, no la cooperación."
+    },
+    {
+     "letra": "B",
+     "texto": "Convenció a los partidos alemanes de aceptar el tratado sin críticas.",
+     "correcta": false,
+     "explicacion": "El tratado fue rechazado por gran parte de los sectores políticos alemanes."
+    },
+    {
+     "letra": "C",
+     "texto": "Permitió a Alemania cobrar reparaciones a las potencias vencedoras.",
+     "correcta": false,
+     "explicacion": "Ocurrió lo contrario: fue el fundamento para exigir reparaciones a Alemania."
+    },
+    {
+     "letra": "D",
+     "texto": "Fue usado por sectores nacionalistas contra la República de Weimar.",
+     "correcta": true,
+     "explicacion": "La cláusula se vivió como una humillación y se culpó a los políticos que firmaron el tratado."
+    }
+   ],
+   "hitos": [
+    "universal-versalles",
+    "universal-nazismo"
+   ],
+   "respaldo": [
+    [
+     "Tratado de Versalles, parte VIII, Proyecto Avalon, Universidad de Yale",
+     "https://avalon.law.yale.edu/imt/partviii.asp"
+    ]
+   ]
+  },
+  {
+   "id": "e3-m08",
+   "tema": "mundo",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Durante la década de 1920, la recuperación económica de Alemania se financió en buena parte con préstamos de Estados Unidos. Tras la caída de la bolsa de Nueva York, en octubre de 1929, muchos de esos capitales fueron retirados. Hacia 1932, la producción industrial alemana era menos de la mitad de la de 1928. ¿Qué característica de la crisis muestra este caso?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Afectó a los bancos sin alterar la producción de las industrias.",
+     "correcta": false,
+     "explicacion": "La producción industrial alemana cayó a menos de la mitad."
+    },
+    {
+     "letra": "B",
+     "texto": "Se propagó por la dependencia financiera entre los países.",
+     "correcta": true,
+     "explicacion": "El retiro de capitales estadounidenses trasladó la crisis a una economía que dependía de ellos."
+    },
+    {
+     "letra": "C",
+     "texto": "Se originó en Alemania y luego llegó a Estados Unidos.",
+     "correcta": false,
+     "explicacion": "El caso muestra el recorrido contrario, desde Nueva York hacia Alemania."
+    },
+    {
+     "letra": "D",
+     "texto": "Se limitó a los países que habían ganado la Primera Guerra Mundial.",
+     "correcta": false,
+     "explicacion": "Alemania había perdido la guerra y fue una de las más afectadas."
+    }
+   ],
+   "hitos": [
+    "universal-crisis29"
+   ],
+   "respaldo": [
+    [
+     "El curso de la Gran Depresión en Alemania, German History in Documents",
+     "https://germanhistorydocs.org/en/weimar-germany-1918-1933/the-course-of-the-great-depression-1929-34"
+    ]
+   ]
+  },
+  {
+   "id": "e3-m09",
+   "tema": "mundo",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Desde 1928, la Unión Soviética aplicó planes quinquenales para levantar en pocos años una industria pesada. Al mismo tiempo, obligó a los campesinos a entregar tierras y cosechas a granjas colectivas. Entre 1932 y 1933, millones de personas murieron de hambre, sobre todo en Ucrania, Kazajistán y zonas de Rusia. ¿Qué evaluación integra estos antecedentes?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La colectivización mejoró de inmediato la alimentación de los campesinos.",
+     "correcta": false,
+     "explicacion": "La hambruna de esos años muestra lo contrario."
+    },
+    {
+     "letra": "B",
+     "texto": "La hambruna detuvo la política industrial y restableció la propiedad campesina.",
+     "correcta": false,
+     "explicacion": "Los planes quinquenales siguieron y la colectivización se mantuvo."
+    },
+    {
+     "letra": "C",
+     "texto": "La industrialización acelerada tuvo un enorme costo humano en el campo.",
+     "correcta": true,
+     "explicacion": "La colectivización y la entrega forzada de grano se cuentan entre las causas principales de la hambruna."
+    },
+    {
+     "letra": "D",
+     "texto": "La industrialización fracasó por dejar la economía en manos privadas.",
+     "correcta": false,
+     "explicacion": "El Estado dirigía la economía de forma centralizada."
+    }
+   ],
+   "hitos": [
+    "universal-estalinismo"
+   ],
+   "respaldo": [
+    [
+     "Hambruna soviética de 1930 a 1933",
+     "https://en.wikipedia.org/wiki/Soviet_famine_of_1930%E2%80%931933"
+    ]
+   ]
+  },
+  {
+   "id": "e3-m10",
+   "tema": "mundo",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En 1933, el gobierno nazi impulsó la venta de un receptor de radio que costaba cerca de la mitad que otros aparatos. Había sido diseñado para captar emisoras locales, y durante la guerra se castigó a quienes escuchaban radios extranjeras. ¿Qué objetivo político tenía facilitar la compra de este aparato?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Reemplazar la prensa y el cine, que estaban fuera del control estatal.",
+     "correcta": false,
+     "explicacion": "La prensa y el cine también fueron controlados por el régimen."
+    },
+    {
+     "letra": "B",
+     "texto": "Llevar el mensaje del régimen a los hogares y limitar otras versiones.",
+     "correcta": true,
+     "explicacion": "Un aparato barato ampliaba la audiencia de la propaganda y su diseño reducía las alternativas."
+    },
+    {
+     "letra": "C",
+     "texto": "Aumentar las ganancias de las empresas extranjeras de radiodifusión.",
+     "correcta": false,
+     "explicacion": "El régimen buscaba controlar lo que se escuchaba, no favorecer a emisoras extranjeras."
+    },
+    {
+     "letra": "D",
+     "texto": "Fomentar el debate entre los partidos políticos mediante programas en vivo.",
+     "correcta": false,
+     "explicacion": "En 1933 los demás partidos fueron prohibidos o disueltos. No había debate libre."
+    }
+   ],
+   "hitos": [
+    "universal-nazismo"
+   ],
+   "respaldo": [
+    [
+     "El receptor del pueblo, Museo del Holocausto de Estados Unidos",
+     "https://www.ushmm.org/de/information/exhibitions/online-exhibitions/propaganda/german-radio-the-peoples-receiver"
+    ],
+    [
+     "An Affordable Radio Brought Nazi Propaganda Home, JSTOR Daily",
+     "https://daily.jstor.org/an-affordable-radio-brought-nazi-propaganda-home/"
+    ]
+   ]
+  },
+  {
+   "id": "e3-m11",
+   "tema": "mundo",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«El Estado, al organizar la seguridad, no debe ahogar los incentivos, las oportunidades ni la responsabilidad; al establecer un mínimo nacional, debe dejar espacio […] para que cada persona, por acción voluntaria, provea más que ese mínimo para sí misma y su familia».",
+     "referencia": "William Beveridge, informe Seguro social y servicios afines, Reino Unido, 1942 (traducción propia)."
+    }
+   ],
+   "enunciado": "¿Qué relación entre el Estado y las personas propone el autor?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El Estado cubre todas las necesidades y elimina la iniciativa privada.",
+     "correcta": false,
+     "explicacion": "El autor pide no ahogar los incentivos ni la responsabilidad individual."
+    },
+    {
+     "letra": "B",
+     "texto": "El Estado asegura una base común y cada persona puede superarla.",
+     "correcta": true,
+     "explicacion": "El informe combina un mínimo garantizado con la iniciativa individual."
+    },
+    {
+     "letra": "C",
+     "texto": "El Estado se retira y deja la protección social a la caridad.",
+     "correcta": false,
+     "explicacion": "El fragmento asigna al Estado la tarea de organizar la seguridad."
+    },
+    {
+     "letra": "D",
+     "texto": "El Estado protege a los trabajadores a cambio de su lealtad política.",
+     "correcta": false,
+     "explicacion": "No se menciona ninguna condición política para recibir la protección."
+    }
+   ],
+   "hitos": [
+    "universal-bienestar"
+   ],
+   "respaldo": [
+    [
+     "Informe Beveridge, Internet Modern History Sourcebook",
+     "https://sourcebooks.web.fordham.edu/mod/1942beveridge.asp"
+    ]
+   ]
+  },
+  {
+   "id": "e3-m12",
+   "tema": "mundo",
+   "unidad": "Segunda mitad del siglo XX y nuevo orden internacional",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«[La Unión Soviética acepta] retirar de Cuba los medios que usted considera ofensivos. […] Estados Unidos, por su parte, […] retirará sus medios análogos de Turquía».",
+     "referencia": "Nikita Jruschov, carta a John F. Kennedy, 27 de octubre de 1962 (traducción propia)."
+    }
+   ],
+   "enunciado": "¿Qué aspecto de la Guerra Fría se observa en esta propuesta?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Las superpotencias negociaban para evitar un choque nuclear directo.",
+     "correcta": true,
+     "explicacion": "La carta ofrece un intercambio de retiros. Ambas partes tenían armas capaces de destruir a la otra."
+    },
+    {
+     "letra": "B",
+     "texto": "La Unión Soviética reconocía su derrota y abandonaba el bloque socialista.",
+     "correcta": false,
+     "explicacion": "Se propone un intercambio entre iguales, no una rendición."
+    },
+    {
+     "letra": "C",
+     "texto": "Los países del Tercer Mundo decidían el retiro de los misiles.",
+     "correcta": false,
+     "explicacion": "La negociación es entre Moscú y Washington. Cuba y Turquía no deciden."
+    },
+    {
+     "letra": "D",
+     "texto": "Estados Unidos y la Unión Soviética formaban una alianza militar en el Caribe.",
+     "correcta": false,
+     "explicacion": "Eran rivales. Buscaban una salida a una crisis entre ellos."
+    }
+   ],
+   "hitos": [
+    "universal-guerra-fria",
+    "universal-rev-cubana"
+   ],
+   "respaldo": [
+    [
+     "Carta de Jruschov a Kennedy, Proyecto Avalon, Universidad de Yale",
+     "https://avalon.law.yale.edu/20th_century/msc_cuba091.asp"
+    ]
+   ]
+  },
+  {
+   "id": "e3-m13",
+   "tema": "mundo",
+   "unidad": "Segunda mitad del siglo XX y nuevo orden internacional",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "En agosto de 1947, el dominio británico en la India terminó con la creación de dos Estados: India, de mayoría hindú, y Pakistán, de mayoría musulmana. La frontera se trazó en unas cinco semanas. Millones de personas huyeron de un lado a otro y la violencia causó una enorme cantidad de muertes. ¿Qué problema de la descolonización ilustra este caso?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Las nuevas fronteras podían provocar conflictos entre comunidades.",
+     "correcta": true,
+     "explicacion": "El trazado apresurado dividió zonas donde las comunidades vivían mezcladas y provocó desplazamientos y violencia."
+    },
+    {
+     "letra": "B",
+     "texto": "Las colonias preferían mantenerse unidas a la metrópoli europea.",
+     "correcta": false,
+     "explicacion": "El movimiento por la independencia de la India tenía un amplio apoyo."
+    },
+    {
+     "letra": "C",
+     "texto": "La ONU administraba los territorios hasta fijar sus límites.",
+     "correcta": false,
+     "explicacion": "La frontera la trazó una comisión dirigida por un funcionario británico."
+    },
+    {
+     "letra": "D",
+     "texto": "Las potencias coloniales se negaban siempre a retirarse sin una guerra.",
+     "correcta": false,
+     "explicacion": "Gran Bretaña se retiró tras negociar. La violencia ocurrió sobre todo entre comunidades."
+    }
+   ],
+   "hitos": [
+    "universal-descolonizacion"
+   ],
+   "respaldo": [
+    [
+     "La partición de la India, National Geographic",
+     "https://www.nationalgeographic.com/history/article/partition-of-india-and-pakistan-history-legacy"
+    ]
+   ]
+  },
+  {
+   "id": "e3-m14",
+   "tema": "mundo",
+   "unidad": "Segunda mitad del siglo XX y nuevo orden internacional",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Hacia fines de 1967, Estados Unidos llamaba cada mes a decenas de miles de jóvenes al servicio militar por la guerra de Vietnam. Las protestas crecieron en las universidades y, a comienzos de 1968, la mitad de los encuestados desaprobaba el manejo de la guerra. Ese año, el presidente Johnson decidió no buscar la reelección. ¿Qué muestra esta secuencia?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El servicio militar obligatorio aumentó el apoyo popular a la guerra.",
+     "correcta": false,
+     "explicacion": "El reclutamiento fue uno de los motivos de las protestas."
+    },
+    {
+     "letra": "B",
+     "texto": "La oposición interna podía influir en la política de una superpotencia.",
+     "correcta": true,
+     "explicacion": "El rechazo de la población elevó el costo político de la guerra y afectó al propio presidente."
+    },
+    {
+     "letra": "C",
+     "texto": "Las protestas estudiantiles pusieron fin a la guerra ese mismo año.",
+     "correcta": false,
+     "explicacion": "La participación estadounidense terminó recién en 1973."
+    },
+    {
+     "letra": "D",
+     "texto": "La población estadounidense respaldó de forma unánime a su gobierno.",
+     "correcta": false,
+     "explicacion": "Las encuestas y las protestas muestran una sociedad dividida."
+    }
+   ],
+   "hitos": [
+    "universal-vietnam"
+   ],
+   "respaldo": [
+    [
+     "Protestas contra la guerra de Vietnam, History",
+     "https://www.history.com/news/vietnam-war-protests"
+    ]
+   ]
+  },
+  {
+   "id": "e3-m15",
+   "tema": "mundo",
+   "unidad": "Segunda mitad del siglo XX y nuevo orden internacional",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "El 30 de abril de 1977, catorce mujeres se reunieron frente a la casa de gobierno en Buenos Aires para preguntar por sus hijos secuestrados. Como el estado de sitio prohibía los grupos en la calle, la policía les ordenó circular y ellas comenzaron a caminar alrededor de la plaza. ¿Qué forma de resistencia a la dictadura muestra este hecho?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La negociación secreta entre partidos opositores y mandos militares.",
+     "correcta": false,
+     "explicacion": "El hecho ocurre en la calle y a la vista de todos."
+    },
+    {
+     "letra": "B",
+     "texto": "La campaña electoral de la oposición por un cargo de gobierno.",
+     "correcta": false,
+     "explicacion": "En ese momento no había elecciones libres en Argentina."
+    },
+    {
+     "letra": "C",
+     "texto": "La lucha armada de grupos guerrilleros contra el Ejército.",
+     "correcta": false,
+     "explicacion": "Eran familiares de personas secuestradas que caminaban de forma pacífica."
+    },
+    {
+     "letra": "D",
+     "texto": "La denuncia pacífica de las desapariciones en un espacio público.",
+     "correcta": true,
+     "explicacion": "Las Madres de Plaza de Mayo hicieron visible lo que el régimen negaba, sin usar la violencia."
+    }
+   ],
+   "hitos": [
+    "universal-dictaduras"
+   ],
+   "respaldo": [
+    [
+     "Historia de las Madres de Plaza de Mayo, Gobierno de Argentina",
+     "https://www.argentina.gob.ar/node/355115"
+    ]
+   ]
+  },
+  {
+   "id": "e3-m16",
+   "tema": "mundo",
+   "unidad": "Segunda mitad del siglo XX y nuevo orden internacional",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«En la crisis actual, el gobierno no es la solución a nuestro problema; el gobierno es el problema».",
+     "referencia": "Ronald Reagan, discurso de toma de posesión, 20 de enero de 1981 (traducción propia)."
+    }
+   ],
+   "enunciado": "¿Con cuál de las siguientes medidas es coherente esta postura?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La ampliación de los programas públicos de empleo y de vivienda.",
+     "correcta": false,
+     "explicacion": "Es una forma de mayor intervención, propia de políticas como el New Deal."
+    },
+    {
+     "letra": "B",
+     "texto": "La reducción de impuestos y de regulaciones a las empresas.",
+     "correcta": true,
+     "explicacion": "Si el gobierno es el problema, la propuesta es disminuir su papel en la economía."
+    },
+    {
+     "letra": "C",
+     "texto": "La compra de industrias privadas por parte del Estado.",
+     "correcta": false,
+     "explicacion": "Nacionalizar empresas aumenta la participación del gobierno en la economía."
+    },
+    {
+     "letra": "D",
+     "texto": "La fijación estatal de los precios de los alimentos.",
+     "correcta": false,
+     "explicacion": "Fijar precios es una regulación directa, contraria a la idea del discurso."
+    }
+   ],
+   "hitos": [
+    "universal-neoliberalismo"
+   ],
+   "respaldo": [
+    [
+     "Discurso de Reagan, 1981, Proyecto Avalon, Universidad de Yale",
+     "https://avalon.law.yale.edu/20th_century/reagan1.asp"
+    ]
+   ]
+  }
+ ]
+}

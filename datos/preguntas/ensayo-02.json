@@ -1,0 +1,1248 @@
+{
+ "preguntas": [
+  {
+   "id": "e2-c01",
+   "tema": "ciudadania",
+   "unidad": "Estado, democracia y ciudadanía",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«Cuando en la misma persona o en el mismo cuerpo de magistrados el poder legislativo se une al poder ejecutivo, no hay libertad, porque se puede temer que el mismo monarca o el mismo senado haga leyes tiránicas para ejecutarlas tiránicamente».",
+     "referencia": "Montesquieu, El espíritu de las leyes, libro XI, 1748 (traducción propia)."
+    }
+   ],
+   "enunciado": "De acuerdo con el fragmento, ¿qué riesgo busca evitar la separación de poderes?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Que el senado tenga menos atribuciones que el monarca.",
+     "correcta": false,
+     "explicacion": "El autor desconfía por igual del monarca y del senado si uno de ellos reúne ambos poderes."
+    },
+    {
+     "letra": "B",
+     "texto": "Que el pueblo participe directamente en la redacción de las leyes.",
+     "correcta": false,
+     "explicacion": "La participación popular directa no se menciona. El problema es la concentración del poder."
+    },
+    {
+     "letra": "C",
+     "texto": "Que quien gobierna dicte leyes abusivas y las aplique él mismo.",
+     "correcta": true,
+     "explicacion": "El autor teme que un mismo órgano haga leyes tiránicas y las ejecute sin que nadie lo frene."
+    },
+    {
+     "letra": "D",
+     "texto": "Que los jueces demoren la aplicación de las leyes aprobadas.",
+     "correcta": false,
+     "explicacion": "El fragmento no habla de demoras ni de los jueces, sino de la unión entre legislar y ejecutar."
+    }
+   ],
+   "hitos": [
+    "universal-rev-francesa"
+   ],
+   "respaldo": [
+    [
+     "Montesquieu sobre la división de poderes, Currículum Nacional",
+     "https://www.curriculumnacional.cl/614/articles-25652_recurso_pdf.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "e2-c02",
+   "tema": "ciudadania",
+   "unidad": "Institucionalidad democrática en Chile",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "La ley 20.730 obliga a ministros, parlamentarios, alcaldes y otras autoridades a registrar en un sitio público las audiencias que conceden a quienes promueven intereses particulares, además de sus viajes y los regalos que reciben. ¿De qué manera contribuye esta obligación a la calidad de la democracia?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Impide que las empresas se reúnan con quienes toman decisiones públicas.",
+     "correcta": false,
+     "explicacion": "La ley no prohíbe las reuniones. Exige que queden registradas."
+    },
+    {
+     "letra": "B",
+     "texto": "Permite saber qué intereses intentan influir en las decisiones públicas.",
+     "correcta": true,
+     "explicacion": "El registro no elimina la influencia, pero la hace visible y por eso se puede controlar."
+    },
+    {
+     "letra": "C",
+     "texto": "Reemplaza la fiscalización que realizan la prensa y el Congreso.",
+     "correcta": false,
+     "explicacion": "La información publicada facilita esa fiscalización, no la reemplaza."
+    },
+    {
+     "letra": "D",
+     "texto": "Asegura que las autoridades acepten las propuestas de la ciudadanía.",
+     "correcta": false,
+     "explicacion": "Conceder una audiencia no obliga a la autoridad a aceptar lo que se le pide."
+    }
+   ],
+   "hitos": [],
+   "respaldo": [
+    [
+     "Ley 20.730 sobre lobby y gestión de intereses",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1060115"
+    ],
+    [
+     "Ley del Lobby, ChileAtiende",
+     "https://www.chileatiende.gob.cl/fichas/124854/1/pdf"
+    ]
+   ]
+  },
+  {
+   "id": "e2-c03",
+   "tema": "ciudadania",
+   "unidad": "Institucionalidad democrática en Chile",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "El concejo municipal de una comuna debe votar un contrato para construir una plaza. Una de las empresas que postula pertenece al hermano de una concejala. Ella informa el parentesco antes de la sesión y no participa en el debate ni en la votación. ¿Por qué esta conducta es coherente con la probidad?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Porque las concejalas y los concejales carecen de atribuciones sobre los contratos.",
+     "correcta": false,
+     "explicacion": "En el caso, el concejo sí debe votar. Por eso el parentesco es relevante."
+    },
+    {
+     "letra": "B",
+     "texto": "Porque los familiares de autoridades no pueden tener empresas propias.",
+     "correcta": false,
+     "explicacion": "No existe tal prohibición general. Lo que se debe evitar es decidir sobre un asunto en que hay interés personal."
+    },
+    {
+     "letra": "C",
+     "texto": "Porque antepone el interés de la comuna a un posible beneficio familiar.",
+     "correcta": true,
+     "explicacion": "Abstenerse ante un conflicto de interés resguarda que la decisión se tome pensando en el interés general."
+    },
+    {
+     "letra": "D",
+     "texto": "Porque así garantiza que la empresa de su hermano gane el concurso.",
+     "correcta": false,
+     "explicacion": "Al abstenerse renuncia a favorecerlo. El resultado depende de los demás votos."
+    }
+   ],
+   "hitos": [],
+   "respaldo": [
+    [
+     "Ley 20.880 sobre probidad en la función pública y prevención de conflictos de intereses",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "e2-c04",
+   "tema": "ciudadania",
+   "unidad": "Acceso a la justicia",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Una clínica se niega a entregar a una paciente una atención urgente que su seguro cubre. Su abogado explica que la negativa es arbitraria y amenaza su derecho a la vida, por lo que pide a la Corte de Apelaciones que actúe con rapidez. ¿Qué acción judicial corresponde a esta descripción?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Una querella criminal, porque la clínica cometió un delito electoral.",
+     "correcta": false,
+     "explicacion": "El caso no trata de un delito, y menos de uno electoral. Se busca proteger un derecho con urgencia."
+    },
+    {
+     "letra": "B",
+     "texto": "Un recurso de protección, porque hay un derecho constitucional amenazado.",
+     "correcta": true,
+     "explicacion": "Este recurso se presenta ante la Corte de Apelaciones por actos arbitrarios o ilegales que afectan ciertos derechos."
+    },
+    {
+     "letra": "C",
+     "texto": "Un recurso de amparo, porque la paciente fue privada de su libertad.",
+     "correcta": false,
+     "explicacion": "El amparo protege la libertad personal. Aquí nadie está detenido."
+    },
+    {
+     "letra": "D",
+     "texto": "Una reforma legal, porque los tribunales no intervienen entre particulares.",
+     "correcta": false,
+     "explicacion": "El recurso procede también contra actos de particulares, como una clínica."
+    }
+   ],
+   "hitos": [],
+   "respaldo": [
+    [
+     "Constitución, artículos 19 y 20",
+     "https://www.bcn.cl/leychile/navegar?idNorma=242302"
+    ]
+   ]
+  },
+  {
+   "id": "e2-c05",
+   "tema": "ciudadania",
+   "unidad": "Acceso a la justicia",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«Ningún delito se castigará con otra pena que la que señale una ley promulgada con anterioridad a su perpetración, a menos que una nueva ley favorezca al afectado».",
+     "referencia": "Constitución Política de la República de Chile, artículo 19 N° 3."
+    }
+   ],
+   "enunciado": "Una persona cometió un delito en marzo. En junio, una ley aumentó la pena para ese delito, y en agosto fue condenada. Según el artículo, ¿qué pena se le debe aplicar?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ninguna, porque el cambio de la ley deja sin efecto el delito.",
+     "correcta": false,
+     "explicacion": "La conducta era delito antes y después. Solo cambió la pena."
+    },
+    {
+     "letra": "B",
+     "texto": "La que existía en marzo, porque la ley posterior no la favorece.",
+     "correcta": true,
+     "explicacion": "La pena debe estar fijada antes del delito. La nueva ley solo se aplicaría si beneficiara a la persona."
+    },
+    {
+     "letra": "C",
+     "texto": "Un promedio entre ambas penas, porque hubo dos leyes durante el proceso.",
+     "correcta": false,
+     "explicacion": "La norma no contempla combinar penas. Indica cuál ley se aplica."
+    },
+    {
+     "letra": "D",
+     "texto": "La que se aprobó en junio, porque ya regía al dictarse la condena.",
+     "correcta": false,
+     "explicacion": "El artículo mira la fecha del delito, no la de la condena."
+    }
+   ],
+   "hitos": [],
+   "respaldo": [
+    [
+     "Constitución, artículo 19 N° 3",
+     "https://www.bcn.cl/leychile/navegar?idNorma=242302"
+    ]
+   ]
+  },
+  {
+   "id": "e2-c06",
+   "tema": "ciudadania",
+   "unidad": "Acceso a la justicia",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En Chile, antes de demandar por alimentos o por el cuidado de un hijo, las partes deben asistir a una mediación. En ella, una persona imparcial les ayuda a buscar un acuerdo. Si no lo logran, pueden recurrir al tribunal de familia. ¿Qué ventaja ofrece este mecanismo para el acceso a la justicia?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La parte con más recursos puede fijar las condiciones del acuerdo.",
+     "correcta": false,
+     "explicacion": "El mediador debe ser imparcial. Imponer condiciones sería contrario a su función."
+    },
+    {
+     "letra": "B",
+     "texto": "El Estado evita que los conflictos familiares lleguen a tribunales.",
+     "correcta": false,
+     "explicacion": "Si no hay acuerdo, el tribunal de familia sigue disponible."
+    },
+    {
+     "letra": "C",
+     "texto": "Las partes pueden construir una solución sin pasar por un juicio.",
+     "correcta": true,
+     "explicacion": "La mediación abre un camino más dialogado y no impide acudir después al tribunal."
+    },
+    {
+     "letra": "D",
+     "texto": "El mediador dicta una sentencia más severa que la de un juez.",
+     "correcta": false,
+     "explicacion": "El mediador no dicta sentencias. Ayuda a las partes a llegar a su propio acuerdo."
+    }
+   ],
+   "hitos": [],
+   "respaldo": [
+    [
+     "Mediación familiar previa y obligatoria, ChileAtiende",
+     "https://www.chileatiende.gob.cl/fichas/2344-mediacion-familiar-previa-y-obligatoria"
+    ],
+    [
+     "Ley 19.968 que crea los tribunales de familia",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "e2-c07",
+   "tema": "ciudadania",
+   "unidad": "Democracia en la sociedad de la información",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En un país ficticio, el gobierno es el principal comprador de avisos en los diarios. Después de que un periódico publica una investigación sobre gastos irregulares de un ministro, el gobierno le retira todos los avisos y los mantiene en los medios que lo apoyan. ¿Qué efecto puede tener esta medida sobre la democracia?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Presiona a los medios para que eviten fiscalizar a las autoridades.",
+     "correcta": true,
+     "explicacion": "Aunque no hay censura directa, el castigo económico desincentiva la crítica y debilita el control público."
+    },
+    {
+     "letra": "B",
+     "texto": "Refuerza la independencia económica del periódico sancionado.",
+     "correcta": false,
+     "explicacion": "El periódico pierde ingresos por publicar una crítica. Eso lo vuelve más vulnerable."
+    },
+    {
+     "letra": "C",
+     "texto": "Aumenta la variedad de opiniones que recibe la ciudadanía.",
+     "correcta": false,
+     "explicacion": "Se premia a los medios favorables y se castiga al crítico, lo que reduce la variedad."
+    },
+    {
+     "letra": "D",
+     "texto": "Obliga a los medios a corregir la información falsa que publican.",
+     "correcta": false,
+     "explicacion": "El caso no dice que la investigación sea falsa. El castigo responde a su contenido."
+    }
+   ],
+   "hitos": [],
+   "respaldo": [
+    [
+     "Situación ficticia. Se relaciona con la libertad de informar del artículo 19 N° 12 de la Constitución",
+     "https://www.bcn.cl/leychile/navegar?idNorma=242302"
+    ]
+   ]
+  },
+  {
+   "id": "e2-c08",
+   "tema": "ciudadania",
+   "unidad": "Democracia en la sociedad de la información",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Durante una protesta circula en redes sociales una fotografía de un edificio en llamas. Antes de compartirla, una estudiante busca la imagen en internet y descubre que se tomó cinco años antes en otro país. ¿Qué criterio aplicó para evaluar la información?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Preferir las imágenes por sobre los textos escritos.",
+     "correcta": false,
+     "explicacion": "Una imagen también puede desinformar si se presenta fuera de contexto."
+    },
+    {
+     "letra": "B",
+     "texto": "Confirmar si coincidía con su propia opinión.",
+     "correcta": false,
+     "explicacion": "Aceptar solo lo que coincide con lo que pensamos facilita caer en engaños."
+    },
+    {
+     "letra": "C",
+     "texto": "Comprobar el origen y el contexto de la imagen.",
+     "correcta": true,
+     "explicacion": "La foto era real, pero correspondía a otro lugar y otra fecha. Revisar su procedencia permitió descubrirlo."
+    },
+    {
+     "letra": "D",
+     "texto": "Medir cuántas personas ya la habían compartido.",
+     "correcta": false,
+     "explicacion": "La cantidad de veces que algo se comparte no demuestra que sea verdadero."
+    }
+   ],
+   "hitos": [],
+   "respaldo": [
+    [
+     "Situación ficticia, escrita para esta pregunta",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "e2-c09",
+   "tema": "ciudadania",
+   "unidad": "Estado, democracia y ciudadanía",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En un país ficticio se realizan elecciones presidenciales cada cuatro años y el conteo de los votos es correcto. Sin embargo, el gobierno decide qué partidos pueden inscribirse, los candidatos opositores no tienen acceso a la televisión y varios de ellos fueron detenidos durante la campaña. ¿Qué se puede concluir sobre este sistema político?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El conteo correcto asegura el carácter democrático del régimen.",
+     "correcta": false,
+     "explicacion": "Contar bien los votos es necesario, pero no compensa que la oposición no pueda competir."
+    },
+    {
+     "letra": "B",
+     "texto": "La duración del mandato es demasiado breve para una democracia.",
+     "correcta": false,
+     "explicacion": "Cuatro años es un período habitual. El problema está en las condiciones de la competencia."
+    },
+    {
+     "letra": "C",
+     "texto": "Votar periódicamente no basta si no hay una competencia libre.",
+     "correcta": true,
+     "explicacion": "Las elecciones democráticas exigen también pluralismo, libertad de expresión y garantías para la oposición."
+    },
+    {
+     "letra": "D",
+     "texto": "La detención de candidatos es una atribución propia del Ejecutivo.",
+     "correcta": false,
+     "explicacion": "Perseguir a opositores vulnera derechos políticos y el debido proceso."
+    }
+   ],
+   "hitos": [],
+   "respaldo": [
+    [
+     "Situación ficticia. Se relaciona con el artículo 21 de la Declaración Universal de Derechos Humanos",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "e2-c10",
+   "tema": "ciudadania",
+   "unidad": "Institucionalidad democrática en Chile",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Desde 2016, la ley chilena prohíbe que las empresas y otras personas jurídicas hagan aportes de dinero a las campañas electorales. Las personas naturales pueden aportar hasta ciertos límites y el Estado entrega parte del financiamiento. ¿Qué problema busca enfrentar esta regulación?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Que quienes tienen más dinero obtengan una influencia desigual en la política.",
+     "correcta": true,
+     "explicacion": "Limitar los aportes reduce la dependencia de las candidaturas respecto de grandes financistas."
+    },
+    {
+     "letra": "B",
+     "texto": "Que las personas naturales participen en el financiamiento de la política.",
+     "correcta": false,
+     "explicacion": "Las personas naturales sí pueden aportar, dentro de los límites que fija la ley."
+    },
+    {
+     "letra": "C",
+     "texto": "Que el Estado intervenga en la organización de los procesos electorales.",
+     "correcta": false,
+     "explicacion": "El Estado mantiene su papel e incluso financia parte de las campañas."
+    },
+    {
+     "letra": "D",
+     "texto": "Que las candidaturas gasten recursos en dar a conocer sus propuestas.",
+     "correcta": false,
+     "explicacion": "La campaña sigue permitida. Lo que se regula es de dónde viene el dinero."
+    }
+   ],
+   "hitos": [],
+   "respaldo": [
+    [
+     "Ley 20.900 para el fortalecimiento y transparencia de la democracia (2016)",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1089342"
+    ],
+    [
+     "Minuta sobre la ley 20.900, Chile Transparente",
+     "https://www.chiletransparente.cl/wp-content/files_mf/1461772669minutaLEY20.900.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "e2-m01",
+   "tema": "mundo",
+   "unidad": "Estado-nación en América y Europa, siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«Toda sociedad en la cual no esté establecida la garantía de los derechos, ni determinada la separación de los poderes, carece de Constitución».",
+     "referencia": "Declaración de los Derechos del Hombre y del Ciudadano, artículo 16, Francia, 1789."
+    }
+   ],
+   "enunciado": "¿Qué cambio respecto de la monarquía absoluta se expresa en este artículo?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La nobleza debe recuperar los privilegios que había perdido.",
+     "correcta": false,
+     "explicacion": "La Declaración proclama la igualdad de derechos y rechaza los privilegios de nacimiento."
+    },
+    {
+     "letra": "B",
+     "texto": "La sociedad debe organizarse sin leyes ni autoridades.",
+     "correcta": false,
+     "explicacion": "No propone eliminar la autoridad, sino someterla a una Constitución."
+    },
+    {
+     "letra": "C",
+     "texto": "El rey debe recibir la aprobación de la Iglesia para poder gobernar.",
+     "correcta": false,
+     "explicacion": "El artículo no menciona a la Iglesia. Funda el orden político en derechos y en la división de poderes."
+    },
+    {
+     "letra": "D",
+     "texto": "El poder político debe tener límites y respetar los derechos.",
+     "correcta": true,
+     "explicacion": "El artículo exige garantizar derechos y dividir el poder, lo contrario de concentrarlo en el rey."
+    }
+   ],
+   "hitos": [
+    "universal-rev-francesa"
+   ],
+   "respaldo": [
+    [
+     "Texto de la Declaración, Senado de Francia",
+     "https://www.senat.fr/lng/es/los-textos-de-referencia/la-declaracion-de-los-derechos-del-hombre-y-el-del-ciudadano-de-1789.html"
+    ]
+   ]
+  },
+  {
+   "id": "e2-m02",
+   "tema": "mundo",
+   "unidad": "Estado-nación en América y Europa, siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«Toda la sociedad se divide cada vez más en dos grandes campos enemigos, en dos grandes clases que se enfrentan directamente: la burguesía y el proletariado».",
+     "referencia": "Karl Marx y Friedrich Engels, Manifiesto del Partido Comunista, 1848 (traducción propia)."
+    }
+   ],
+   "enunciado": "¿Con qué transformación del siglo XIX se relaciona la división social descrita por los autores?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Con el regreso de los privilegios de la nobleza.",
+     "correcta": false,
+     "explicacion": "La división descrita es económica y opone a burgueses y proletarios, no a nobles y plebeyos."
+    },
+    {
+     "letra": "B",
+     "texto": "Con la entrega de tierras propias a la mayoría de los campesinos.",
+     "correcta": false,
+     "explicacion": "Muchos campesinos migraron a las ciudades sin tierra y pasaron a ser obreros."
+    },
+    {
+     "letra": "C",
+     "texto": "Con el fortalecimiento de los gremios de artesanos medievales.",
+     "correcta": false,
+     "explicacion": "Los gremios perdieron importancia con la industria. No explican la división entre burgueses y proletarios."
+    },
+    {
+     "letra": "D",
+     "texto": "Con la expansión de la industria y del trabajo asalariado.",
+     "correcta": true,
+     "explicacion": "La industrialización separó a los dueños de las fábricas de quienes vivían de vender su trabajo."
+    }
+   ],
+   "hitos": [
+    "universal-rev-industrial",
+    "universal-mov-obrero"
+   ],
+   "respaldo": [
+    [
+     "Manifiesto del Partido Comunista, capítulo I",
+     "https://www.marxists.org/espanol/m-e/1840s/48-manif.htm"
+    ]
+   ]
+  },
+  {
+   "id": "e2-m03",
+   "tema": "mundo",
+   "unidad": "Estado-nación en América y Europa, siglo XIX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "En 1856, el gobierno liberal de México ordenó que las corporaciones, como la Iglesia y las comunidades, vendieran sus tierras a propietarios individuales. Se esperaba formar una clase de pequeños dueños. Sin embargo, muchas tierras terminaron en pocas manos y varios pueblos indígenas perdieron terrenos que usaban en común. ¿Qué muestra este caso sobre las reformas liberales del siglo XIX?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Una medida pensada para crear propietarios pudo aumentar la desigualdad.",
+     "correcta": true,
+     "explicacion": "La intención era repartir la propiedad, pero sus efectos perjudicaron a comunidades con menos recursos para comprar."
+    },
+    {
+     "letra": "B",
+     "texto": "La Iglesia dirigió la venta de tierras para aumentar sus propios bienes.",
+     "correcta": false,
+     "explicacion": "La Iglesia fue una de las corporaciones obligadas a vender, no quien dirigió la reforma."
+    },
+    {
+     "letra": "C",
+     "texto": "Los pueblos indígenas recibieron mayor autonomía sobre sus territorios.",
+     "correcta": false,
+     "explicacion": "Ocurrió lo contrario: varios perdieron las tierras que administraban en común."
+    },
+    {
+     "letra": "D",
+     "texto": "El liberalismo buscaba reemplazar la propiedad privada por la colectiva.",
+     "correcta": false,
+     "explicacion": "El liberalismo promovía la propiedad individual y criticaba la de las corporaciones."
+    }
+   ],
+   "hitos": [
+    "universal-estados-latam",
+    "universal-rev-mexicana"
+   ],
+   "respaldo": [
+    [
+     "Ley Lerdo de 1856, Comisión Nacional de los Derechos Humanos de México",
+     "https://www.cndh.org.mx/sites/default/files/documentos/2025-06/FRN_JUN_28-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "e2-m04",
+   "tema": "mundo",
+   "unidad": "Estado-nación en América y Europa, siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«Las potencias firmantes de la presente Acta reconocen la obligación de asegurar, en los territorios que ocupen en las costas del continente africano, la existencia de una autoridad suficiente para hacer respetar los derechos adquiridos […]».",
+     "referencia": "Acta General de la Conferencia de Berlín, artículo 35, 1885 (traducción propia)."
+    }
+   ],
+   "enunciado": "¿Qué efecto tuvo esta norma en la expansión europea sobre África?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Entregó a un solo país europeo el control del continente.",
+     "correcta": false,
+     "explicacion": "El reparto benefició a varias potencias, entre ellas Francia y Gran Bretaña."
+    },
+    {
+     "letra": "B",
+     "texto": "Frenó la colonización al reconocer la soberanía de los Estados africanos.",
+     "correcta": false,
+     "explicacion": "El Acta reconoce derechos entre potencias europeas. Los pueblos africanos no fueron consultados."
+    },
+    {
+     "letra": "C",
+     "texto": "Impulsó a las potencias a ocupar los territorios que reclamaban.",
+     "correcta": true,
+     "explicacion": "Para que un reclamo fuera reconocido había que ejercer autoridad efectiva, lo que aceleró la ocupación."
+    },
+    {
+     "letra": "D",
+     "texto": "Reservó las costas africanas para uso de la población local.",
+     "correcta": false,
+     "explicacion": "El artículo se refiere a las costas ocupadas por las potencias, no a su protección para la población local."
+    }
+   ],
+   "hitos": [
+    "universal-imperialismo"
+   ],
+   "respaldo": [
+    [
+     "Texto del Acta General de Berlín, 1885",
+     "https://worldjpn.net/documents/texts/pw/18850226.T1E.html"
+    ]
+   ]
+  },
+  {
+   "id": "e2-m05",
+   "tema": "mundo",
+   "unidad": "Estado-nación en América y Europa, siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«La mala conducta crónica […] puede exigir en América, como en otras partes, la intervención de alguna nación civilizada, y en el hemisferio occidental la adhesión de Estados Unidos a la Doctrina Monroe puede obligarlo, aunque sea a disgusto, […] a ejercer un poder de policía internacional».",
+     "referencia": "Theodore Roosevelt, mensaje anual al Congreso, 6 de diciembre de 1904 (traducción propia)."
+    }
+   ],
+   "enunciado": "En 1823, Estados Unidos había declarado que Europa no debía colonizar América. ¿Qué cambio introduce este discurso?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Extiende ese principio a la defensa de las colonias de África.",
+     "correcta": false,
+     "explicacion": "El texto se refiere al hemisferio occidental, es decir, a América."
+    },
+    {
+     "letra": "B",
+     "texto": "Entrega la aplicación de ese principio a un tribunal americano.",
+     "correcta": false,
+     "explicacion": "El poder de policía lo ejercería Estados Unidos por decisión propia, no un tribunal."
+    },
+    {
+     "letra": "C",
+     "texto": "Usa ese principio para justificar su propia intervención en la región.",
+     "correcta": true,
+     "explicacion": "De rechazar la acción europea se pasa a defender que Estados Unidos intervenga en otros países americanos."
+    },
+    {
+     "letra": "D",
+     "texto": "Renuncia a ese principio y permite la fundación de nuevas colonias europeas.",
+     "correcta": false,
+     "explicacion": "El discurso reafirma su adhesión a la Doctrina Monroe. No abre la puerta a Europa."
+    }
+   ],
+   "hitos": [
+    "universal-monroe",
+    "universal-imperialismo"
+   ],
+   "respaldo": [
+    [
+     "Corolario Roosevelt, Archivos Nacionales de Estados Unidos",
+     "https://www.archives.gov/milestone-documents/roosevelt-corollary"
+    ]
+   ]
+  },
+  {
+   "id": "e2-m06",
+   "tema": "mundo",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "El 28 de junio de 1914 fue asesinado en Sarajevo el heredero de Austria-Hungría. Un mes después, Austria-Hungría declaró la guerra a Serbia. Rusia movilizó sus tropas en apoyo de Serbia, Alemania respaldó a Austria-Hungría, y luego Francia y Gran Bretaña entraron en el conflicto. ¿Qué explica que una crisis regional se transformara en una guerra europea?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La expansión de la Revolución rusa hacia Europa central.",
+     "correcta": false,
+     "explicacion": "La Revolución rusa ocurrió en 1917, cuando la guerra llevaba casi tres años."
+    },
+    {
+     "letra": "B",
+     "texto": "Los compromisos entre potencias que ya competían entre sí.",
+     "correcta": true,
+     "explicacion": "Las alianzas arrastraron a los países uno tras otro, en un ambiente de rivalidad y carrera armamentista."
+    },
+    {
+     "letra": "C",
+     "texto": "El plan conjunto de las potencias para repartirse Serbia.",
+     "correcta": false,
+     "explicacion": "Las potencias estaban divididas en bandos. No había un plan común contra Serbia."
+    },
+    {
+     "letra": "D",
+     "texto": "La decisión de la Sociedad de Naciones de castigar a Serbia.",
+     "correcta": false,
+     "explicacion": "La Sociedad de Naciones se creó después de la guerra, en 1920."
+    }
+   ],
+   "hitos": [
+    "universal-gm1"
+   ],
+   "respaldo": [
+    [
+     "El inicio de la guerra, portal El mundo de los Habsburgo",
+     "https://ww1.habsburger.net/en/node/5989"
+    ]
+   ]
+  },
+  {
+   "id": "e2-m07",
+   "tema": "mundo",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "tabla",
+     "filas": [
+      [
+       "País",
+       "Voto nacional de las mujeres"
+      ],
+      [
+       "Nueva Zelanda",
+       "1893"
+      ],
+      [
+       "Finlandia",
+       "1906"
+      ],
+      [
+       "Reino Unido",
+       "1918, con restricciones hasta 1928"
+      ],
+      [
+       "Estados Unidos",
+       "1920"
+      ],
+      [
+       "Francia",
+       "1944"
+      ],
+      [
+       "Suiza",
+       "1971"
+      ]
+     ],
+     "referencia": "Elaborado con datos de la Unión Interparlamentaria."
+    }
+   ],
+   "enunciado": "¿Qué afirmación se puede sostener a partir de la tabla?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Las guerras mundiales retrasaron el voto femenino en todos los países.",
+     "correcta": false,
+     "explicacion": "Reino Unido lo aprobó al terminar una guerra y Francia durante la otra. La tabla no permite afirmarlo."
+    },
+    {
+     "letra": "B",
+     "texto": "Europa reconoció el voto femenino antes que los demás continentes.",
+     "correcta": false,
+     "explicacion": "Nueva Zelanda, en Oceanía, lo reconoció en 1893, antes que los países europeos de la tabla."
+    },
+    {
+     "letra": "C",
+     "texto": "Las repúblicas aprobaron el voto femenino antes que las monarquías.",
+     "correcta": false,
+     "explicacion": "Francia y Suiza, que eran repúblicas, lo aprobaron después que el Reino Unido, que es una monarquía."
+    },
+    {
+     "letra": "D",
+     "texto": "El sufragio femenino avanzó a ritmos distintos, incluso en Europa.",
+     "correcta": true,
+     "explicacion": "Entre Finlandia y Suiza hay 65 años de diferencia, aunque ambas son europeas."
+    }
+   ],
+   "hitos": [
+    "universal-sufragismo"
+   ],
+   "respaldo": [
+    [
+     "Cronología del sufragio femenino, Unión Interparlamentaria",
+     "https://www.ipu.org/wmn-e/suffrage.htm"
+    ]
+   ]
+  },
+  {
+   "id": "e2-m08",
+   "tema": "mundo",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«Ningún apoyo al Gobierno Provisional […]. No una república parlamentaria […], sino una república de los Soviets de diputados obreros, braceros y campesinos en todo el país, de abajo arriba».",
+     "referencia": "Vladimir Lenin, Las tareas del proletariado en la presente revolución (Tesis de abril), 1917."
+    }
+   ],
+   "enunciado": "¿Qué postura sobre la revolución en Rusia se expresa en el fragmento?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El zar debe volver al trono para restablecer el orden.",
+     "correcta": false,
+     "explicacion": "El zar había abdicado y el texto propone una república, no una monarquía."
+    },
+    {
+     "letra": "B",
+     "texto": "El Gobierno Provisional debe dirigir la transición hacia el socialismo.",
+     "correcta": false,
+     "explicacion": "El fragmento niega todo apoyo a ese gobierno."
+    },
+    {
+     "letra": "C",
+     "texto": "El poder debe pasar a los consejos de trabajadores y campesinos.",
+     "correcta": true,
+     "explicacion": "Lenin rechaza al Gobierno Provisional y propone que gobiernen los soviets, que eran consejos."
+    },
+    {
+     "letra": "D",
+     "texto": "El parlamento debe reunir a todas las clases en un acuerdo.",
+     "correcta": false,
+     "explicacion": "El texto rechaza la república parlamentaria."
+    }
+   ],
+   "hitos": [
+    "universal-rev-rusa"
+   ],
+   "respaldo": [
+    [
+     "Tesis de abril, Archivo de V. I. Lenin",
+     "https://www.marxists.org/espanol/lenin/obras/1910s/abril.htm"
+    ]
+   ]
+  },
+  {
+   "id": "e2-m09",
+   "tema": "mundo",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "tabla",
+     "filas": [
+      [
+       "Elección parlamentaria",
+       "Votos del Partido Nazi (%)"
+      ],
+      [
+       "1928",
+       "2,6"
+      ],
+      [
+       "1930",
+       "18,3"
+      ],
+      [
+       "Julio de 1932",
+       "37,3"
+      ],
+      [
+       "Noviembre de 1932",
+       "33,1"
+      ]
+     ],
+     "referencia": "Elaborado con resultados de las elecciones al Parlamento alemán (Reichstag)."
+    }
+   ],
+   "enunciado": "Considerando la tabla y el contexto de Alemania, ¿qué conclusión es correcta?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El nazismo era el partido más votado antes de la crisis económica.",
+     "correcta": false,
+     "explicacion": "En 1928 tenía apenas 2,6 % de los votos."
+    },
+    {
+     "letra": "B",
+     "texto": "El apoyo al nazismo creció con fuerza tras el inicio de la crisis de 1929.",
+     "correcta": true,
+     "explicacion": "Entre 1928 y 1930 pasó de 2,6 % a 18,3 %, en plena crisis económica y con alto desempleo."
+    },
+    {
+     "letra": "C",
+     "texto": "El apoyo al nazismo aumentó en cada una de las elecciones de la tabla.",
+     "correcta": false,
+     "explicacion": "Entre julio y noviembre de 1932 bajó de 37,3 % a 33,1 %."
+    },
+    {
+     "letra": "D",
+     "texto": "El nazismo obtuvo la mayoría absoluta de los votos en alguna de estas elecciones.",
+     "correcta": false,
+     "explicacion": "Su mejor resultado fue 37,3 %, menos de la mitad de los votos."
+    }
+   ],
+   "hitos": [
+    "universal-crisis29",
+    "universal-nazismo"
+   ],
+   "respaldo": [
+    [
+     "Resultados electorales del Partido Nazi",
+     "https://en.wikipedia.org/wiki/Nazi_Party_election_results"
+    ],
+    [
+     "El curso de la Gran Depresión en Alemania, German History in Documents",
+     "https://germanhistorydocs.org/en/weimar-germany-1918-1933/the-course-of-the-great-depression-1929-34"
+    ]
+   ]
+  },
+  {
+   "id": "e2-m10",
+   "tema": "mundo",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«Ciudadano del Reich es solo aquel súbdito de sangre alemana o afín […]. Solo el ciudadano del Reich goza de plenos derechos políticos según lo dispuesto por las leyes».",
+     "referencia": "Ley de Ciudadanía del Reich, Alemania, 15 de septiembre de 1935 (traducción propia)."
+    }
+   ],
+   "enunciado": "¿Qué función cumplió esta ley dentro del régimen nazi?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Dio forma legal a la exclusión de la población judía.",
+     "correcta": true,
+     "explicacion": "Al fundar la ciudadanía en la «sangre», privó de derechos políticos a los judíos alemanes."
+    },
+    {
+     "letra": "B",
+     "texto": "Permitió anular las leyes discriminatorias.",
+     "correcta": false,
+     "explicacion": "La propia ley era discriminatoria."
+    },
+    {
+     "letra": "C",
+     "texto": "Extendió los derechos políticos a las minorías del país.",
+     "correcta": false,
+     "explicacion": "La ley los restringe a quienes el régimen consideraba de «sangre alemana o afín»."
+    },
+    {
+     "letra": "D",
+     "texto": "Reconoció como ciudadanos a todos los nacidos en Alemania.",
+     "correcta": false,
+     "explicacion": "Nacer en Alemania no bastaba. El criterio era racial."
+    }
+   ],
+   "hitos": [
+    "universal-nazismo",
+    "universal-holocausto"
+   ],
+   "respaldo": [
+    [
+     "Ley de Ciudadanía del Reich, Proyecto Avalon, Universidad de Yale",
+     "https://avalon.law.yale.edu/imt/1416-ps.asp"
+    ]
+   ]
+  },
+  {
+   "id": "e2-m11",
+   "tema": "mundo",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "En 1939, el gobierno de Getúlio Vargas en Brasil estableció que solo se reconocería un sindicato por profesión. El Ministerio del Trabajo aprobaba su reconocimiento, podía intervenirlo y también quitarle la autorización. En esos mismos años se dictaron leyes laborales que beneficiaron a trabajadores urbanos. ¿Qué característica del populismo muestran estos hechos?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Promovió sindicatos libres que competían por afiliar trabajadores.",
+     "correcta": false,
+     "explicacion": "La norma reconocía solo un sindicato por profesión, sujeto a control oficial."
+    },
+    {
+     "letra": "B",
+     "texto": "Amplió beneficios sociales y controló a las organizaciones obreras.",
+     "correcta": true,
+     "explicacion": "El Estado entregó derechos laborales, pero limitó la autonomía de los sindicatos."
+    },
+    {
+     "letra": "C",
+     "texto": "Dejó los conflictos laborales en manos de los empresarios.",
+     "correcta": false,
+     "explicacion": "El Estado intervino directamente mediante leyes y mediante el Ministerio del Trabajo."
+    },
+    {
+     "letra": "D",
+     "texto": "Rechazó el apoyo político de los trabajadores de las ciudades.",
+     "correcta": false,
+     "explicacion": "Los trabajadores urbanos fueron una de las bases de apoyo de Vargas."
+    }
+   ],
+   "hitos": [
+    "universal-populismos"
+   ],
+   "respaldo": [
+    [
+     "Decreto ley 1.402 de 1939, Cámara de Diputados de Brasil",
+     "https://www2.camara.leg.br/legin/fed/declei/1930-1939/decreto-lei-1402-5-julho-1939-411282-publicacaooriginal-1-pe.html"
+    ]
+   ]
+  },
+  {
+   "id": "e2-m12",
+   "tema": "mundo",
+   "unidad": "Segunda mitad del siglo XX y nuevo orden internacional",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«El hecho de que el acusado haya actuado por orden de su Gobierno o de un superior no lo eximirá de responsabilidad, pero podrá considerarse para atenuar la pena […]».",
+     "referencia": "Estatuto del Tribunal Militar Internacional de Núremberg, artículo 8, 1945 (traducción propia)."
+    }
+   ],
+   "enunciado": "¿Qué principio establece este artículo para juzgar los crímenes de la Segunda Guerra Mundial?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Los crímenes de guerra deben juzgarse según las leyes de cada país.",
+     "correcta": false,
+     "explicacion": "El tribunal era internacional y aplicó su propio Estatuto."
+    },
+    {
+     "letra": "B",
+     "texto": "Los subordinados quedan libres si demuestran que obedecieron.",
+     "correcta": false,
+     "explicacion": "El texto dice lo contrario: la orden no exime de responsabilidad."
+    },
+    {
+     "letra": "C",
+     "texto": "Los Estados vencidos son los únicos responsables de los crímenes cometidos.",
+     "correcta": false,
+     "explicacion": "El artículo se refiere a cada acusado, no a la responsabilidad de los Estados."
+    },
+    {
+     "letra": "D",
+     "texto": "Las personas responden por sus actos aunque hayan recibido órdenes.",
+     "correcta": true,
+     "explicacion": "Obedecer no libera de responsabilidad. Solo puede influir en la magnitud de la pena."
+    }
+   ],
+   "hitos": [
+    "universal-holocausto",
+    "universal-gm2"
+   ],
+   "respaldo": [
+    [
+     "Estatuto del Tribunal de Núremberg, Proyecto Avalon, Universidad de Yale",
+     "https://avalon.law.yale.edu//imt//imtconst.asp"
+    ]
+   ]
+  },
+  {
+   "id": "e2-m13",
+   "tema": "mundo",
+   "unidad": "Segunda mitad del siglo XX y nuevo orden internacional",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "El Consejo de Seguridad de la ONU tiene quince miembros. Cinco son permanentes: Estados Unidos, Rusia, China, Francia y Reino Unido. En los asuntos de fondo, el voto en contra de cualquiera de ellos impide aprobar una resolución, aunque los otros catorce estén de acuerdo. ¿Qué rasgo del orden internacional creado en 1945 se mantiene en esta regla?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El mayor poder de los países vencedores de la guerra.",
+     "correcta": true,
+     "explicacion": "Los cinco permanentes fueron considerados las grandes potencias vencedoras y conservaron ese privilegio."
+    },
+    {
+     "letra": "B",
+     "texto": "La obligación de resolver los conflictos por votación popular.",
+     "correcta": false,
+     "explicacion": "Votan los representantes de los Estados, no la población de cada país."
+    },
+    {
+     "letra": "C",
+     "texto": "La igualdad de poder entre los Estados que integran la ONU.",
+     "correcta": false,
+     "explicacion": "La regla muestra lo contrario: cinco países tienen una atribución que los demás no tienen."
+    },
+    {
+     "letra": "D",
+     "texto": "La exclusión de los países socialistas de las decisiones de la ONU.",
+     "correcta": false,
+     "explicacion": "La Unión Soviética fue miembro permanente desde 1945. Rusia ocupa hoy ese puesto."
+    }
+   ],
+   "hitos": [
+    "universal-onu"
+   ],
+   "respaldo": [
+    [
+     "Carta de las Naciones Unidas, artículos 23 y 27",
+     "https://www.gob.mx/cms/uploads/attachment/file/409111/2.-Carta_de_las_Naciones_Unidas.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "e2-m14",
+   "tema": "mundo",
+   "unidad": "Segunda mitad del siglo XX y nuevo orden internacional",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«Concluimos que, en el campo de la educación pública, la doctrina de “separados pero iguales” no tiene cabida. Las instalaciones educativas separadas son inherentemente desiguales».",
+     "referencia": "Corte Suprema de Estados Unidos, caso Brown contra el Consejo de Educación, 1954 (traducción propia)."
+    }
+   ],
+   "enunciado": "¿Qué práctica de la sociedad estadounidense fue cuestionada por este fallo?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La segregación racial en las escuelas públicas.",
+     "correcta": true,
+     "explicacion": "El fallo rechazó que separar a estudiantes blancos y negros fuera compatible con la igualdad."
+    },
+    {
+     "letra": "B",
+     "texto": "El cobro de aranceles en las escuelas privadas.",
+     "correcta": false,
+     "explicacion": "El texto se refiere a la educación pública y a la separación de estudiantes."
+    },
+    {
+     "letra": "C",
+     "texto": "La enseñanza religiosa en las escuelas públicas.",
+     "correcta": false,
+     "explicacion": "El fragmento no trata de religión, sino de instalaciones separadas."
+    },
+    {
+     "letra": "D",
+     "texto": "El trabajo infantil que impedía asistir a clases.",
+     "correcta": false,
+     "explicacion": "El caso no se refiere al trabajo de los niños."
+    }
+   ],
+   "hitos": [
+    "universal-derechos-civiles"
+   ],
+   "respaldo": [
+    [
+     "Brown v. Board of Education, Archivos Nacionales de Estados Unidos",
+     "https://www.archives.gov/milestone-documents/brown-v-board-of-education"
+    ]
+   ]
+  },
+  {
+   "id": "e2-m15",
+   "tema": "mundo",
+   "unidad": "Segunda mitad del siglo XX y nuevo orden internacional",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Entre 1949 y agosto de 1961, unos 2,7 millones de personas dejaron la República Democrática Alemana para vivir en Occidente. Muchas eran jóvenes y habían trabajado en la industria. En agosto de 1961, el gobierno de Alemania Oriental cerró la frontera en Berlín y comenzó a construir un muro. ¿Qué problema intentaba resolver con esta medida?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La reunificación de Alemania acordada por las superpotencias.",
+     "correcta": false,
+     "explicacion": "No había tal acuerdo. La reunificación ocurrió en 1990."
+    },
+    {
+     "letra": "B",
+     "texto": "La ocupación militar de Berlín Oriental por tropas estadounidenses.",
+     "correcta": false,
+     "explicacion": "Las tropas estadounidenses estaban en Berlín Occidental y no ocuparon el sector oriental."
+    },
+    {
+     "letra": "C",
+     "texto": "La pérdida de población y de trabajadores que debilitaba al Estado.",
+     "correcta": true,
+     "explicacion": "La salida masiva afectaba la economía y también el prestigio del régimen."
+    },
+    {
+     "letra": "D",
+     "texto": "La llegada masiva de alemanes occidentales en busca de empleo.",
+     "correcta": false,
+     "explicacion": "El movimiento principal era en sentido contrario, de este a oeste."
+    }
+   ],
+   "hitos": [
+    "universal-muro"
+   ],
+   "respaldo": [
+    [
+     "El movimiento de refugiados, German History in Documents",
+     "https://germanhistorydocs.org/occupation-and-the-emergence-of-two-states-1945-1961/refugee-movement-1950-1963"
+    ]
+   ]
+  },
+  {
+   "id": "e2-m16",
+   "tema": "mundo",
+   "unidad": "Segunda mitad del siglo XX y nuevo orden internacional",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "En 1951, Francia, Alemania Occidental, Italia, Bélgica, los Países Bajos y Luxemburgo acordaron administrar en común su producción de carbón y acero, materiales básicos para fabricar armas. Francia y Alemania se habían enfrentado en dos guerras mundiales. ¿Qué propósito político tuvo este acuerdo?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Dificultar una nueva guerra al compartir industrias estratégicas.",
+     "correcta": true,
+     "explicacion": "Si ninguno controlaba por sí solo el carbón y el acero, era más difícil prepararse para una guerra contra los demás."
+    },
+    {
+     "letra": "B",
+     "texto": "Castigar a Alemania con el cierre definitivo de sus industrias.",
+     "correcta": false,
+     "explicacion": "Alemania Occidental participó como socia y siguió produciendo."
+    },
+    {
+     "letra": "C",
+     "texto": "Integrar a los países de Europa oriental en un mismo mercado.",
+     "correcta": false,
+     "explicacion": "Los seis países eran de Europa occidental. Europa oriental estaba bajo influencia soviética."
+    },
+    {
+     "letra": "D",
+     "texto": "Formar una alianza militar para recuperar las colonias africanas.",
+     "correcta": false,
+     "explicacion": "El acuerdo era económico y no trataba de recuperar colonias."
+    }
+   ],
+   "hitos": [
+    "universal-guerra-fria"
+   ],
+   "respaldo": [
+    [
+     "Historia de la Unión Europea, 1945 a 1959",
+     "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_es"
+    ]
+   ]
+  }
+ ]
+}

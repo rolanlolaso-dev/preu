@@ -38,7 +38,7 @@ Cada hito lleva sus fuentes en `fu`, una lista de `[nombre, enlace]`. Los libros
 ## Agregar preguntas
 
 1. Crea un archivo en `datos/preguntas/`, por ejemplo `guerra-fria.json`, con la misma forma que `ensayo-01.json`.
-2. Agrega su nombre a `bancos` en `datos/preguntas/indice.json`. Si es un ensayo completo, agrégalo también a `ensayos`.
+2. Agrega su nombre a `bancos` en `datos/preguntas/indice.json`. Si es un ensayo completo, agrégalo también a `ensayos`, con `banco` si usa todo ese archivo o con `preguntas` si es una lista de `id` tomados de varios bancos (así están los ensayos 2 y 3).
 3. Ejecuta `node herramientas/revisar-preguntas.mjs`, que avisa si falta algo.
 
 Campos de cada pregunta: `id` (único, no se cambia nunca, porque el progreso lo usa), `tema` (`chile`, `mundo`, `ciudadania` o `economia`), `unidad`, `habilidad`, `fuentes`, `enunciado`, `alternativas` con su explicación y `hitos` de la línea de tiempo para repasar.
