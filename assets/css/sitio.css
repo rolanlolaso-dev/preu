@@ -93,6 +93,7 @@ button.alt:hover:not(:disabled){background:var(--rosa)}
 .alt>span{padding-top:5px}
 .alt[aria-pressed=true] i{background:var(--tinta);color:#fff}
 .alt small{display:block;font-size:16px;line-height:1.45;margin-top:5px;color:#3c3b43}
+.respaldo{margin-top:18px;font-size:16px;line-height:1.45}.respaldo ul{margin:4px 0 0;padding-left:20px}.respaldo a{overflow-wrap:anywhere}
 .alt strong{display:block;font-size:15px;margin-bottom:1px}
 .alt.si{background:var(--bien-claro)}.alt.si i{background:var(--bien);border-color:var(--bien);color:#fff}.alt.si strong{color:var(--bien)}
 .alt.no{background:#fdeaee}.alt.no i{background:var(--frambuesa);border-color:var(--frambuesa);color:#fff}.alt.no strong{color:#b3123d}

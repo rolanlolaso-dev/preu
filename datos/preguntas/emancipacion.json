@@ -1,0 +1,377 @@
+{
+ "titulo": "Emancipación",
+ "proceso": "emancipacion",
+ "preguntas": [
+  {
+   "id": "emancipacion-01",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«Su Rey es Fernando VII. […] Ningún decreto, providencia u orden, que emane de cualquiera autoridad o tribunales de fuera del territorio de Chile, tendrá efecto alguno».",
+     "referencia": "Reglamento Constitucional Provisorio de Chile, 1812, artículos 3 y 5 (ortografía modernizada)."
+    }
+   ],
+   "enunciado": "¿Qué tensión política de la Patria Vieja se reconoce en estos artículos?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Se mantiene la lealtad formal al rey mientras se afirma un gobierno propio.",
+     "correcta": true,
+     "explicacion": "El texto reconoce a Fernando VII, pero quita valor a las órdenes que vengan de fuera de Chile. En la práctica, eso negaba la obediencia a las autoridades de España y del Perú."
+    },
+    {
+     "letra": "B",
+     "texto": "Se declara la independencia definitiva mientras se conserva el comercio con España.",
+     "correcta": false,
+     "explicacion": "En 1812 no se declaró la independencia: el mismo texto nombra a Fernando VII como rey."
+    },
+    {
+     "letra": "C",
+     "texto": "Se acepta la autoridad del virrey del Perú mientras se rechaza la del monarca.",
+     "correcta": false,
+     "explicacion": "Es al revés: se reconoce al monarca y se rechazan las órdenes de autoridades externas, como el virrey."
+    },
+    {
+     "letra": "D",
+     "texto": "Se establece una república federal mientras se elimina el poder de los cabildos.",
+     "correcta": false,
+     "explicacion": "El fragmento no trata la distribución del poder entre provincias ni suprime los cabildos."
+    }
+   ],
+   "hitos": [
+    "chile-patria-vieja"
+   ],
+   "respaldo": [
+    [
+     "Reglamento Constitucional de 1812, Senado de Chile",
+     "https://tramitacion.senado.cl/senado/site/docs/20140331/20140331155256/reglamento_constitucional_1812_creaci__n_del_senado.pdf"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 2"
+    ]
+   ]
+  },
+  {
+   "id": "emancipacion-02",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "En septiembre de 1810 la Junta de Santiago juró gobernar en nombre de Fernando VII. En febrero de 1818 las autoridades de Chile juraron la Independencia. ¿Qué cambio explica la distancia entre ambos juramentos?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El virreinato del Perú se independizó primero y obligó a Chile a seguir su ejemplo.",
+     "correcta": false,
+     "explicacion": "El Perú siguió siendo el principal centro realista. Su independencia se proclamó en 1821, después de la chilena."
+    },
+    {
+     "letra": "B",
+     "texto": "La guerra y la represión realista debilitaron la opción de reformar la monarquía.",
+     "correcta": true,
+     "explicacion": "Muchos criollos buscaban autonomía en 1810. La guerra desde 1813 y los castigos de la Reconquista los convencieron de romper con la Corona."
+    },
+    {
+     "letra": "C",
+     "texto": "La mayoría de los criollos ya era republicana y en 1810 solo esperaba tener un ejército.",
+     "correcta": false,
+     "explicacion": "Los partidarios de la independencia eran muy pocos en 1810. La mayoría quería autonomía y acceso a cargos."
+    },
+    {
+     "letra": "D",
+     "texto": "Fernando VII autorizó la separación de Chile después de recuperar el trono de España.",
+     "correcta": false,
+     "explicacion": "El rey hizo lo contrario: al volver al trono quiso restaurar el orden anterior."
+    }
+   ],
+   "hitos": [
+    "chile-junta",
+    "chile-reconquista",
+    "chile-independencia"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 2"
+    ],
+    [
+     "Sergio Villalobos, Tradición y reforma en 1810 (1961; RIL, 2006)"
+    ]
+   ]
+  },
+  {
+   "id": "emancipacion-03",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Durante la Reconquista se cerraron el Instituto Nacional y la Biblioteca, se desterró a criollos destacados a Juan Fernández y se exigieron préstamos forzosos. ¿Qué efecto no buscado tuvieron estas medidas?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Acercaron a la causa patriota a criollos que hasta entonces dudaban.",
+     "correcta": true,
+     "explicacion": "Al castigar también a moderados e indecisos, las autoridades perdieron el apoyo con que habían sido recibidas en 1814."
+    },
+    {
+     "letra": "B",
+     "texto": "Convencieron a las provincias de crear un Estado federal.",
+     "correcta": false,
+     "explicacion": "El debate sobre el federalismo es posterior y tuvo su mayor fuerza en 1826."
+    },
+    {
+     "letra": "C",
+     "texto": "Terminaron con la jerarquía social que dominaba en las haciendas.",
+     "correcta": false,
+     "explicacion": "La represión fue política. La estructura social del campo no cambió por estas medidas."
+    },
+    {
+     "letra": "D",
+     "texto": "Fortalecieron la confianza de la élite local en el gobierno español.",
+     "correcta": false,
+     "explicacion": "La élite no fue incorporada al gobierno y sufrió destierros y pérdidas de bienes, por lo que se alejó de él."
+    }
+   ],
+   "hitos": [
+    "chile-reconquista"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 2"
+    ],
+    [
+     "Alfredo Jocelyn-Holt, La Independencia de Chile (1992)"
+    ]
+   ]
+  },
+  {
+   "id": "emancipacion-04",
+   "tema": "chile",
+   "unidad": "Estado-nación en América y Europa, siglo XIX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "En 1808, con el rey Fernando VII prisionero, se formaron juntas en ciudades de España para gobernar en su nombre. En 1810, los criollos de Santiago usaron un argumento semejante para crear su propia junta. ¿Qué permite concluir esta semejanza?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Los criollos copiaron el sistema de gobierno impuesto por Napoleón.",
+     "correcta": false,
+     "explicacion": "Las juntas se formaron para resistir a Napoleón, no para seguir su modelo."
+    },
+    {
+     "letra": "B",
+     "texto": "Las autoridades españolas ordenaron crear juntas en toda América.",
+     "correcta": false,
+     "explicacion": "La junta de Santiago fue una iniciativa del cabildo y de los criollos, resistida por parte de los españoles."
+    },
+    {
+     "letra": "C",
+     "texto": "La junta de Santiago nació como un gobierno republicano e independiente.",
+     "correcta": false,
+     "explicacion": "La junta de 1810 juró fidelidad a Fernando VII. La Independencia se proclamó en 1818."
+    },
+    {
+     "letra": "D",
+     "texto": "La autonomía criolla se apoyó al inicio en ideas de la propia monarquía.",
+     "correcta": true,
+     "explicacion": "Se pensaba que, si faltaba el rey, el poder volvía a los pueblos. Ese principio permitió gobernarse sin declarar todavía la Independencia."
+    }
+   ],
+   "hitos": [
+    "chile-junta"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 2"
+    ],
+    [
+     "Memoria Chilena: Primera Junta de Gobierno",
+     "https://www.memoriachilena.gob.cl/602/w3-article-593.html"
+    ]
+   ]
+  },
+  {
+   "id": "emancipacion-05",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Una familia de inquilinos vivía y trabajaba en una hacienda de Colchagua en 1810. En 1823, con Chile ya independiente, seguía en la misma hacienda, bajo el mismo patrón y sin participar en las decisiones políticas. ¿Qué conclusión sobre la Independencia permite obtener este caso?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La nueva república repartió las haciendas entre quienes habían sido soldados.",
+     "correcta": false,
+     "explicacion": "No existió un reparto de haciendas. La reforma agraria llegó recién en la segunda mitad del siglo XX."
+    },
+    {
+     "letra": "B",
+     "texto": "La vida rural mejoró, aunque los campesinos rechazaron las reformas del gobierno.",
+     "correcta": false,
+     "explicacion": "El caso muestra que sus condiciones no cambiaron, y no menciona ningún rechazo campesino."
+    },
+    {
+     "letra": "C",
+     "texto": "La Independencia no produjo cambios importantes en ningún aspecto del país.",
+     "correcta": false,
+     "explicacion": "Sí los hubo: terminó el dominio español, se abrió el comercio y nacieron instituciones republicanas."
+    },
+    {
+     "letra": "D",
+     "texto": "El cambio de régimen político convivió con la continuidad del orden social rural.",
+     "correcta": true,
+     "explicacion": "Chile pasó de colonia a república, pero la hacienda, el inquilinaje y la jerarquía social se mantuvieron."
+    }
+   ],
+   "hitos": [
+    "chile-independencia"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 2 y 4"
+    ]
+   ]
+  },
+  {
+   "id": "emancipacion-06",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«Dada la estructura social chilena, con su pequeña y cohesionada clase alta y su enorme masa de pobres analfabetos en los campos, necesariamente iba a ser difícil introducir la utopía liberal de la noche a la mañana».",
+     "referencia": "Simon Collier y William F. Sater, Historia de Chile, 1808-2017, 2018."
+    }
+   ],
+   "enunciado": "Según los autores, ¿qué dificultaba la aplicación de las ideas liberales en la naciente república?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La falta de contacto de los criollos con el pensamiento europeo.",
+     "correcta": false,
+     "explicacion": "El fragmento no habla de desconocimiento de las ideas, sino de las condiciones de la sociedad."
+    },
+    {
+     "letra": "B",
+     "texto": "La división de la clase alta en grupos sociales opuestos.",
+     "correcta": false,
+     "explicacion": "Los autores dicen lo contrario: la describen como pequeña y cohesionada."
+    },
+    {
+     "letra": "C",
+     "texto": "La distancia entre esas ideas y una sociedad muy desigual.",
+     "correcta": true,
+     "explicacion": "Los autores contrastan una clase alta pequeña y unida con una gran población pobre y sin instrucción."
+    },
+    {
+     "letra": "D",
+     "texto": "La oposición de una clase media numerosa y organizada.",
+     "correcta": false,
+     "explicacion": "El fragmento menciona una clase alta y una masa de pobres, no una clase media fuerte."
+    }
+   ],
+   "hitos": [
+    "chile-independencia"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 2"
+    ]
+   ]
+  },
+  {
+   "id": "emancipacion-07",
+   "tema": "economia",
+   "unidad": "Modelos de desarrollo y política económica",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "En febrero de 1811 las autoridades chilenas abrieron los puertos de Valparaíso, Talcahuano, Valdivia y Coquimbo al comercio con naciones amigas y neutrales. ¿Qué objetivo económico tenía esta medida?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Proteger las fábricas nacionales prohibiendo la entrada de productos europeos.",
+     "correcta": false,
+     "explicacion": "La medida facilitaba las importaciones. Una política de protección industrial es propia del siglo XX."
+    },
+    {
+     "letra": "B",
+     "texto": "Comerciar directamente con otros países y aumentar los ingresos de aduana.",
+     "correcta": true,
+     "explicacion": "La apertura redujo las restricciones coloniales al comercio, y los impuestos de aduana daban recursos al nuevo gobierno."
+    },
+    {
+     "letra": "C",
+     "texto": "Reemplazar la agricultura por la minería como actividad principal del país.",
+     "correcta": false,
+     "explicacion": "El decreto regulaba el comercio y no ordenaba cambiar las actividades productivas."
+    },
+    {
+     "letra": "D",
+     "texto": "Entregar a la Corona española el control exclusivo del comercio exterior.",
+     "correcta": false,
+     "explicacion": "El monopolio español era justamente lo que la medida dejaba atrás."
+    }
+   ],
+   "hitos": [
+    "chile-patria-vieja"
+   ],
+   "respaldo": [
+    [
+     "Gabriel Salazar y Julio Pinto (eds.), Historia contemporánea de Chile, tomo III (LOM, 2002)"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 2"
+    ]
+   ]
+  },
+  {
+   "id": "emancipacion-08",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Como Director Supremo, Bernardo O’Higgins suprimió los títulos de nobleza, intentó terminar con los mayorazgos y permitió un cementerio para protestantes. Además, gobernó con poderes muy amplios. ¿Por qué perdió apoyo dentro de la élite?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Porque repartió las grandes haciendas entre campesinos e inquilinos.",
+     "correcta": false,
+     "explicacion": "Quiso eliminar los mayorazgos, que impedían dividir la herencia, pero no repartió haciendas."
+    },
+    {
+     "letra": "B",
+     "texto": "Porque entregó el gobierno del país a una asamblea de provincias.",
+     "correcta": false,
+     "explicacion": "Las provincias se quejaban de lo contrario: tenían poca influencia en su gobierno."
+    },
+    {
+     "letra": "C",
+     "texto": "Porque afectó sus privilegios y concentró el poder político.",
+     "correcta": true,
+     "explicacion": "Las reformas molestaron a la aristocracia y al clero, y la concentración del poder les cerró un espacio que esperaban ocupar."
+    },
+    {
+     "letra": "D",
+     "texto": "Porque restableció la autoridad del rey y anuló la Independencia.",
+     "correcta": false,
+     "explicacion": "O’Higgins encabezó la proclamación de la Independencia y combatió a los realistas."
+    }
+   ],
+   "hitos": [
+    "chile-independencia"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 2"
+    ],
+    [
+     "Memoria Chilena: Bernardo O’Higgins",
+     "https://www.memoriachilena.gob.cl/602/w3-article-562.html"
+    ]
+   ]
+  }
+ ]
+}

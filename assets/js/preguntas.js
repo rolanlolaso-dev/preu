@@ -6,7 +6,9 @@ const json = async u => { const r = await fetch(u); if (!r.ok) throw new Error(`
 export async function cargar() {
   const indice = await json(RUTA + 'indice.json');
   const bancos = await Promise.all(indice.bancos.map(b => json(RUTA + b)));
-  return { todas: bancos.flatMap(b => b.preguntas), ensayos: indice.ensayos.map(e => ({ ...e, preguntas: bancos[indice.bancos.indexOf(e.banco)].preguntas })) };
+  // Los bancos de un proceso histórico marcan sus preguntas para poder practicarlo por separado.
+  for (const b of bancos) if (b.proceso) for (const q of b.preguntas) q.proceso = b.proceso;
+  return { todas: bancos.flatMap(b => b.preguntas), procesos: bancos.filter(b => b.proceso).map(b => ({ id: b.proceso, t: b.titulo })), ensayos: indice.ensayos.map(e => ({ ...e, preguntas: bancos[indice.bancos.indexOf(e.banco)].preguntas })) };
 }
 export const errorCarga = el => { el.innerHTML = '<div class="aviso"><h3>No se pudieron cargar las preguntas</h3><p>Revisa tu conexión y vuelve a cargar la página.</p></div>'; };
 
@@ -19,7 +21,8 @@ function fuente(f) {
     : `<p>${esc(f.texto)}</p>`;
   return `<figure class="fuente">${cuerpo}${f.referencia ? `<figcaption>${esc(f.referencia)}</figcaption>` : ''}</figure>`;
 }
-// revelada: muestra la clave y la explicación de cada alternativa.
+const respaldo = l => `<div class="respaldo"><b>De dónde sale</b><ul>${l.map(([t, u]) => `<li>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>` : esc(t)}</li>`).join('')}</ul></div>`;
+// revelada: muestra la clave, la explicación de cada alternativa y las fuentes que la respaldan.
 export function dibujarPregunta(q, letra, revelada) {
   return q.fuentes.map(fuente).join('') + `<p class="enunciado">${esc(q.enunciado)}</p><div class="alts" role="group" aria-label="Alternativas">` +
     q.alternativas.map(a => {
@@ -28,7 +31,7 @@ export function dibujarPregunta(q, letra, revelada) {
       return revelada
         ? `<div class="alt${a.correcta ? ' si' : mia ? ' no' : ''}">${dentro}</div>`
         : `<button type="button" class="alt" data-letra="${a.letra}" aria-pressed="${mia}">${dentro}</button>`;
-    }).join('') + '</div>';
+    }).join('') + '</div>' + (revelada && q.respaldo ? respaldo(q.respaldo) : '');
 }
 
 // Los hitos salen de los mismos datos que usan las líneas de tiempo.

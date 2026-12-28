@@ -1,0 +1,394 @@
+{
+ "titulo": "Organización de la República",
+ "proceso": "organizacion",
+ "preguntas": [
+  {
+   "id": "organizacion-01",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«Quedan abolidos para siempre los mayorazgos, y todas las vinculaciones que impidan el enajenamiento libre de los fundos».",
+     "referencia": "Constitución Política de la República de Chile, 1828, artículo 126. El mayorazgo obligaba a mantener una propiedad unida y dejarla a un solo heredero."
+    }
+   ],
+   "enunciado": "¿Qué idea liberal se expresa en esta disposición?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La nobleza debe conservar sus bienes para mantener la estabilidad política.",
+     "correcta": false,
+     "explicacion": "Ese era el argumento de quienes defendían los mayorazgos, que el artículo suprime."
+    },
+    {
+     "letra": "B",
+     "texto": "La Iglesia debe administrar las propiedades de las familias sin herederos.",
+     "correcta": false,
+     "explicacion": "El fragmento no entrega ninguna función a la Iglesia."
+    },
+    {
+     "letra": "C",
+     "texto": "La propiedad debe circular sin privilegios hereditarios que la inmovilicen.",
+     "correcta": true,
+     "explicacion": "El artículo elimina las trabas para vender o dividir los fundos, un privilegio de origen colonial que favorecía a pocas familias."
+    },
+    {
+     "letra": "D",
+     "texto": "La tierra debe pertenecer al Estado para asegurar su distribución equitativa.",
+     "correcta": false,
+     "explicacion": "La norma no estatiza los fundos: permite que sus dueños los vendan con libertad."
+    }
+   ],
+   "hitos": [
+    "chile-ensayos"
+   ],
+   "respaldo": [
+    [
+     "Constitución de 1828, Cámara de Diputados",
+     "https://www.camara.cl/camara/doc/archivo_historico/c_1828.pdf"
+    ],
+    [
+     "Memoria Chilena: Discusión ideológica en torno a los mayorazgos",
+     "https://www.memoriachilena.gob.cl/602/w3-article-92278.html"
+    ]
+   ]
+  },
+  {
+   "id": "organizacion-02",
+   "tema": "economia",
+   "unidad": "Formación económica: mercado y Estado",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En 1824 el Estado chileno entregó a la compañía Portales, Cea y Cía. la venta exclusiva de tabaco, naipes, licores extranjeros y té. A cambio, la empresa debía pagar la deuda del país en Londres. ¿Qué característica tiene un mercado organizado de esta manera?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Una sola empresa vende y los consumidores no pueden elegir otro proveedor legal.",
+     "correcta": true,
+     "explicacion": "El estanco era un monopolio otorgado por el Estado. Por eso se perseguían las siembras y ventas de otros productores."
+    },
+    {
+     "letra": "B",
+     "texto": "Muchas empresas compiten y ninguna puede influir en el precio de los productos.",
+     "correcta": false,
+     "explicacion": "Eso describe la competencia perfecta, lo contrario de una venta exclusiva."
+    },
+    {
+     "letra": "C",
+     "texto": "Varias empresas acuerdan en secreto un precio para repartirse a los clientes.",
+     "correcta": false,
+     "explicacion": "Eso es colusión. Aquí había una sola empresa, con un contrato público."
+    },
+    {
+     "letra": "D",
+     "texto": "El Estado produce directamente los bienes y los distribuye en forma gratuita.",
+     "correcta": false,
+     "explicacion": "El Estado no producía ni regalaba los productos: entregó el negocio a un privado."
+    }
+   ],
+   "hitos": [
+    "chile-ensayos"
+   ],
+   "respaldo": [
+    [
+     "Sergio Villalobos, Portales, una falsificación histórica (Editorial Universitaria, 1989)"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 2"
+    ]
+   ]
+  },
+  {
+   "id": "organizacion-03",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Las leyes federales de 1826 crearon asambleas provinciales, pero pocas llegaron a funcionar. Al mismo tiempo hubo desórdenes locales, indisciplina en el ejército y choques entre el Congreso y el Ejecutivo. ¿Qué permite explicar el fracaso de este ensayo político?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La oposición del Congreso a discutir una Constitución federal.",
+     "correcta": false,
+     "explicacion": "El propio Congreso impulsó las leyes federales, influido por José Miguel Infante."
+    },
+    {
+     "letra": "B",
+     "texto": "La invasión de un ejército español que ocupó las provincias.",
+     "correcta": false,
+     "explicacion": "Las últimas fuerzas españolas se rindieron en Chiloé en enero de 1826."
+    },
+    {
+     "letra": "C",
+     "texto": "La riqueza de las provincias, que hizo innecesario un gobierno común.",
+     "correcta": false,
+     "explicacion": "Las provincias tenían pocos recursos y no buscaron separarse del país."
+    },
+    {
+     "letra": "D",
+     "texto": "La inestabilidad del país, que impidió consolidar las nuevas instituciones.",
+     "correcta": true,
+     "explicacion": "Las asambleas necesitaban autoridad y orden para funcionar. El fracaso reforzó a quienes pedían un gobierno centralizado."
+    }
+   ],
+   "hitos": [
+    "chile-ensayos"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 2"
+    ],
+    [
+     "Biblioteca del Congreso Nacional, José Miguel Infante",
+     "https://www.bcn.cl/historiapolitica/resenas_parlamentarias/wiki/Jos%C3%A9_Miguel_Infante_y_Rojas"
+    ]
+   ]
+  },
+  {
+   "id": "organizacion-04",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "Interpretación 1. Entre 1823 y 1830 el país vivió una anarquía: los gobiernos caían, los proyectos fracasaban y solo un poder fuerte pudo imponer orden.",
+     "referencia": ""
+    },
+    {
+     "tipo": "texto",
+     "texto": "Interpretación 2. Entre 1823 y 1830 el país ensayó formas de organizarse: la inestabilidad fue parte del aprendizaje de una república recién creada.",
+     "referencia": "Síntesis de posturas historiográficas, elaborada para esta pregunta."
+    }
+   ],
+   "enunciado": "¿En qué difieren ambas interpretaciones?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "En el tipo de fuentes que usan para estudiar la economía.",
+     "correcta": false,
+     "explicacion": "Ninguna menciona fuentes ni trata sobre la economía."
+    },
+    {
+     "letra": "B",
+     "texto": "En la existencia de cambios de gobierno entre 1823 y 1830.",
+     "correcta": false,
+     "explicacion": "Ambas aceptan que hubo cambios e inestabilidad."
+    },
+    {
+     "letra": "C",
+     "texto": "En el sentido que dan a la inestabilidad política.",
+     "correcta": true,
+     "explicacion": "Las dos reconocen gobiernos y proyectos que no duraron. Una lo ve como desorden y la otra como aprendizaje."
+    },
+    {
+     "letra": "D",
+     "texto": "En las fechas en que comenzó y terminó el período.",
+     "correcta": false,
+     "explicacion": "Las dos usan los mismos años de inicio y término."
+    }
+   ],
+   "hitos": [
+    "chile-ensayos",
+    "chile-lircay"
+   ],
+   "respaldo": [
+    [
+     "Memoria Chilena: La construcción del Estado republicano (1823-1831)",
+     "https://www.memoriachilena.gob.cl/602/w3-article-3289.html"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 2"
+    ]
+   ]
+  },
+  {
+   "id": "organizacion-05",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«En Chile no hay esclavos; si alguno pisase el territorio de la República, recobra por este hecho su libertad».",
+     "referencia": "Constitución Política de la República de Chile, 1828, artículo 11."
+    }
+   ],
+   "enunciado": "¿Para respaldar cuál de las siguientes afirmaciones sirve este artículo?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La república otorgó iguales derechos políticos a todos sus habitantes.",
+     "correcta": false,
+     "explicacion": "Terminar con la esclavitud no significó voto para todos: el sufragio siguió restringido."
+    },
+    {
+     "letra": "B",
+     "texto": "La república incorporó la libertad personal entre sus principios jurídicos.",
+     "correcta": true,
+     "explicacion": "El artículo confirma la abolición de 1823 y extiende la libertad a cualquier persona esclavizada que llegue al país."
+    },
+    {
+     "letra": "C",
+     "texto": "La abolición dependía de que los propietarios aceptaran una indemnización.",
+     "correcta": false,
+     "explicacion": "El texto no pone condiciones: la libertad se obtiene por el solo hecho de pisar el territorio."
+    },
+    {
+     "letra": "D",
+     "texto": "La esclavitud fue la principal forma de trabajo en las haciendas del siglo XIX.",
+     "correcta": false,
+     "explicacion": "El artículo la prohíbe, y en las haciendas predominaba el inquilinaje."
+    }
+   ],
+   "hitos": [
+    "chile-esclavitud"
+   ],
+   "respaldo": [
+    [
+     "Constitución de 1828, Cámara de Diputados",
+     "https://www.camara.cl/camara/doc/archivo_historico/c_1828.pdf"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 2"
+    ]
+   ]
+  },
+  {
+   "id": "organizacion-06",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Hacia 1825 el Estado chileno pagaba tarde a sus soldados, debía un préstamo contratado en Londres y dirigía un país con campos dañados por la guerra. ¿Cómo influyó esta situación en la organización de la república?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Llevó al Estado a nacionalizar la minería para pagar la deuda externa.",
+     "correcta": false,
+     "explicacion": "No hubo nacionalización de la minería. Para pagar la deuda se entregó el estanco a un privado."
+    },
+    {
+     "letra": "B",
+     "texto": "Limitó la capacidad de los gobiernos para imponer orden y sostener reformas.",
+     "correcta": true,
+     "explicacion": "Sin recursos, los gobiernos dependían de acuerdos frágiles y enfrentaban motines y descontento."
+    },
+    {
+     "letra": "C",
+     "texto": "Permitió que los liberales gobernaran sin oposición durante toda la década.",
+     "correcta": false,
+     "explicacion": "La oposición conservadora, estanquera y o’higginista fue creciendo hasta tomar el poder en 1830."
+    },
+    {
+     "letra": "D",
+     "texto": "Hizo que las provincias aceptaran con agrado las decisiones de la capital.",
+     "correcta": false,
+     "explicacion": "La relación era tensa, y Concepción y Coquimbo defendían su autonomía."
+    }
+   ],
+   "hitos": [
+    "chile-ensayos"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 2"
+    ]
+   ]
+  },
+  {
+   "id": "organizacion-07",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Después del triunfo conservador en Lircay, Portales reorganizó la Guardia Cívica, formada por artesanos y otros vecinos y mandada por oficiales de clase alta. A mediados de 1831 reunía unos 25.000 hombres, mientras el ejército regular rara vez pasaba de 3.000. ¿Qué objetivo político tenía esta medida?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Preparar una expedición para recuperar el territorio de Chiloé.",
+     "correcta": false,
+     "explicacion": "Chiloé ya se había incorporado a Chile en 1826."
+    },
+    {
+     "letra": "B",
+     "texto": "Entregar a los artesanos la dirección del gobierno y del Congreso.",
+     "correcta": false,
+     "explicacion": "Los artesanos eran soldados rasos. El mando seguía en manos de la clase alta."
+    },
+    {
+     "letra": "C",
+     "texto": "Devolver a los generales liberales el control de las provincias.",
+     "correcta": false,
+     "explicacion": "Los liberales habían sido derrotados y la medida buscaba impedir su regreso."
+    },
+    {
+     "letra": "D",
+     "texto": "Contar con una fuerza capaz de frenar los alzamientos militares.",
+     "correcta": true,
+     "explicacion": "Era un contrapeso frente a un ejército que había intervenido en la política. En 1837 y 1851 ayudó a evitar la caída del gobierno."
+    }
+   ],
+   "hitos": [
+    "chile-lircay"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 3"
+    ],
+    [
+     "Memoria Chilena: Batalla de Lircay",
+     "https://www.memoriachilena.gob.cl/602/w3-article-94938.html"
+    ]
+   ]
+  },
+  {
+   "id": "organizacion-08",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En 1828 un periódico ficticio de Santiago pide limitar las atribuciones del Ejecutivo y reducir la influencia del clero. Otro responde que, sin autoridad fuerte ni respeto por la Iglesia, la república caerá en el desorden. ¿Con qué grupos de la época se relacionan estas posturas, respectivamente?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Con los pipiolos y con los pelucones.",
+     "correcta": true,
+     "explicacion": "Los pipiolos eran liberales y querían más libertades. Los pelucones eran conservadores y defendían el orden y la Iglesia."
+    },
+    {
+     "letra": "B",
+     "texto": "Con los estanqueros y con los federalistas.",
+     "correcta": false,
+     "explicacion": "Los estanqueros querían un gobierno fuerte y los federalistas, autonomía provincial: no calzan con estas posturas."
+    },
+    {
+     "letra": "C",
+     "texto": "Con los realistas y con los patriotas.",
+     "correcta": false,
+     "explicacion": "Esa división pertenece a las guerras de Independencia y se refería a la relación con la Corona."
+    },
+    {
+     "letra": "D",
+     "texto": "Con los radicales y con los nacionales.",
+     "correcta": false,
+     "explicacion": "Esos partidos nacieron en la segunda mitad de la década de 1850 y en la de 1860."
+    }
+   ],
+   "hitos": [
+    "chile-ensayos"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 2"
+    ],
+    [
+     "Memoria Chilena: La construcción del Estado republicano (1823-1831)",
+     "https://www.memoriachilena.gob.cl/602/w3-article-3289.html"
+    ]
+   ]
+  }
+ ]
+}

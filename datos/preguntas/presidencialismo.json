@@ -1,0 +1,400 @@
+{
+ "titulo": "Presidencialismo",
+ "proceso": "presidencialismo",
+ "preguntas": [
+  {
+   "id": "presidencialismo-01",
+   "tema": "chile",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "La Constitución sometió el derecho de propiedad a las «reglas que exijan el mantenimiento y el progreso del orden social».",
+     "referencia": "Constitución Política de la República de Chile, 1925, artículo 10, número 10. Fragmento citado por Cristián Gazmuri, Historia de Chile 1891-1994."
+    }
+   ],
+   "enunciado": "¿Qué idea sobre la propiedad introduce esta norma?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Que el dueño puede usar sus bienes sin ninguna regulación legal.",
+     "correcta": false,
+     "explicacion": "El fragmento dice lo contrario: el derecho queda sometido a reglas."
+    },
+    {
+     "letra": "B",
+     "texto": "Que solo pueden ser propietarios quienes participan en elecciones.",
+     "correcta": false,
+     "explicacion": "El texto no vincula la propiedad con el derecho a voto."
+    },
+    {
+     "letra": "C",
+     "texto": "Que la propiedad privada debe desaparecer para asegurar la igualdad.",
+     "correcta": false,
+     "explicacion": "La Constitución protegía la propiedad. Fijarle límites no es suprimirla."
+    },
+    {
+     "letra": "D",
+     "texto": "Que el interés social puede imponer límites al derecho de propiedad.",
+     "correcta": true,
+     "explicacion": "La propiedad privada se mantiene, pero la ley puede regularla en favor de la sociedad."
+    }
+   ],
+   "hitos": [
+    "chile-const1925"
+   ],
+   "respaldo": [
+    [
+     "Cristián Gazmuri, Historia de Chile 1891-1994 (RIL, 2012), sección 2.5"
+    ],
+    [
+     "Constitución de 1925, Cámara de Diputados",
+     "https://www.camara.cl/camara/doc/archivo_historico/c_1925.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "presidencialismo-02",
+   "tema": "chile",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Antes de 1925 el Congreso podía provocar la caída de un ministro con una censura y retrasar el presupuesto. La Constitución de 1925 eliminó ambas herramientas. ¿Qué efecto buscaba este cambio?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Que los ministros dependieran de la confianza del Presidente.",
+     "correcta": true,
+     "explicacion": "Sin censura ni demora del presupuesto, el Congreso perdió los medios con que controlaba los gabinetes."
+    },
+    {
+     "letra": "B",
+     "texto": "Que el Congreso perdiera la facultad de aprobar las leyes.",
+     "correcta": false,
+     "explicacion": "El Congreso siguió aprobando leyes y pudo acusar constitucionalmente a los ministros."
+    },
+    {
+     "letra": "C",
+     "texto": "Que los jueces reemplazaran al Congreso en el control del gobierno.",
+     "correcta": false,
+     "explicacion": "La reforma fortaleció al Ejecutivo. No trasladó ese papel a los tribunales."
+    },
+    {
+     "letra": "D",
+     "texto": "Que los ministros fueran elegidos por votación popular directa.",
+     "correcta": false,
+     "explicacion": "El voto directo se estableció para elegir al Presidente, no a los ministros."
+    }
+   ],
+   "hitos": [
+    "chile-const1925",
+    "chile-parlamentarismo"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 8"
+    ],
+    [
+     "Cristián Gazmuri, Historia de Chile 1891-1994 (RIL, 2012), sección 2.5"
+    ]
+   ]
+  },
+  {
+   "id": "presidencialismo-03",
+   "tema": "economia",
+   "unidad": "Modelos de desarrollo y política económica",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "tabla",
+     "filas": [
+      [
+       "Indicador",
+       "Antes de la crisis",
+       "En la crisis"
+      ],
+      [
+       "Valor de las exportaciones de cobre",
+       "111 millones de dólares",
+       "33 millones de dólares"
+      ],
+      [
+       "Trabajadores en las salitreras",
+       "60.000",
+       "8.000"
+      ]
+     ],
+     "referencia": "Tabla elaborada con cifras aproximadas de Simon Collier y William F. Sater, Historia de Chile, 1808-2017."
+    }
+   ],
+   "enunciado": "¿Qué afirmación se puede sostener a partir de los datos de la tabla?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Chile dejó de exportar cobre durante los años de la crisis.",
+     "correcta": false,
+     "explicacion": "Las exportaciones cayeron con fuerza, pero siguieron llegando a 33 millones de dólares."
+    },
+    {
+     "letra": "B",
+     "texto": "El empleo salitrero cayó en mayor proporción que las ventas de cobre.",
+     "correcta": true,
+     "explicacion": "De 60.000 a 8.000 trabajadores hay una baja cercana a 87 %. De 111 a 33 millones, la baja es de alrededor de 70 %."
+    },
+    {
+     "letra": "C",
+     "texto": "Los trabajadores del salitre encontraron empleo en la minería del cobre.",
+     "correcta": false,
+     "explicacion": "La tabla no informa adónde fueron los trabajadores. Muchos quedaron cesantes y viajaron al centro del país."
+    },
+    {
+     "letra": "D",
+     "texto": "La crisis afectó al salitre, pero no a las demás exportaciones.",
+     "correcta": false,
+     "explicacion": "El valor de las exportaciones de cobre también disminuyó, según la primera fila de datos."
+    }
+   ],
+   "hitos": [
+    "chile-crisis1929cl"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 8"
+    ],
+    [
+     "Memoria Chilena: La crisis de 1929",
+     "https://www.memoriachilena.gob.cl/602/w3-article-601.html"
+    ]
+   ]
+  },
+  {
+   "id": "presidencialismo-04",
+   "tema": "chile",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Durante el gobierno de Carlos Ibáñez (1927-1931) se crearon la Contraloría y Carabineros, y se construyeron caminos y escuelas. También se relegó a opositores, se censuró a la prensa y se formó un Congreso sin elección popular. ¿Qué evaluación integra mejor estos antecedentes?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Modernizó el Estado mediante un gobierno de carácter autoritario.",
+     "correcta": true,
+     "explicacion": "Las nuevas instituciones y obras son parte del período, igual que la persecución y la falta de elecciones libres."
+    },
+    {
+     "letra": "B",
+     "texto": "Redujo el Estado para dejar la economía en manos privadas.",
+     "correcta": false,
+     "explicacion": "Ocurrió lo contrario: el Estado creció en funciones, obras y organismos."
+    },
+    {
+     "letra": "C",
+     "texto": "Consolidó la democracia, porque amplió los servicios del Estado.",
+     "correcta": false,
+     "explicacion": "Ampliar servicios no hace democrático a un gobierno que persigue opositores y no elige libremente al Congreso."
+    },
+    {
+     "letra": "D",
+     "texto": "Mantuvo intacto el parlamentarismo de las décadas anteriores.",
+     "correcta": false,
+     "explicacion": "El Congreso quedó subordinado al Ejecutivo, al revés que en el parlamentarismo."
+    }
+   ],
+   "hitos": [
+    "chile-const1925",
+    "chile-crisis1929cl"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 8"
+    ],
+    [
+     "Memoria Chilena: Carlos Ibáñez del Campo (1877-1960)",
+     "https://www.memoriachilena.gob.cl/602/w3-article-3323.html"
+    ]
+   ]
+  },
+  {
+   "id": "presidencialismo-05",
+   "tema": "economia",
+   "unidad": "Modelos de desarrollo y política económica",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Después de 1931 Chile subió los aranceles y tuvo pocos dólares para importar. En esos años crecieron las fábricas nacionales de textiles y otros bienes de consumo. ¿Qué relación hay entre estos hechos?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Los aranceles altos abarataron los productos fabricados en el extranjero.",
+     "correcta": false,
+     "explicacion": "Un arancel encarece los productos importados."
+    },
+    {
+     "letra": "B",
+     "texto": "La industria creció porque Chile firmó tratados de libre comercio.",
+     "correcta": false,
+     "explicacion": "El mundo se cerraba al comercio. Los tratados de ese tipo son de fines del siglo XX."
+    },
+    {
+     "letra": "C",
+     "texto": "La falta de dólares obligó al Estado a cerrar las fábricas nacionales.",
+     "correcta": false,
+     "explicacion": "La industria creció en esos años. No hubo un cierre general ordenado por el Estado."
+    },
+    {
+     "letra": "D",
+     "texto": "Las restricciones a importar hicieron rentable producir dentro del país.",
+     "correcta": true,
+     "explicacion": "Con productos extranjeros caros o escasos, la industria local encontró compradores. Fue un primer impulso a la industrialización, anterior a la CORFO."
+    }
+   ],
+   "hitos": [
+    "chile-crisis1929cl"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 8 y 10"
+    ],
+    [
+     "Gabriel Salazar y Julio Pinto (eds.), Historia contemporánea de Chile, tomo III (LOM, 2002)"
+    ]
+   ]
+  },
+  {
+   "id": "presidencialismo-06",
+   "tema": "economia",
+   "unidad": "Derechos laborales",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "El Código del Trabajo de 1931 reunió las leyes laborales y reconoció a los sindicatos, pero los sometió a la vigilancia del Estado y reguló de qué manera podían ir a huelga. ¿Qué doble efecto tuvo esta legislación sobre el movimiento obrero?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Lo unió en un solo partido y, a la vez, lo alejó de la huelga.",
+     "correcta": false,
+     "explicacion": "El Código no creó un partido y contemplaba la huelga legal."
+    },
+    {
+     "letra": "B",
+     "texto": "Le entregó las empresas y, a la vez, eliminó los contratos.",
+     "correcta": false,
+     "explicacion": "El Código regulaba los contratos y no traspasaba la propiedad de las empresas."
+    },
+    {
+     "letra": "C",
+     "texto": "Le dio reconocimiento legal y, a la vez, limitó su autonomía.",
+     "correcta": true,
+     "explicacion": "Los trabajadores ganaron derechos escritos, pero el Estado pasó a supervisar sus organizaciones."
+    },
+    {
+     "letra": "D",
+     "texto": "Prohibió sus organizaciones y, a la vez, aumentó sus salarios.",
+     "correcta": false,
+     "explicacion": "Los sindicatos no fueron prohibidos por el Código: quedaron reconocidos y regulados."
+    }
+   ],
+   "hitos": [
+    "chile-codigo1931"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 8"
+    ],
+    [
+     "Memoria Chilena: Orígenes de la legislación laboral en Chile (1924-1931)",
+     "https://www.memoriachilena.gob.cl/602/w3-article-3633.html"
+    ]
+   ]
+  },
+  {
+   "id": "presidencialismo-07",
+   "tema": "chile",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En 1934 se aprobó el voto de las mujeres en elecciones municipales, pero no en las parlamentarias ni en las presidenciales. ¿Qué característica tenía la ciudadanía de las mujeres en ese momento?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Era voluntaria, porque habían rechazado el sufragio presidencial.",
+     "correcta": false,
+     "explicacion": "No lo habían rechazado: sus organizaciones siguieron exigiéndolo."
+    },
+    {
+     "letra": "B",
+     "texto": "Era inexistente, porque no podían votar en ninguna elección.",
+     "correcta": false,
+     "explicacion": "Desde 1935 participaron en las elecciones municipales."
+    },
+    {
+     "letra": "C",
+     "texto": "Era parcial, porque podían decidir solo en el ámbito local.",
+     "correcta": true,
+     "explicacion": "El derecho se amplió por etapas: municipios en 1934 y todas las elecciones en 1949."
+    },
+    {
+     "letra": "D",
+     "texto": "Era plena, porque votaban en las mismas elecciones que los hombres.",
+     "correcta": false,
+     "explicacion": "Los hombres también votaban por presidente y parlamentarios, y ellas aún no."
+    }
+   ],
+   "hitos": [
+    "chile-voto1934",
+    "chile-voto1949"
+   ],
+   "respaldo": [
+    [
+     "Memoria Chilena: Un siglo de debates: la historia del voto femenino en Chile",
+     "https://www.memoriachilena.gob.cl/602/w3-article-686875.html"
+    ]
+   ]
+  },
+  {
+   "id": "presidencialismo-08",
+   "tema": "chile",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Entre 1932 y 1938 Arturo Alessandri completó su mandato y se respetó el calendario electoral. En esos años también ocurrieron la represión de campesinos en Ránquil y la matanza del Seguro Obrero. ¿Qué rasgo del período se reconoce al relacionar estos hechos?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La estabilidad institucional terminó con los conflictos sociales del país.",
+     "correcta": false,
+     "explicacion": "Los casos de Ránquil y del Seguro Obrero muestran que los conflictos seguían."
+    },
+    {
+     "letra": "B",
+     "texto": "El orden constitucional convivió con la represión de conflictos.",
+     "correcta": true,
+     "explicacion": "El régimen constitucional se normalizó, pero el Estado usó la fuerza contra campesinos y contra jóvenes ya rendidos."
+    },
+    {
+     "letra": "C",
+     "texto": "Las Fuerzas Armadas gobernaron directamente durante todo el período.",
+     "correcta": false,
+     "explicacion": "Entre 1932 y 1938 gobernó un presidente civil elegido."
+    },
+    {
+     "letra": "D",
+     "texto": "El gobierno suspendió las elecciones para enfrentar las rebeliones.",
+     "correcta": false,
+     "explicacion": "El enunciado señala que se respetó el calendario electoral."
+    }
+   ],
+   "hitos": [
+    "chile-frente-popular"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 8"
+    ],
+    [
+     "Memoria Chilena: El Frente Popular (1936-1941)",
+     "https://www.memoriachilena.gob.cl/602/w3-article-3427.html"
+    ]
+   ]
+  }
+ ]
+}

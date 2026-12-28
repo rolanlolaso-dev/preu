@@ -1,0 +1,408 @@
+{
+ "titulo": "Período liberal",
+ "proceso": "liberal",
+ "preguntas": [
+  {
+   "id": "liberal-01",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«El régimen parlamentario que sostiene la coalición es incompatible con el gobierno republicano».",
+     "referencia": "José Manuel Balmaceda, Manifiesto al país, 1 de enero de 1891."
+    }
+   ],
+   "enunciado": "¿Qué postura defendía Balmaceda con esta afirmación?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Que el Presidente debía gobernar sin depender de la mayoría del Congreso.",
+     "correcta": true,
+     "explicacion": "Para Balmaceda, el Presidente era el jefe del Ejecutivo y podía nombrar a sus ministros con independencia del Congreso."
+    },
+    {
+     "letra": "B",
+     "texto": "Que las Fuerzas Armadas debían arbitrar los conflictos entre los poderes.",
+     "correcta": false,
+     "explicacion": "El fragmento no propone ese papel. Parte de la Armada se sublevó contra él días después."
+    },
+    {
+     "letra": "C",
+     "texto": "Que la república debía ser reemplazada por una monarquía constitucional.",
+     "correcta": false,
+     "explicacion": "Balmaceda dice defender el gobierno republicano, no reemplazarlo."
+    },
+    {
+     "letra": "D",
+     "texto": "Que el Congreso debía elegir y remover a los ministros del gabinete.",
+     "correcta": false,
+     "explicacion": "Esa era la posición de sus adversarios, que él llama «régimen parlamentario»."
+    }
+   ],
+   "hitos": [
+    "chile-guerra1891"
+   ],
+   "respaldo": [
+    [
+     "Manifiesto de Balmaceda al país, Fundación Balmaceda",
+     "https://www.fundacionbalmaceda.cl/wp-content/uploads/2025/01/Manifiesto-de-Balmaceda-al-pais-01-01-1891.pdf"
+    ],
+    [
+     "Memoria Chilena: La Guerra Civil de 1891",
+     "https://www.memoriachilena.gob.cl/602/w3-article-706.html"
+    ]
+   ]
+  },
+  {
+   "id": "liberal-02",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Antes de 1884, una persona no católica podía tener dificultades para casarse o registrar a sus hijos, porque esos actos dependían de las parroquias. ¿Qué cambio produjeron las leyes de matrimonio y registro civil?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El catolicismo quedó prohibido en las escuelas y ceremonias públicas.",
+     "correcta": false,
+     "explicacion": "Las leyes no prohibieron el catolicismo ni sus ceremonias."
+    },
+    {
+     "letra": "B",
+     "texto": "El Estado asumió actos de la vida de las personas que controlaba la Iglesia.",
+     "correcta": true,
+     "explicacion": "Con las leyes laicas, el estado civil dejó de depender de la religión de cada persona."
+    },
+    {
+     "letra": "C",
+     "texto": "Las mujeres casadas obtuvieron los mismos derechos civiles que sus maridos.",
+     "correcta": false,
+     "explicacion": "La mujer casada siguió teniendo menos derechos durante buena parte del siglo XX."
+    },
+    {
+     "letra": "D",
+     "texto": "La Iglesia y el Estado quedaron separados de manera definitiva.",
+     "correcta": false,
+     "explicacion": "La separación llegó con la Constitución de 1925. En 1884 el catolicismo seguía siendo la religión oficial."
+    }
+   ],
+   "hitos": [
+    "chile-laicas"
+   ],
+   "respaldo": [
+    [
+     "Memoria Chilena: Leyes laicas",
+     "https://www.memoriachilena.gob.cl/602/w3-article-96618.html"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 7"
+    ]
+   ]
+  },
+  {
+   "id": "liberal-03",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "tabla",
+     "filas": [
+      [
+       "Situación del territorio mapuche",
+       "Superficie aproximada"
+      ],
+      [
+       "Territorio autónomo antes de la ocupación",
+       "5.000.000 de hectáreas"
+      ],
+      [
+       "Tierras reconocidas en títulos de merced (1884-1929)",
+       "500.000 hectáreas"
+      ]
+     ],
+     "referencia": "Tabla elaborada con datos de La memoria olvidada. Historia de los pueblos indígenas de Chile, 2004."
+    }
+   ],
+   "enunciado": "¿Qué conclusión se obtiene de los datos?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La población mapuche disminuyó a una décima parte en ese período.",
+     "correcta": false,
+     "explicacion": "La tabla mide superficie, no cantidad de personas."
+    },
+    {
+     "letra": "B",
+     "texto": "El Estado reconoció a las comunidades cerca de un 10 % del territorio.",
+     "correcta": true,
+     "explicacion": "500.000 hectáreas son cerca del 10 % de 5.000.000. El resto se destinó a remates, colonos y concesiones."
+    },
+    {
+     "letra": "C",
+     "texto": "Las comunidades aumentaron sus tierras gracias a la entrega de títulos.",
+     "correcta": false,
+     "explicacion": "La superficie reconocida es diez veces menor que la original."
+    },
+    {
+     "letra": "D",
+     "texto": "El Estado devolvió a las comunidades casi todo el territorio ocupado.",
+     "correcta": false,
+     "explicacion": "Ocurrió lo contrario: cerca de nueve décimas partes quedaron fuera de los títulos."
+    }
+   ],
+   "hitos": [
+    "chile-araucania"
+   ],
+   "respaldo": [
+    [
+     "La memoria olvidada. Historia de los pueblos indígenas de Chile (Publicaciones del Bicentenario, 2004)"
+    ]
+   ]
+  },
+  {
+   "id": "liberal-04",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En 1877 el decreto Amunátegui permitió que las mujeres rindieran exámenes para ingresar a la universidad. Sin embargo, casi no había liceos fiscales femeninos que las prepararan. ¿Qué se puede concluir sobre el alcance inicial de la medida?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Logró que mujeres y hombres se matricularan en igual proporción.",
+     "correcta": false,
+     "explicacion": "La igualdad de matrícula tardó mucho más. Las primeras universitarias fueron casos aislados."
+    },
+    {
+     "letra": "B",
+     "texto": "Obligó al Estado a cerrar los colegios particulares para señoritas.",
+     "correcta": false,
+     "explicacion": "Esos colegios fueron claves, porque preparaban a las primeras postulantes."
+    },
+    {
+     "letra": "C",
+     "texto": "Reconoció un derecho cuyo ejercicio quedó al alcance de pocas mujeres.",
+     "correcta": true,
+     "explicacion": "El acceso legal existía, pero la preparación dependía de liceos particulares. Eloísa Díaz entró a Medicina en 1881."
+    },
+    {
+     "letra": "D",
+     "texto": "Carecía de efectos, porque ninguna mujer obtuvo un título en el siglo XIX.",
+     "correcta": false,
+     "explicacion": "Sí tuvo efectos: Eloísa Díaz y Ernestina Pérez se titularon de médicas en 1887."
+    }
+   ],
+   "hitos": [
+    "chile-amunategui"
+   ],
+   "respaldo": [
+    [
+     "Memoria Chilena: Defensa de la educación superior para la mujer y el Decreto Amunátegui",
+     "https://www.memoriachilena.gob.cl/602/w3-article-636812.html"
+    ]
+   ]
+  },
+  {
+   "id": "liberal-05",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En 1878 Bolivia subió el impuesto a una compañía salitrera chilena de Antofagasta, pese a un tratado de 1874. Chile vivía una crisis económica, y Perú tenía un acuerdo secreto de defensa con Bolivia. ¿Qué explicación del origen de la guerra del Pacífico integra mejor estos antecedentes?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Una disputa religiosa enfrentó a los gobiernos liberales de la región.",
+     "correcta": false,
+     "explicacion": "Ninguno de los antecedentes es religioso."
+    },
+    {
+     "letra": "B",
+     "texto": "Un plan europeo para recuperar sus colonias dividió a los tres países.",
+     "correcta": false,
+     "explicacion": "Hubo intereses económicos extranjeros, pero no un plan de recuperación colonial."
+    },
+    {
+     "letra": "C",
+     "texto": "Un impuesto bastó por sí solo para enfrentar a los tres países.",
+     "correcta": false,
+     "explicacion": "El impuesto fue el detonante, pero sin los otros factores no se explica la participación del Perú."
+    },
+    {
+     "letra": "D",
+     "texto": "Un conflicto por el salitre se amplió por la crisis y las alianzas.",
+     "correcta": true,
+     "explicacion": "El impuesto fue el detonante. El valor del salitre en medio de la crisis y el pacto entre Perú y Bolivia ayudan a explicar una guerra entre tres países."
+    }
+   ],
+   "hitos": [
+    "chile-pacifico"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 6"
+    ],
+    [
+     "Memoria Chilena: La Guerra del Pacífico (1879-1884)",
+     "https://www.memoriachilena.gob.cl/602/w3-article-693.html"
+    ]
+   ]
+  },
+  {
+   "id": "liberal-06",
+   "tema": "economia",
+   "unidad": "Modelos de desarrollo y política económica",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "tabla",
+     "filas": [
+      [
+       "Destino de los ingresos de la industria salitrera, 1880-1924",
+       "Proporción aproximada"
+      ],
+      [
+       "Impuestos pagados al fisco",
+       "Un tercio"
+      ],
+      [
+       "Costos de producción, incluidos los salarios",
+       "Un tercio"
+      ],
+      [
+       "Patrimonio de los inversionistas",
+       "Un tercio"
+      ]
+     ],
+     "referencia": "Tabla elaborada con cálculos de Markos Mamalakis citados en Historia contemporánea de Chile, tomo III."
+    }
+   ],
+   "enunciado": "¿Qué relación entre el Estado y la actividad salitrera se desprende de la tabla?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El Estado administraba las oficinas y se quedaba con toda la ganancia.",
+     "correcta": false,
+     "explicacion": "La tabla muestra inversionistas que recibían otro tercio: la explotación era privada."
+    },
+    {
+     "letra": "B",
+     "texto": "El Estado prefería que la mayor parte de los ingresos fuera a salarios.",
+     "correcta": false,
+     "explicacion": "Los salarios eran solo una parte del tercio destinado a costos de producción."
+    },
+    {
+     "letra": "C",
+     "texto": "El Estado obtenía recursos importantes sin ser dueño de la producción.",
+     "correcta": true,
+     "explicacion": "El fisco recibía cerca de un tercio de los ingresos por medio de impuestos, mientras la explotación era privada."
+    },
+    {
+     "letra": "D",
+     "texto": "El Estado gastaba más en la industria de lo que recibía por impuestos.",
+     "correcta": false,
+     "explicacion": "La tabla no muestra gastos estatales en la industria."
+    }
+   ],
+   "hitos": [
+    "chile-salitre"
+   ],
+   "respaldo": [
+    [
+     "Gabriel Salazar y Julio Pinto (eds.), Historia contemporánea de Chile, tomo III (LOM, 2002)"
+    ]
+   ]
+  },
+  {
+   "id": "liberal-07",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Entre 1871 y 1874 se prohibió la reelección presidencial inmediata, se redujeron atribuciones del Ejecutivo y se amplió el voto masculino. ¿Qué práctica limitó el alcance democrático de estas reformas durante las décadas siguientes?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La intervención del gobierno en los resultados electorales.",
+     "correcta": true,
+     "explicacion": "Los gobiernos siguieron usando su influencia, el fraude y la presión para favorecer a sus candidatos."
+    },
+    {
+     "letra": "B",
+     "texto": "La designación del Presidente por parte del ejército.",
+     "correcta": false,
+     "explicacion": "Los presidentes surgían de elecciones, aunque estas fueran intervenidas."
+    },
+    {
+     "letra": "C",
+     "texto": "La suspensión permanente de las sesiones del Congreso.",
+     "correcta": false,
+     "explicacion": "El Congreso funcionó y ganó poder durante el período liberal."
+    },
+    {
+     "letra": "D",
+     "texto": "La prohibición de formar partidos políticos y publicar diarios.",
+     "correcta": false,
+     "explicacion": "Los partidos y la prensa fueron muy activos en esos años."
+    }
+   ],
+   "hitos": [
+    "chile-reformas-lib"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 5 y 7"
+    ],
+    [
+     "Memoria Chilena: Reformas liberales",
+     "https://www.memoriachilena.gob.cl/602/w3-article-3382.html"
+    ]
+   ]
+  },
+  {
+   "id": "liberal-08",
+   "tema": "economia",
+   "unidad": "Formación económica: mercado y Estado",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En 1878, en plena crisis económica, el gobierno de Chile permitió que los bancos dejaran de cambiar sus billetes por oro o plata. ¿Qué riesgo tiene una medida de este tipo si después se emiten demasiados billetes?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Que el dinero gane valor y bajen los precios.",
+     "correcta": false,
+     "explicacion": "Es el efecto contrario al esperado cuando hay exceso de billetes."
+    },
+    {
+     "letra": "B",
+     "texto": "Que las exportaciones queden prohibidas por ley.",
+     "correcta": false,
+     "explicacion": "La emisión de billetes no prohíbe exportar."
+    },
+    {
+     "letra": "C",
+     "texto": "Que los bancos se queden sin billetes para prestar.",
+     "correcta": false,
+     "explicacion": "El problema planteado es el exceso de billetes, no su falta."
+    },
+    {
+     "letra": "D",
+     "texto": "Que el dinero pierda valor y suban los precios.",
+     "correcta": true,
+     "explicacion": "Si aumenta mucho la cantidad de dinero sin que aumente la producción, cada billete compra menos. Eso es inflación."
+    }
+   ],
+   "hitos": [
+    "chile-pacifico"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 6 y 7"
+    ]
+   ]
+  }
+ ]
+}

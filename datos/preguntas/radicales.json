@@ -1,0 +1,394 @@
+{
+ "titulo": "Gobiernos radicales",
+ "proceso": "radicales",
+ "preguntas": [
+  {
+   "id": "radicales-01",
+   "tema": "economia",
+   "unidad": "Modelos de desarrollo y política económica",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«[…] mientras más vigorosa fuese la expansión industrial, mayor era la necesidad de divisas para importar bienes intermedios y de capital».",
+     "referencia": "Gabriel Salazar y Julio Pinto (eds.), Historia contemporánea de Chile, tomo III, 2002."
+    }
+   ],
+   "enunciado": "¿Qué limitación de la industrialización por sustitución de importaciones (ISI) se describe en el fragmento?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La industria crecía sin necesitar dólares ni comercio exterior.",
+     "correcta": false,
+     "explicacion": "El fragmento señala lo contrario: a mayor expansión, mayor necesidad de divisas."
+    },
+    {
+     "letra": "B",
+     "texto": "La industria seguía dependiendo de maquinarias e insumos extranjeros.",
+     "correcta": true,
+     "explicacion": "Para producir dentro del país había que comprar afuera máquinas e insumos, y eso exigía dólares obtenidos con las exportaciones."
+    },
+    {
+     "letra": "C",
+     "texto": "La industria vendía la mayor parte de sus productos en el extranjero.",
+     "correcta": false,
+     "explicacion": "La ISI se orientaba al mercado interno. El fragmento habla de importar, no de exportar."
+    },
+    {
+     "letra": "D",
+     "texto": "La industria perdía trabajadores por la migración hacia el campo.",
+     "correcta": false,
+     "explicacion": "La migración principal fue del campo a la ciudad, y el fragmento no la menciona."
+    }
+   ],
+   "hitos": [
+    "chile-corfo"
+   ],
+   "respaldo": [
+    [
+     "Gabriel Salazar y Julio Pinto (eds.), Historia contemporánea de Chile, tomo III (LOM, 2002)"
+    ]
+   ]
+  },
+  {
+   "id": "radicales-02",
+   "tema": "chile",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«Sólo el campesinado quedaba excluido de un acuerdo que venía a estabilizar una convivencia tensionada durante décadas por las luchas sociales».",
+     "referencia": "Gabriel Salazar y Julio Pinto (eds.), Historia contemporánea de Chile, tomo III, 2002. Los autores se refieren al acuerdo que sostuvo el desarrollo industrial desde 1938."
+    }
+   ],
+   "enunciado": "¿Qué hecho de los gobiernos radicales permite respaldar esta afirmación?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La llegada de ministros comunistas al gobierno de González Videla.",
+     "correcta": false,
+     "explicacion": "Ese hecho trata de la alianza política, no de la situación de los campesinos."
+    },
+    {
+     "letra": "B",
+     "texto": "La creación de empresas estatales de electricidad, acero y petróleo.",
+     "correcta": false,
+     "explicacion": "Esas empresas muestran el impulso industrial, pero no la exclusión del campesinado."
+    },
+    {
+     "letra": "C",
+     "texto": "El freno a la reforma agraria y a los sindicatos campesinos.",
+     "correcta": true,
+     "explicacion": "A cambio de no tocar el campo, los terratenientes no bloquearon del todo los planes para la industria y la ciudad."
+    },
+    {
+     "letra": "D",
+     "texto": "El aumento de la matrícula en escuelas y liceos de las ciudades.",
+     "correcta": false,
+     "explicacion": "Es un avance del período, pero no prueba que el campesinado quedara fuera del acuerdo."
+    }
+   ],
+   "hitos": [
+    "chile-frente-popular",
+    "chile-corfo"
+   ],
+   "respaldo": [
+    [
+     "Gabriel Salazar y Julio Pinto (eds.), Historia contemporánea de Chile, tomo III (LOM, 2002)"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 9"
+    ]
+   ]
+  },
+  {
+   "id": "radicales-03",
+   "tema": "chile",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«De esta forma se legalizaba la idea de establecer una democracia basada en un pluralismo limitado».",
+     "referencia": "Cristián Gazmuri, Historia de Chile 1891-1994, 2012. El autor se refiere a la Ley de Defensa Permanente de la Democracia, de 1948."
+    }
+   ],
+   "enunciado": "¿Por qué el autor habla de un «pluralismo limitado»?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Porque la ley suspendió las elecciones presidenciales y parlamentarias.",
+     "correcta": false,
+     "explicacion": "Las elecciones continuaron, aunque con miles de personas excluidas."
+    },
+    {
+     "letra": "B",
+     "texto": "Porque la ley excluyó de la vida política a un partido y a sus votantes.",
+     "correcta": true,
+     "explicacion": "La ley proscribió al Partido Comunista y borró a miles de personas de los registros electorales."
+    },
+    {
+     "letra": "C",
+     "texto": "Porque la ley redujo a dos los partidos que podían competir.",
+     "correcta": false,
+     "explicacion": "Se prohibió un partido. Los demás siguieron compitiendo."
+    },
+    {
+     "letra": "D",
+     "texto": "Porque la ley impidió que las mujeres votaran por presidente.",
+     "correcta": false,
+     "explicacion": "El sufragio femenino pleno se aprobó en 1949. No era materia de esta ley."
+    }
+   ],
+   "hitos": [
+    "chile-ley-maldita"
+   ],
+   "respaldo": [
+    [
+     "Cristián Gazmuri, Historia de Chile 1891-1994 (RIL, 2012), sección 3.17"
+    ],
+    [
+     "Memoria Chilena: Ley de Defensa Permanente de la Democracia",
+     "https://www.memoriachilena.gob.cl/602/w3-article-96368.html"
+    ]
+   ]
+  },
+  {
+   "id": "radicales-04",
+   "tema": "chile",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "En octubre de 1947 unos 18.000 mineros del carbón iniciaron una huelga. Gabriel González Videla la calificó como un complot comunista para derribar al gobierno y envió tropas a la zona. ¿Cómo influyó el contexto internacional en la forma de enfrentar esta huelga?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Favoreció que un conflicto laboral se tratara como una amenaza política.",
+     "correcta": true,
+     "explicacion": "Al comenzar la Guerra Fría, el gobierno presentó la huelga como parte de la acción comunista internacional. Eso justificó medidas de emergencia."
+    },
+    {
+     "letra": "B",
+     "texto": "Permitió que la Unión Soviética actuara como mediadora con los mineros.",
+     "correcta": false,
+     "explicacion": "Chile rompió relaciones con la Unión Soviética ese mismo mes. No hubo tal mediación."
+    },
+    {
+     "letra": "C",
+     "texto": "Llevó al gobierno a detener la producción para no abastecer la guerra.",
+     "correcta": false,
+     "explicacion": "La Segunda Guerra Mundial había terminado en 1945, y el gobierno quería reanudar la producción."
+    },
+    {
+     "letra": "D",
+     "texto": "Facilitó un pacto entre comunistas y conservadores en apoyo a la huelga.",
+     "correcta": false,
+     "explicacion": "Los conservadores apoyaron después la ley que proscribió al Partido Comunista."
+    }
+   ],
+   "hitos": [
+    "chile-ley-maldita"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 9"
+    ],
+    [
+     "Departamento de Estado de Estados Unidos, memorando del 8 de octubre de 1947",
+     "https://history.state.gov/historicaldocuments/frus1947v08/d451"
+    ],
+    [
+     "Memoria Chilena: Persecución a militantes",
+     "https://www.memoriachilena.gob.cl/602/w3-article-94602.html"
+    ]
+   ]
+  },
+  {
+   "id": "radicales-05",
+   "tema": "chile",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "El Movimiento Pro Emancipación de las Mujeres de Chile (MEMCh), fundado en 1935, reunió a profesionales y obreras. Pidió derecho a voto, igualdad en el trabajo y protección de la maternidad. ¿Qué concepción de la ciudadanía se expresa en estas demandas?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Una que une los derechos políticos con los sociales y económicos.",
+     "correcta": true,
+     "explicacion": "El movimiento no pedía solo votar. También buscaba cambiar las condiciones de trabajo y de vida de las mujeres."
+    },
+    {
+     "letra": "B",
+     "texto": "Una que limita la participación de las mujeres al voto municipal.",
+     "correcta": false,
+     "explicacion": "Ese era el derecho que ya tenían. Sus demandas iban mucho más allá."
+    },
+    {
+     "letra": "C",
+     "texto": "Una que considera incompatible la maternidad con el trabajo.",
+     "correcta": false,
+     "explicacion": "Pedían proteger la maternidad e igualdad laboral, es decir, hacerlas compatibles."
+    },
+    {
+     "letra": "D",
+     "texto": "Una que reserva la acción política para mujeres con estudios.",
+     "correcta": false,
+     "explicacion": "El movimiento integraba tanto a profesionales como a obreras."
+    }
+   ],
+   "hitos": [
+    "chile-voto1949",
+    "chile-voto1934"
+   ],
+   "respaldo": [
+    [
+     "Memoria Chilena: MEMCH (1935-1953)",
+     "https://www.memoriachilena.gob.cl/602/w3-article-3611.html"
+    ],
+    [
+     "Ana María Stuven y Joaquín Fermandois (eds.), Historia de las mujeres en Chile, tomo 2 (Taurus, 2013)"
+    ]
+   ]
+  },
+  {
+   "id": "radicales-06",
+   "tema": "economia",
+   "unidad": "Formación económica: mercado y Estado",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "A fines de la década de 1960, un refrigerador fabricado en Chile costaba cerca de seis veces más que uno importado. Los aranceles impedían que el producto extranjero compitiera a menor precio. ¿Qué costo de la protección industrial muestra este ejemplo?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Los productos extranjeros eran más caros porque se fabricaban en Chile.",
+     "correcta": false,
+     "explicacion": "El enunciado indica que el producto importado era más barato."
+    },
+    {
+     "letra": "B",
+     "texto": "El Estado perdía ingresos porque eliminaba los impuestos a la importación.",
+     "correcta": false,
+     "explicacion": "Los aranceles son justamente impuestos a la importación."
+    },
+    {
+     "letra": "C",
+     "texto": "Los consumidores pagaban más porque las empresas tenían poca competencia.",
+     "correcta": true,
+     "explicacion": "El arancel protegía a la industria y sus empleos, pero también reducía la presión por bajar precios y mejorar."
+    },
+    {
+     "letra": "D",
+     "texto": "Las empresas nacionales quebraban porque debían vender bajo el costo.",
+     "correcta": false,
+     "explicacion": "El arancel evitaba la competencia, por lo que podían vender a precios altos."
+    }
+   ],
+   "hitos": [
+    "chile-corfo"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 10"
+    ]
+   ]
+  },
+  {
+   "id": "radicales-07",
+   "tema": "chile",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "Entre 1938 y 1955 la clase política «benefició más a los empleados que a los obreros, y a ambos más que a los campesinos, pobladores y empresarios».",
+     "referencia": "Gabriel Salazar y Julio Pinto, Historia contemporánea de Chile, tomo I, 1999. Los autores recogen una conclusión de Aníbal Pinto."
+    }
+   ],
+   "enunciado": "¿Qué crítica a las políticas de este período se puede apoyar en el fragmento?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Dejaron a los empleados sin participación en los beneficios.",
+     "correcta": false,
+     "explicacion": "Según el texto, los empleados fueron el grupo más favorecido."
+    },
+    {
+     "letra": "B",
+     "texto": "Dieron prioridad a las demandas de los trabajadores del campo.",
+     "correcta": false,
+     "explicacion": "Los campesinos aparecen entre los menos beneficiados."
+    },
+    {
+     "letra": "C",
+     "texto": "Favorecieron a los empresarios por encima de los obreros.",
+     "correcta": false,
+     "explicacion": "El fragmento señala que los obreros recibieron más beneficios que los empresarios."
+    },
+    {
+     "letra": "D",
+     "texto": "Distribuyeron los beneficios de forma desigual entre los grupos populares.",
+     "correcta": true,
+     "explicacion": "Obreros, campesinos y pobladores no recibieron lo mismo. Quienes tenían menos organización e influencia quedaron más atrás."
+    }
+   ],
+   "hitos": [
+    "chile-frente-popular"
+   ],
+   "respaldo": [
+    [
+     "Gabriel Salazar y Julio Pinto, Historia contemporánea de Chile, tomo I (LOM, 1999)"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 9 y 10"
+    ]
+   ]
+  },
+  {
+   "id": "radicales-08",
+   "tema": "chile",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "En 1936 radicales, socialistas, comunistas y organizaciones sindicales formaron en Chile el Frente Popular. Ese mismo año coaliciones con el mismo nombre ganaron elecciones en España y Francia. ¿Qué preocupación común explica la formación de estas alianzas?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La expansión militar de la Unión Soviética en Europa.",
+     "correcta": false,
+     "explicacion": "Los partidos comunistas eran parte de estas alianzas, que no se dirigían contra la Unión Soviética."
+    },
+    {
+     "letra": "B",
+     "texto": "La creación de la Organización de las Naciones Unidas.",
+     "correcta": false,
+     "explicacion": "La ONU se fundó en 1945, después de la Segunda Guerra Mundial."
+    },
+    {
+     "letra": "C",
+     "texto": "La aplicación de políticas neoliberales en las economías.",
+     "correcta": false,
+     "explicacion": "Las políticas neoliberales se extendieron desde la década de 1970."
+    },
+    {
+     "letra": "D",
+     "texto": "El avance del fascismo y de las derechas autoritarias.",
+     "correcta": true,
+     "explicacion": "Ante esa amenaza, partidos de centro y de izquierda que antes competían decidieron unirse."
+    }
+   ],
+   "hitos": [
+    "chile-frente-popular"
+   ],
+   "respaldo": [
+    [
+     "Memoria Chilena: El Frente Popular (1936-1941)",
+     "https://www.memoriachilena.gob.cl/602/w3-article-3427.html"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 9"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 // Revisa los bancos de preguntas antes de publicar. Uso: node herramientas/revisar-preguntas.mjs
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 
 const raiz = new URL('..', import.meta.url);
 const leer = r => readFileSync(new URL(r, raiz), 'utf8');
@@ -14,7 +14,9 @@ const UNIDADES = [
 ];
 const indice = JSON.parse(leer('datos/preguntas/indice.json')), errores = [], vistos = new Set(), cuenta = {};
 for (const banco of indice.bancos) {
-  for (const q of JSON.parse(leer('datos/preguntas/' + banco)).preguntas) {
+  const { proceso, titulo, preguntas } = JSON.parse(leer('datos/preguntas/' + banco));
+  if (proceso && (!titulo || !existsSync(new URL(`procesos/${proceso}/index.html`, raiz)))) errores.push(`${banco}: falta el título o el proceso "${proceso}" no existe`);
+  for (const q of preguntas) {
     const mal = t => errores.push(`${banco}, ${q.id}: ${t}`);
     if (!q.id || vistos.has(q.id)) mal('el id falta o está repetido');
     vistos.add(q.id);
@@ -25,6 +27,8 @@ for (const banco of indice.bancos) {
     if (q.alternativas?.filter(a => a.correcta).length !== 1) mal('debe haber una sola correcta');
     if (q.alternativas?.some(a => !a.texto || !a.explicacion)) mal('hay una alternativa sin texto o sin explicación');
     for (const f of q.fuentes) if (f.tipo === 'tabla' ? !(f.filas?.length > 1) : !f.texto) mal('hay una fuente vacía');
+    if (proceso && !q.respaldo?.length) mal('falta el respaldo');
+    for (const [t, u] of q.respaldo || []) if (!t || (u && !u.startsWith('https://'))) mal('hay un respaldo mal escrito');
     for (const h of q.hitos || []) if (!hitos.has(h)) mal(`el hito "${h}" no existe`);
     cuenta[q.tema] = (cuenta[q.tema] || 0) + 1;
   }

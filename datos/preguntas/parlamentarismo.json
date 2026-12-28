@@ -1,0 +1,387 @@
+{
+ "titulo": "Parlamentarismo",
+ "proceso": "parlamentarismo",
+ "preguntas": [
+  {
+   "id": "parlamentarismo-01",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "Entre las peticiones de los obreros estaban «La supresión del sistema de fichas» y «El libre comercio al interior de las oficinas».",
+     "referencia": "Pliego de los trabajadores salitreros en huelga, Iquique, diciembre de 1907 (fragmentos). El documento se conserva en versiones con distinta redacción."
+    }
+   ],
+   "enunciado": "¿Qué problema de la vida en las salitreras denuncian estas peticiones?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La competencia de comerciantes extranjeros que vendían a menor precio.",
+     "correcta": false,
+     "explicacion": "Los obreros pedían precisamente que otros comerciantes pudieran vender en las oficinas."
+    },
+    {
+     "letra": "B",
+     "texto": "La obligación de afiliarse a sindicatos controlados por el gobierno.",
+     "correcta": false,
+     "explicacion": "No existía esa obligación. Los sindicatos se reconocieron por ley en 1924."
+    },
+    {
+     "letra": "C",
+     "texto": "La dependencia de los obreros respecto de la empresa para comprar y consumir.",
+     "correcta": true,
+     "explicacion": "Se pagaba con fichas que se gastaban en la pulpería de la misma compañía. Así, el trabajador no podía elegir dónde comprar."
+    },
+    {
+     "letra": "D",
+     "texto": "La falta de trabajo por el cierre de las oficinas durante la guerra de 1914.",
+     "correcta": false,
+     "explicacion": "El pliego es de 1907, varios años antes de esa crisis."
+    }
+   ],
+   "hitos": [
+    "chile-santa-maria",
+    "chile-salitre"
+   ],
+   "respaldo": [
+    [
+     "La masacre de la escuela Santa María de Iquique, capítulo IV, Wikisource",
+     "https://es.wikisource.org/wiki/La_masacre_de_la_escuela_Santa_Mar%C3%ADa_de_Iquique/IV"
+    ],
+    [
+     "Memoria Chilena: Matanza de la Escuela Santa María de Iquique",
+     "https://www.memoriachilena.gob.cl/602/w3-article-3604.html"
+    ]
+   ]
+  },
+  {
+   "id": "parlamentarismo-02",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«[…] no a mucha distancia de los teatros, jardines y residencias señoriales, vive el pueblo, es decir las nueve décimas partes de la población de Chile, sumido en la más espantosa miseria económica, fisiológica y moral».",
+     "referencia": "Alejandro Venegas (con el seudónimo de Julio Valdés Cange), Sinceridad. Chile íntimo en 1910."
+    }
+   ],
+   "enunciado": "¿Qué recurso usa el autor para criticar a la sociedad chilena del Centenario?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Compara la riqueza de Chile con la de otros países de América.",
+     "correcta": false,
+     "explicacion": "El fragmento habla solo de Chile y no menciona otros países."
+    },
+    {
+     "letra": "B",
+     "texto": "Opone las virtudes de la vida rural a los vicios de la ciudad.",
+     "correcta": false,
+     "explicacion": "El contraste es entre grupos sociales, no entre campo y ciudad."
+    },
+    {
+     "letra": "C",
+     "texto": "Contrasta el lujo de una minoría con la pobreza de la mayoría.",
+     "correcta": true,
+     "explicacion": "Pone lado a lado teatros y residencias señoriales con la miseria de «las nueve décimas partes» de la población."
+    },
+    {
+     "letra": "D",
+     "texto": "Enumera los avances sociales logrados en cien años de república.",
+     "correcta": false,
+     "explicacion": "El autor no celebra avances: denuncia la situación del pueblo."
+    }
+   ],
+   "hitos": [
+    "chile-cuestion-social"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 7"
+    ],
+    [
+     "Memoria Chilena: Alejandro Venegas (1871-1922)",
+     "https://www.memoriachilena.gob.cl/602/w3-article-94701.html"
+    ]
+   ]
+  },
+  {
+   "id": "parlamentarismo-03",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Germán Riesco tuvo 17 gabinetes en cinco años de gobierno. Juan Luis Sanfuentes también tuvo 17. ¿Qué consecuencia tuvo esta rotativa ministerial?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Permitió que el Presidente disolviera el Congreso cuando perdía la mayoría.",
+     "correcta": false,
+     "explicacion": "El Presidente chileno no tenía esa facultad, a diferencia de lo que ocurre en regímenes parlamentarios europeos."
+    },
+    {
+     "letra": "B",
+     "texto": "Dificultó sostener políticas de largo plazo frente a los problemas sociales.",
+     "correcta": true,
+     "explicacion": "Con ministros que duraban pocos meses, era difícil dar continuidad a los proyectos. Las leyes laborales se retrasaron por años."
+    },
+    {
+     "letra": "C",
+     "texto": "Aseguró que obreros y empleados tuvieran representación en los ministerios.",
+     "correcta": false,
+     "explicacion": "Los cambios ocurrían entre partidos dirigidos por la élite."
+    },
+    {
+     "letra": "D",
+     "texto": "Fortaleció la autoridad presidencial por sobre los partidos políticos.",
+     "correcta": false,
+     "explicacion": "La rotativa mostraba el predominio de los partidos y del Congreso."
+    }
+   ],
+   "hitos": [
+    "chile-parlamentarismo"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 7"
+    ],
+    [
+     "Memoria Chilena: La república parlamentaria (1891-1925)",
+     "https://www.memoriachilena.gob.cl/602/w3-article-3537.html"
+    ]
+   ]
+  },
+  {
+   "id": "parlamentarismo-04",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "La ley de comuna autónoma de 1891 entregó a los municipios la organización de las elecciones, que antes manejaba el gobierno. En los años siguientes aumentaron la compra de votos y el poder de los caciques locales. ¿Qué muestra este caso?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Los sectores populares quedaron fuera de las elecciones por no pagar impuestos.",
+     "correcta": false,
+     "explicacion": "El caso trata de presión y compra de votos, no de un requisito tributario."
+    },
+    {
+     "letra": "B",
+     "texto": "La descentralización eliminó la corrupción en las elecciones chilenas.",
+     "correcta": false,
+     "explicacion": "El caso indica lo contrario: la compra de votos aumentó."
+    },
+    {
+     "letra": "C",
+     "texto": "El gobierno recuperó por medio de la ley el control de los resultados.",
+     "correcta": false,
+     "explicacion": "La ley quitó ese control al gobierno y lo entregó a los municipios."
+    },
+    {
+     "letra": "D",
+     "texto": "Limitar la intervención presidencial no bastó para asegurar un voto libre.",
+     "correcta": true,
+     "explicacion": "El control cambió de manos: del gobierno central pasó a los poderes locales, que usaron el cohecho."
+    }
+   ],
+   "hitos": [
+    "chile-parlamentarismo"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 7"
+    ],
+    [
+     "Cristián Gazmuri, Historia de Chile 1891-1994 (RIL, 2012), sección 1.2 y 1.3"
+    ]
+   ]
+  },
+  {
+   "id": "parlamentarismo-05",
+   "tema": "economia",
+   "unidad": "Modelos de desarrollo y política económica",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Hacia 1910 el Estado chileno obtenía cerca de la mitad de sus ingresos ordinarios del salitre. Durante la Primera Guerra Mundial, Alemania desarrolló a gran escala un sustituto sintético. ¿Qué debilidad del modelo económico chileno quedó en evidencia?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La dependencia de un solo producto vulnerable a cambios externos.",
+     "correcta": true,
+     "explicacion": "Cuando bajó la demanda, cayeron a la vez las exportaciones, el empleo y los ingresos del Estado."
+    },
+    {
+     "letra": "B",
+     "texto": "El exceso de industrias pesadas que competían con las alemanas.",
+     "correcta": false,
+     "explicacion": "Chile no tenía una gran industria pesada. Exportaba materias primas."
+    },
+    {
+     "letra": "C",
+     "texto": "La falta de compradores extranjeros desde el inicio del ciclo salitrero.",
+     "correcta": false,
+     "explicacion": "El salitre tuvo una fuerte demanda externa durante décadas."
+    },
+    {
+     "letra": "D",
+     "texto": "El alto impuesto que pagaban los trabajadores de las oficinas.",
+     "correcta": false,
+     "explicacion": "El impuesto principal se cobraba a la exportación del salitre, no a los obreros."
+    }
+   ],
+   "hitos": [
+    "chile-salitre"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 7"
+    ],
+    [
+     "Memoria Chilena: La vida cotidiana en la pampa salitrera (1830-1930)",
+     "https://www.memoriachilena.gob.cl/602/w3-article-3548.html"
+    ]
+   ]
+  },
+  {
+   "id": "parlamentarismo-06",
+   "tema": "economia",
+   "unidad": "Derechos laborales",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "A fines del siglo XIX, un grupo de zapateros de Valparaíso reúne una cuota semanal. Con ese fondo paga médicos a los socios enfermos y ayuda a las familias cuando uno muere. ¿Qué necesidad de los trabajadores de la época buscaba cubrir esta organización?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La protección ante riesgos que el Estado y los patrones no cubrían.",
+     "correcta": true,
+     "explicacion": "Es una mutual. Nació cuando no existían seguros obligatorios de enfermedad, accidentes ni vejez."
+    },
+    {
+     "letra": "B",
+     "texto": "La obtención de créditos para comprar acciones de las salitreras.",
+     "correcta": false,
+     "explicacion": "El fondo se usa en salud y apoyo a las familias, no en inversiones."
+    },
+    {
+     "letra": "C",
+     "texto": "La formación de un partido que compitiera en las elecciones.",
+     "correcta": false,
+     "explicacion": "Las mutuales eran sociales. Los partidos obreros surgieron por otra vía, como el POS en 1912."
+    },
+    {
+     "letra": "D",
+     "texto": "La negociación con el patrón de un contrato colectivo reconocido por ley.",
+     "correcta": false,
+     "explicacion": "El caso describe ayuda entre socios. Las leyes sobre sindicatos y contratos llegaron en 1924."
+    }
+   ],
+   "hitos": [
+    "chile-organizacion"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 7"
+    ],
+    [
+     "Memoria Chilena: La cuestión social",
+     "https://www.memoriachilena.gob.cl/602/w3-article-742.html"
+    ]
+   ]
+  },
+  {
+   "id": "parlamentarismo-07",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "La ley de 1860 organizó la instrucción primaria gratuita del Estado. La ley de 1920 la hizo obligatoria. ¿Qué cambio representa la segunda respecto de la primera?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El paso desde la educación estatal a la educación solo privada.",
+     "correcta": false,
+     "explicacion": "Ambas leyes fortalecieron el papel del Estado en la enseñanza."
+    },
+    {
+     "letra": "B",
+     "texto": "El paso desde ofrecer escuelas a exigir la asistencia de los niños.",
+     "correcta": true,
+     "explicacion": "En 1860 el Estado abrió escuelas gratuitas, pero asistir dependía de las familias. En 1920 la educación primaria pasó a ser un deber."
+    },
+    {
+     "letra": "C",
+     "texto": "El paso desde la escuela laica a la escuela dirigida por la Iglesia.",
+     "correcta": false,
+     "explicacion": "El debate de la época apuntaba a aumentar la acción estatal, no a entregarla a la Iglesia."
+    },
+    {
+     "letra": "D",
+     "texto": "El paso desde la enseñanza primaria a la universitaria obligatoria.",
+     "correcta": false,
+     "explicacion": "La obligación de 1920 se refería a la instrucción primaria."
+    }
+   ],
+   "hitos": [
+    "chile-instr1860",
+    "chile-instr1920"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 4 y 7"
+    ],
+    [
+     "Sol Serrano, Macarena Ponce de León y Francisca Rengifo, Historia de la educación en Chile (1810-2010), tomo I (Taurus, 2012)"
+    ]
+   ]
+  },
+  {
+   "id": "parlamentarismo-08",
+   "tema": "chile",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "En septiembre de 1924, tras la protesta de oficiales jóvenes en el Senado, el Congreso aprobó en pocas horas leyes sociales que llevaba años discutiendo. ¿Qué revela este episodio sobre el régimen parlamentario?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Su acuerdo con los sindicatos para reformar las condiciones de trabajo.",
+     "correcta": false,
+     "explicacion": "No hubo tal acuerdo: la aprobación respondió a los militares."
+    },
+    {
+     "letra": "B",
+     "texto": "Su éxito en mantener a las Fuerzas Armadas alejadas de la política.",
+     "correcta": false,
+     "explicacion": "El «ruido de sables» fue precisamente una intervención militar en política."
+    },
+    {
+     "letra": "C",
+     "texto": "Su decisión de entregar a los militares la redacción de las leyes laborales.",
+     "correcta": false,
+     "explicacion": "Los proyectos ya estaban en el Congreso. Los militares exigieron despacharlos."
+    },
+    {
+     "letra": "D",
+     "texto": "Su incapacidad para responder a las demandas sociales sin presión externa.",
+     "correcta": true,
+     "explicacion": "Las leyes no avanzaron por acuerdos políticos. Se aprobaron ante la presión militar, lo que mostró la crisis del régimen."
+    }
+   ],
+   "hitos": [
+    "chile-leyes1924"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 8"
+    ],
+    [
+     "Memoria Chilena: Orígenes de la legislación laboral en Chile (1924-1931)",
+     "https://www.memoriachilena.gob.cl/602/w3-article-3633.html"
+    ]
+   ]
+  }
+ ]
+}

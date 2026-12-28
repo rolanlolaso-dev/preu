@@ -1,0 +1,385 @@
+{
+ "titulo": "Concertación y transición",
+ "proceso": "concertacion",
+ "preguntas": [
+  {
+   "id": "concertacion-01",
+   "tema": "chile",
+   "unidad": "Dictadura militar y retorno a la democracia",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«[…] debemos abordar este delicado asunto conciliando la virtud de la justicia con la virtud de la prudencia».",
+     "referencia": "Patricio Aylwin, discurso en el Estadio Nacional, 12 de marzo de 1990. Se refiere a las violaciones a los derechos humanos."
+    }
+   ],
+   "enunciado": "¿Qué condición de la transición permite comprender el llamado a la «prudencia»?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La decisión del gobierno de no investigar los crímenes de la dictadura.",
+     "correcta": false,
+     "explicacion": "Aylwin creó la Comisión Rettig en abril de 1990."
+    },
+    {
+     "letra": "B",
+     "texto": "La exigencia de los familiares de olvidar lo ocurrido para lograr la unidad.",
+     "correcta": false,
+     "explicacion": "Las agrupaciones de familiares exigían verdad y justicia."
+    },
+    {
+     "letra": "C",
+     "texto": "El poder que Pinochet y el Ejército todavía conservaban en 1990.",
+     "correcta": true,
+     "explicacion": "Pinochet siguió como comandante en jefe y había senadores designados. El gobierno buscaba avanzar en justicia sin arriesgar la democracia recién recuperada."
+    },
+    {
+     "letra": "D",
+     "texto": "La falta de denuncias sobre violaciones a los derechos humanos en el país.",
+     "correcta": false,
+     "explicacion": "Existían miles de denuncias reunidas por familiares y por la Vicaría de la Solidaridad."
+    }
+   ],
+   "hitos": [
+    "chile-aylwin",
+    "chile-rettig"
+   ],
+   "respaldo": [
+    [
+     "Discurso de Patricio Aylwin en el Estadio Nacional, Memoria Chilena",
+     "https://www.memoriachilena.gob.cl/602/w3-article-62156.html"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 14"
+    ]
+   ]
+  },
+  {
+   "id": "concertacion-02",
+   "tema": "economia",
+   "unidad": "Modelos de desarrollo y política económica",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "tabla",
+     "filas": [
+      [
+       "Año",
+       "Población en situación de pobreza"
+      ],
+      [
+       "1990",
+       "38,6 %"
+      ],
+      [
+       "2000",
+       "20,6 %"
+      ]
+     ],
+     "referencia": "Tabla elaborada con cifras de Simon Collier y William F. Sater. Los autores agregan que la distribución del ingreso siguió siendo muy desigual."
+    }
+   ],
+   "enunciado": "¿Qué conclusión sobre la economía de la década de 1990 integra toda la información?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La pobreza aumentó por la apertura del país al comercio exterior.",
+     "correcta": false,
+     "explicacion": "La tabla muestra una fuerte baja de la pobreza."
+    },
+    {
+     "letra": "B",
+     "texto": "La pobreza bajó con fuerza, pero la desigualdad se mantuvo.",
+     "correcta": true,
+     "explicacion": "Pobreza y desigualdad son problemas distintos: las personas más pobres pueden mejorar sus ingresos y la distancia con las más ricas mantenerse."
+    },
+    {
+     "letra": "C",
+     "texto": "La pobreza y la desigualdad disminuyeron en la misma proporción.",
+     "correcta": false,
+     "explicacion": "La nota indica que la distribución del ingreso siguió siendo muy desigual."
+    },
+    {
+     "letra": "D",
+     "texto": "La desigualdad terminó gracias al aumento del gasto social.",
+     "correcta": false,
+     "explicacion": "El gasto social ayudó a reducir la pobreza, pero la desigualdad se mantuvo."
+    }
+   ],
+   "hitos": [
+    "chile-aylwin"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 14"
+    ]
+   ]
+  },
+  {
+   "id": "concertacion-03",
+   "tema": "ciudadania",
+   "unidad": "Institucionalidad democrática en Chile",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En el sistema binominal cada distrito elegía dos cargos. Una lista ganaba ambos solo si duplicaba los votos de la segunda. En un distrito ficticio, la lista 1 obtiene 60 % de los votos y la lista 2, 35 %. ¿Qué problema de representación muestra el resultado?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Las dos listas obtienen un cargo, pese a la gran diferencia de votos.",
+     "correcta": true,
+     "explicacion": "60 % no alcanza a duplicar 35 %, así que cada lista elige a uno. El sistema favorecía a la segunda mayoría y dejaba fuera a las listas menores."
+    },
+    {
+     "letra": "B",
+     "texto": "La lista 1 obtiene los dos cargos, pese a no tener la mayoría.",
+     "correcta": false,
+     "explicacion": "La lista 1 sí tiene mayoría, pero su 60 % no duplica el 35 % de la segunda."
+    },
+    {
+     "letra": "C",
+     "texto": "Ninguna lista obtiene cargos, por lo que debe repetirse la elección.",
+     "correcta": false,
+     "explicacion": "El sistema asignaba siempre los dos cargos sin una nueva votación."
+    },
+    {
+     "letra": "D",
+     "texto": "La lista 2 obtiene los dos cargos, pese a tener menos votos.",
+     "correcta": false,
+     "explicacion": "La segunda lista podía obtener como máximo un cargo."
+    }
+   ],
+   "hitos": [
+    "chile-voto-actual"
+   ],
+   "respaldo": [
+    [
+     "Ley Chile, ley 20.840, que reemplazó el sistema binominal",
+     "https://www.bcn.cl/leychile/navegar?idLey=20840"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 14 y 15"
+    ]
+   ]
+  },
+  {
+   "id": "concertacion-04",
+   "tema": "chile",
+   "unidad": "Dictadura militar y retorno a la democracia",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "En diciembre de 1990 el Ejército se acuarteló en todo el país, y en mayo de 1993 soldados en tenida de combate rodearon su edificio central en Santiago. El presidente Aylwin no podía remover a Pinochet. ¿Qué aspecto de la transición muestran estos hechos?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La subordinación incompleta de los militares al poder civil.",
+     "correcta": true,
+     "explicacion": "El Ejército podía presionar al gobierno elegido, que carecía de la facultad de remover a su comandante en jefe."
+    },
+    {
+     "letra": "B",
+     "texto": "La eliminación inmediata de las normas heredadas de la dictadura.",
+     "correcta": false,
+     "explicacion": "Esas normas seguían vigentes. Varias se eliminaron recién en 2005."
+    },
+    {
+     "letra": "C",
+     "texto": "El regreso de los militares al gobierno mediante un golpe.",
+     "correcta": false,
+     "explicacion": "Fueron actos de presión. Aylwin terminó su mandato y entregó el poder a otro presidente elegido."
+    },
+    {
+     "letra": "D",
+     "texto": "El respaldo del Ejército a las investigaciones sobre sus integrantes.",
+     "correcta": false,
+     "explicacion": "Los movimientos ocurrieron mientras se investigaban casos que lo afectaban."
+    }
+   ],
+   "hitos": [
+    "chile-aylwin",
+    "chile-reformas2005"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 14"
+    ],
+    [
+     "Ascanio Cavallo, La historia oculta de la transición. Chile 1990-1998 (Uqbar, 2012)"
+    ]
+   ]
+  },
+  {
+   "id": "concertacion-05",
+   "tema": "chile",
+   "unidad": "Dictadura militar y retorno a la democracia",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En octubre de 1998 Augusto Pinochet fue detenido en Londres por orden de un juez español que investigaba violaciones a los derechos humanos. ¿Qué principio jurídico explica que un tribunal de otro país pudiera actuar?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Los ex gobernantes pierden su nacionalidad al terminar su mandato.",
+     "correcta": false,
+     "explicacion": "Dejar el cargo no quita la nacionalidad."
+    },
+    {
+     "letra": "B",
+     "texto": "Las leyes de un país se aplican a cualquier delito cometido en el mundo.",
+     "correcta": false,
+     "explicacion": "La regla general es territorial. La excepción alcanza solo a ciertos crímenes graves."
+    },
+    {
+     "letra": "C",
+     "texto": "Los tribunales europeos tienen autoridad permanente sobre los de América.",
+     "correcta": false,
+     "explicacion": "No existe esa jerarquía entre tribunales nacionales."
+    },
+    {
+     "letra": "D",
+     "texto": "Algunos crímenes graves pueden ser perseguidos más allá de las fronteras.",
+     "correcta": true,
+     "explicacion": "Es la idea de jurisdicción universal: crímenes como la tortura afectan a toda la humanidad y pueden ser juzgados fuera del país donde se cometieron."
+    }
+   ],
+   "hitos": [
+    "chile-rettig"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 14"
+    ]
+   ]
+  },
+  {
+   "id": "concertacion-06",
+   "tema": "economia",
+   "unidad": "Modelos de desarrollo y política económica",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Entre 2003 y 2004 entraron en vigencia acuerdos comerciales de Chile con la Unión Europea, Estados Unidos y Corea del Sur, que redujeron aranceles entre los países. ¿Qué efecto puede tener este tipo de acuerdos en un mismo país?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Cerrar mercados a los exportadores y proteger más a los productores locales.",
+     "correcta": false,
+     "explicacion": "Es el efecto contrario: los tratados reducen las barreras."
+    },
+    {
+     "letra": "B",
+     "texto": "Abrir mercados a los exportadores y exigir más a los productores locales.",
+     "correcta": true,
+     "explicacion": "Quien exporta vende con menos impuestos. Quien produce para el mercado interno enfrenta más competencia de importaciones."
+    },
+    {
+     "letra": "C",
+     "texto": "Fijar un precio único para los productos que se venden en ambos países.",
+     "correcta": false,
+     "explicacion": "Los tratados bajan aranceles y definen reglas, pero no fijan los precios de venta."
+    },
+    {
+     "letra": "D",
+     "texto": "Entregar al Estado el control de las empresas que venden al extranjero.",
+     "correcta": false,
+     "explicacion": "No cambian la propiedad de las empresas."
+    }
+   ],
+   "hitos": [
+    "chile-tlc"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 14"
+    ]
+   ]
+  },
+  {
+   "id": "concertacion-07",
+   "tema": "ciudadania",
+   "unidad": "Estado, democracia y ciudadanía",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En la década de 1990 una empresa construyó la central Ralco, que inundaría tierras de familias pehuenches. El gobierno destacaba la energía que el país necesitaba. Las familias invocaban la Ley Indígena de 1993. ¿Qué tensión propia de las democracias muestra el caso?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La que surge entre el poder militar y la autoridad del Congreso.",
+     "correcta": false,
+     "explicacion": "El caso no enfrenta a militares con parlamentarios."
+    },
+    {
+     "letra": "B",
+     "texto": "La que surge entre los partidos de gobierno y los de oposición.",
+     "correcta": false,
+     "explicacion": "El conflicto principal era entre un proyecto energético y comunidades pehuenches."
+    },
+    {
+     "letra": "C",
+     "texto": "La que surge entre la libertad de prensa y el derecho a la privacidad.",
+     "correcta": false,
+     "explicacion": "El caso trata de tierras y energía, no de medios de comunicación."
+    },
+    {
+     "letra": "D",
+     "texto": "La que surge entre crecimiento económico y derechos indígenas.",
+     "correcta": true,
+     "explicacion": "El proyecto ofrecía un beneficio general, pero afectaba tierras protegidas y la forma de vida de una comunidad. La democracia debe resolver esos conflictos con derechos y participación."
+    }
+   ],
+   "hitos": [
+    "chile-aylwin"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 14"
+    ],
+    [
+     "Ley Chile, ley 19.253",
+     "https://www.bcn.cl/leychile/navegar?idLey=19253"
+    ]
+   ]
+  },
+  {
+   "id": "concertacion-08",
+   "tema": "ciudadania",
+   "unidad": "Estado, democracia y ciudadanía",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Hasta 1998 la ley chilena daba menos derechos de herencia a los hijos nacidos fuera del matrimonio. Ese año la ley 19.585 puso fin a esa diferencia. ¿Qué principio democrático se fortaleció con el cambio?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La separación entre los poderes del Estado.",
+     "correcta": false,
+     "explicacion": "La norma cambió derechos de las personas, no la relación entre poderes."
+    },
+    {
+     "letra": "B",
+     "texto": "La libertad de expresión de las familias.",
+     "correcta": false,
+     "explicacion": "El cambio trata sobre filiación y herencia, no sobre expresar opiniones."
+    },
+    {
+     "letra": "C",
+     "texto": "La igualdad ante la ley de todas las personas.",
+     "correcta": true,
+     "explicacion": "La ley dejó de distinguir a los hijos por el estado civil de sus padres, una condición que ellos no eligieron."
+    },
+    {
+     "letra": "D",
+     "texto": "La alternancia de las autoridades en el poder.",
+     "correcta": false,
+     "explicacion": "La alternancia se refiere a los cambios de gobierno por elecciones."
+    }
+   ],
+   "hitos": [
+    "chile-aylwin"
+   ],
+   "respaldo": [
+    [
+     "Ley Chile, ley 19.585, de filiación",
+     "https://www.bcn.cl/leychile/navegar?idLey=19585"
+    ]
+   ]
+  }
+ ]
+}

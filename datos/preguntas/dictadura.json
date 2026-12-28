@@ -1,0 +1,372 @@
+{
+ "titulo": "Dictadura militar",
+ "proceso": "dictadura",
+ "preguntas": [
+  {
+   "id": "dictadura-01",
+   "tema": "chile",
+   "unidad": "Dictadura militar y retorno a la democracia",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "La Vicaría de la Solidaridad, creada en 1976, entregó ayuda legal a perseguidos y guardó registros de detenidos desaparecidos. En esos años los partidos estaban prohibidos o en receso. ¿Qué condición permitió que esta institución actuara?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Su autorización por parte de la Junta para investigar a sus agentes.",
+     "correcta": false,
+     "explicacion": "La dictadura no la autorizó para eso y la vio como una institución opositora."
+    },
+    {
+     "letra": "B",
+     "texto": "Su financiamiento por medio de los tribunales de justicia del país.",
+     "correcta": false,
+     "explicacion": "No dependía de los tribunales, que rechazaron la mayoría de los recursos de amparo."
+    },
+    {
+     "letra": "C",
+     "texto": "Su carácter de partido político representado en el Congreso Nacional.",
+     "correcta": false,
+     "explicacion": "No era un partido, y el Congreso estaba disuelto desde 1973."
+    },
+    {
+     "letra": "D",
+     "texto": "Su dependencia de la Iglesia católica, que conservaba cierta autonomía.",
+     "correcta": true,
+     "explicacion": "Atacar a la Vicaría era enfrentarse a la Iglesia. Eso le dio una protección que otras organizaciones no tenían, aunque sufrió hostigamiento."
+    }
+   ],
+   "hitos": [
+    "chile-ddhh"
+   ],
+   "respaldo": [
+    [
+     "Memoria Chilena: La Vicaría de la Solidaridad (1973-1992)",
+     "https://www.memoriachilena.gob.cl/602/w3-article-3547.html"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 13"
+    ]
+   ]
+  },
+  {
+   "id": "dictadura-02",
+   "tema": "chile",
+   "unidad": "Dictadura militar y retorno a la democracia",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "En 1976 agentes de la DINA asesinaron en Washington a Orlando Letelier, ex ministro de Allende. En agosto de 1977 la dictadura disolvió la DINA y creó la CNI. ¿Qué relación hay entre ambos hechos?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La presión de Estados Unidos por el crimen contribuyó a ese cambio.",
+     "correcta": true,
+     "explicacion": "El atentado ocurrió en la capital estadounidense y abrió un conflicto diplomático. El organismo fue reemplazado, pero la represión continuó."
+    },
+    {
+     "letra": "B",
+     "texto": "La CNI se creó para investigar los crímenes cometidos en el extranjero.",
+     "correcta": false,
+     "explicacion": "Era una policía política que continuó la labor represiva de la DINA."
+    },
+    {
+     "letra": "C",
+     "texto": "La DINA fue disuelta porque el Congreso rechazó su presupuesto anual.",
+     "correcta": false,
+     "explicacion": "No había Congreso: la Junta lo había disuelto en 1973."
+    },
+    {
+     "letra": "D",
+     "texto": "La dictadura puso fin a la represión y reparó a las familias afectadas.",
+     "correcta": false,
+     "explicacion": "La CNI siguió reprimiendo. La reparación estatal comenzó en la década de 1990."
+    }
+   ],
+   "hitos": [
+    "chile-ddhh"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 13"
+    ]
+   ]
+  },
+  {
+   "id": "dictadura-03",
+   "tema": "economia",
+   "unidad": "Modelos de desarrollo y política económica",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "El modelo proponía «“desestatizar” el manejo de la economía y confiar su funcionamiento a los mecanismos espontáneos del mercado».",
+     "referencia": "Gabriel Salazar y Julio Pinto (eds.), Historia contemporánea de Chile, tomo III, 2002. Los autores se refieren al modelo neoliberal."
+    }
+   ],
+   "enunciado": "¿Qué objeción a esta propuesta habría planteado un defensor de la industrialización impulsada por la CORFO?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El mercado interno debe quedar abierto a todos los productos extranjeros.",
+     "correcta": false,
+     "explicacion": "La apertura era parte del modelo neoliberal. La industrialización se apoyaba en la protección."
+    },
+    {
+     "letra": "B",
+     "texto": "Sin apoyo estatal, la industria nacional quedaría expuesta a rivales más fuertes.",
+     "correcta": true,
+     "explicacion": "La CORFO, creada en 1939, partía de la idea de que el Estado debía financiar y proteger el desarrollo industrial."
+    },
+    {
+     "letra": "C",
+     "texto": "Las empresas públicas deben venderse para reducir el gasto del Estado.",
+     "correcta": false,
+     "explicacion": "Vender empresas públicas coincide con la propuesta. No es una objeción."
+    },
+    {
+     "letra": "D",
+     "texto": "La economía debe depender solo de la exportación de materias primas.",
+     "correcta": false,
+     "explicacion": "La industrialización buscaba justamente reducir esa dependencia."
+    }
+   ],
+   "hitos": [
+    "chile-neoliberal"
+   ],
+   "respaldo": [
+    [
+     "Gabriel Salazar y Julio Pinto (eds.), Historia contemporánea de Chile, tomo III (LOM, 2002)"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 10 y 13"
+    ]
+   ]
+  },
+  {
+   "id": "dictadura-04",
+   "tema": "economia",
+   "unidad": "Formación económica: mercado y Estado",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Entre 1979 y 1982 el gobierno mantuvo el dólar fijo en 39 pesos, pese a que los precios internos seguían subiendo. ¿Qué efecto tuvo un dólar barato sobre el comercio exterior del país?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Redujo la deuda externa porque ya no se necesitaban créditos.",
+     "correcta": false,
+     "explicacion": "La deuda aumentó: los créditos externos financiaban el exceso de importaciones."
+    },
+    {
+     "letra": "B",
+     "texto": "Favoreció las importaciones y perjudicó a los exportadores.",
+     "correcta": true,
+     "explicacion": "Comprar afuera resultaba barato, mientras que los exportadores recibían pocos pesos por cada dólar. El déficit se cubrió con deuda externa."
+    },
+    {
+     "letra": "C",
+     "texto": "Favoreció las exportaciones y encareció las importaciones.",
+     "correcta": false,
+     "explicacion": "Ese es el efecto de un dólar caro."
+    },
+    {
+     "letra": "D",
+     "texto": "Protegió a la industria nacional de la competencia extranjera.",
+     "correcta": false,
+     "explicacion": "Los productos importados baratos perjudicaron a muchas industrias nacionales."
+    }
+   ],
+   "hitos": [
+    "chile-crisis1982"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 13"
+    ],
+    [
+     "Memoria Chilena: La crisis de 1982",
+     "https://www.memoriachilena.gob.cl/602/w3-article-98012.html"
+    ]
+   ]
+  },
+  {
+   "id": "dictadura-05",
+   "tema": "economia",
+   "unidad": "Modelos de desarrollo y política económica",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En el sistema de pensiones creado en 1980, cada trabajador deposita parte de su sueldo en una cuenta propia administrada por una AFP. Pedro trabajó muchos años sin contrato y tuvo sueldos bajos. ¿Qué consecuencia tiene para él un sistema de capitalización individual?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Su pensión autofinanciada será baja, porque ahorró poco.",
+     "correcta": true,
+     "explicacion": "En la capitalización individual, el monto se relaciona con los aportes propios y su rentabilidad. Los períodos sin cotizar reducen el fondo. Por eso el Estado creó después aportes financiados con impuestos."
+    },
+    {
+     "letra": "B",
+     "texto": "Su pensión será igual a la de los demás trabajadores de su misma edad.",
+     "correcta": false,
+     "explicacion": "Sería así si el sistema pagara un monto igual para todos."
+    },
+    {
+     "letra": "C",
+     "texto": "Su pensión será pagada por completo por sus antiguos empleadores.",
+     "correcta": false,
+     "explicacion": "En el sistema creado en 1980, la cotización se descontaba del sueldo del trabajador."
+    },
+    {
+     "letra": "D",
+     "texto": "Su pensión será alta, porque los trabajadores activos financian su retiro.",
+     "correcta": false,
+     "explicacion": "Eso describe un sistema de reparto, en que los activos pagan las pensiones de los jubilados."
+    }
+   ],
+   "hitos": [
+    "chile-afp"
+   ],
+   "respaldo": [
+    [
+     "Ley Chile, decreto ley 3.500 de 1980",
+     "https://www.bcn.cl/leychile/navegar?idNorma=7147"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 13"
+    ]
+   ]
+  },
+  {
+   "id": "dictadura-06",
+   "tema": "chile",
+   "unidad": "Dictadura militar y retorno a la democracia",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "La Constitución de 1980 se aprobó en un plebiscito realizado sin registros electorales, con los partidos prohibidos o en receso y con pocas posibilidades de campaña para la oposición. ¿Por qué estos antecedentes son relevantes para evaluar esa votación?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Porque demuestran que la mayoría de la población votó en contra del texto.",
+     "correcta": false,
+     "explicacion": "El resultado oficial fue favorable. Los antecedentes permiten dudar de sus garantías, no conocer otro resultado."
+    },
+    {
+     "letra": "B",
+     "texto": "Porque prueban que los plebiscitos son siempre contrarios a la democracia.",
+     "correcta": false,
+     "explicacion": "El problema son las condiciones en que se hizo, no el mecanismo del plebiscito."
+    },
+    {
+     "letra": "C",
+     "texto": "Porque faltaban garantías básicas para una votación libre.",
+     "correcta": true,
+     "explicacion": "Un plebiscito democrático exige registros confiables, debate y opciones en condiciones equitativas. Por eso se cuestiona su legitimidad de origen."
+    },
+    {
+     "letra": "D",
+     "texto": "Porque indican que el texto nunca llegó a aplicarse en el país.",
+     "correcta": false,
+     "explicacion": "La Constitución entró en vigencia en 1981 y sigue vigente con muchas reformas."
+    }
+   ],
+   "hitos": [
+    "chile-const1980"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 13"
+    ]
+   ]
+  },
+  {
+   "id": "dictadura-07",
+   "tema": "chile",
+   "unidad": "Dictadura militar y retorno a la democracia",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "En agosto de 1983 hubo muertos en una nueva jornada de protesta. Ese mismo mes, el ministro del Interior Sergio Onofre Jarpa se reunió con la Alianza Democrática, que agrupaba a partidos opositores. No hubo acuerdo sobre el fin del régimen. ¿Qué muestran estos hechos sobre la respuesta de la dictadura?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Aceptó adelantar la elección presidencial que pedía la oposición.",
+     "correcta": false,
+     "explicacion": "Jarpa no aceptó el petitorio opositor y se mantuvieron los plazos de la Constitución de 1980."
+    },
+    {
+     "letra": "B",
+     "texto": "Reemplazó la represión por un gobierno compartido con la oposición.",
+     "correcta": false,
+     "explicacion": "La represión continuó y la oposición no entró al gobierno."
+    },
+    {
+     "letra": "C",
+     "texto": "Ignoró las protestas porque no alteraban la situación política.",
+     "correcta": false,
+     "explicacion": "El gobierno reprimió y también abrió conversaciones, señal de que las protestas lo presionaban."
+    },
+    {
+     "letra": "D",
+     "texto": "Combinó el uso de la fuerza con una apertura política limitada.",
+     "correcta": true,
+     "explicacion": "El diálogo reconoció a la oposición como interlocutora, algo nuevo, pero la represión siguió y no cambió el itinerario del régimen."
+    }
+   ],
+   "hitos": [
+    "chile-protestas"
+   ],
+   "respaldo": [
+    [
+     "Cristián Gazmuri, Historia de Chile 1891-1994 (RIL, 2012)"
+    ],
+    [
+     "Memoria Chilena: Protestas nacionales",
+     "https://www.memoriachilena.gob.cl/602/w3-article-92408.html"
+    ]
+   ]
+  },
+  {
+   "id": "dictadura-08",
+   "tema": "chile",
+   "unidad": "Dictadura militar y retorno a la democracia",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Antes del plebiscito de 1988, algunos opositores temían que participar significara aceptar la Constitución de 1980. Otros llamaron a inscribirse, votar No y vigilar el conteo. ¿Qué característica tuvo la salida de la dictadura al imponerse la segunda postura?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El régimen entregó el poder de inmediato a una asamblea constituyente.",
+     "correcta": false,
+     "explicacion": "No hubo asamblea constituyente. Se realizaron elecciones en 1989 y el nuevo gobierno asumió en 1990."
+    },
+    {
+     "letra": "B",
+     "texto": "El régimen anuló la votación y extendió su mandato por ocho años más.",
+     "correcta": false,
+     "explicacion": "El triunfo del No fue reconocido e impidió justamente esa extensión."
+    },
+    {
+     "letra": "C",
+     "texto": "La oposición derrotó al régimen con las reglas del propio régimen.",
+     "correcta": true,
+     "explicacion": "El plebiscito estaba previsto en la Constitución de 1980. Al ganar el No, la transición siguió los plazos y reglas de ese texto, reformado en 1989."
+    },
+    {
+     "letra": "D",
+     "texto": "La oposición derrotó al régimen mediante una insurrección armada nacional.",
+     "correcta": false,
+     "explicacion": "Hubo grupos que eligieron la vía armada, pero no fue el camino que definió la salida."
+    }
+   ],
+   "hitos": [
+    "chile-plebiscito88",
+    "chile-reformas89"
+   ],
+   "respaldo": [
+    [
+     "Memoria Chilena: El plebiscito de 1988",
+     "https://www.memoriachilena.gob.cl/602/w3-article-92412.html"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 13"
+    ]
+   ]
+  }
+ ]
+}

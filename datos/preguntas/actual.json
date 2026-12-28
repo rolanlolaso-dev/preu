@@ -1,0 +1,402 @@
+{
+ "titulo": "Chile actual",
+ "proceso": "actual",
+ "preguntas": [
+  {
+   "id": "actual-01",
+   "tema": "ciudadania",
+   "unidad": "Estado, democracia y ciudadanía",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "El acuerdo estableció «un referéndum ratificatorio con sufragio universal obligatorio» para votar el nuevo texto constitucional.",
+     "referencia": "Acuerdo por la Paz Social y la Nueva Constitución, 15 de noviembre de 2019 (fragmento)."
+    }
+   ],
+   "enunciado": "¿Qué se buscaba al incluir este mecanismo?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Que el Congreso pudiera modificar el texto después de la votación.",
+     "correcta": false,
+     "explicacion": "El fragmento entrega la decisión a los votantes, no al Congreso."
+    },
+    {
+     "letra": "B",
+     "texto": "Que el texto entrara en vigencia aunque fuera rechazado.",
+     "correcta": false,
+     "explicacion": "Un referéndum ratificatorio exige aprobación. Por eso la propuesta de 2022 no entró en vigencia."
+    },
+    {
+     "letra": "C",
+     "texto": "Que solo votaran quienes hubieran participado en su redacción.",
+     "correcta": false,
+     "explicacion": "El sufragio debía ser universal, es decir, abierto a todas las personas con derecho a voto."
+    },
+    {
+     "letra": "D",
+     "texto": "Que la ciudadanía tuviera la última palabra sobre la propuesta.",
+     "correcta": true,
+     "explicacion": "El órgano redactor podía proponer un texto, pero solo regiría si el pueblo lo aprobaba con participación amplia."
+    }
+   ],
+   "hitos": [
+    "chile-estallido"
+   ],
+   "respaldo": [
+    [
+     "Biblioteca del Congreso Nacional, Acuerdo por la Paz Social y la Nueva Constitución",
+     "https://www.bcn.cl/procesoconstituyente/detalle_cronograma?id=f_cronograma-1"
+    ]
+   ]
+  },
+  {
+   "id": "actual-02",
+   "tema": "ciudadania",
+   "unidad": "Estado, democracia y ciudadanía",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "tabla",
+     "filas": [
+      [
+       "Votación",
+       "Materia",
+       "Resultado"
+      ],
+      [
+       "2020",
+       "Si se quería una nueva Constitución",
+       "Aprobado con 78,27 %"
+      ],
+      [
+       "2022",
+       "Propuesta de la Convención Constitucional",
+       "Rechazada con 61,86 %"
+      ],
+      [
+       "2023",
+       "Propuesta del Consejo Constitucional",
+       "Rechazada"
+      ]
+     ],
+     "referencia": "Tabla elaborada con datos de la Biblioteca del Congreso Nacional y de La Tercera."
+    }
+   ],
+   "enunciado": "¿Qué interpretación es coherente con los tres resultados?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Las tres votaciones trataron sobre el mismo texto constitucional.",
+     "correcta": false,
+     "explicacion": "La primera decidió si se iniciaba el proceso. Las otras dos trataron sobre textos diferentes."
+    },
+    {
+     "letra": "B",
+     "texto": "Las propuestas rechazadas entraron en vigencia por decisión del Congreso.",
+     "correcta": false,
+     "explicacion": "Ninguna entró en vigencia: sigue rigiendo la Constitución de 1980 con sus reformas."
+    },
+    {
+     "letra": "C",
+     "texto": "La ciudadanía rechazó desde el comienzo la idea de cambiar la Constitución.",
+     "correcta": false,
+     "explicacion": "En 2020 una amplia mayoría aprobó iniciar el proceso."
+    },
+    {
+     "letra": "D",
+     "texto": "Apoyar un cambio constitucional no implica aprobar cualquier propuesta.",
+     "correcta": true,
+     "explicacion": "La mayoría quiso iniciar el proceso y luego rechazó dos textos distintos. En cada votación se decidía una materia diferente."
+    }
+   ],
+   "hitos": [
+    "chile-estallido"
+   ],
+   "respaldo": [
+    [
+     "Biblioteca del Congreso Nacional, plebiscito de 2020",
+     "https://www.bcn.cl/procesoconstituyente/plebiscito2020"
+    ],
+    [
+     "Biblioteca del Congreso Nacional, plebiscito de 2022",
+     "https://www.bcn.cl/procesoconstituyente/plebiscito2022"
+    ],
+    [
+     "La Tercera, 17 de diciembre de 2023",
+     "https://www.latercera.com/politica/noticia/gano-el-en-contra-chile-rechaza-por-segunda-vez-una-propuesta-constitucional/SQJKND5XNBFGTG5RY7OAN2VQTE/"
+    ]
+   ]
+  },
+  {
+   "id": "actual-03",
+   "tema": "ciudadania",
+   "unidad": "Estado, democracia y ciudadanía",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«[…] la gente de más edad siguió votando, pero no los jóvenes; lo[s] más ricos y mejor educados lo hicieron, pero no los menos acomodados y educados».",
+     "referencia": "Simon Collier y William F. Sater, Historia de Chile, 1808-2017, 2018. Los autores se refieren a los años de voto voluntario en Chile."
+    }
+   ],
+   "enunciado": "¿Qué riesgo para la democracia se infiere de la situación descrita?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Que las personas con más educación queden sin representación.",
+     "correcta": false,
+     "explicacion": "El texto dice que ese grupo siguió votando, por lo que conservaba influencia."
+    },
+    {
+     "letra": "B",
+     "texto": "Que las decisiones favorezcan más a quienes sí votan.",
+     "correcta": true,
+     "explicacion": "Si la participación depende de la edad y los ingresos, las autoridades tienen menos incentivos para atender a quienes no votan."
+    },
+    {
+     "letra": "C",
+     "texto": "Que los jóvenes pierdan por ley su derecho a participar.",
+     "correcta": false,
+     "explicacion": "El derecho se mantenía. El problema descrito es que muchos no lo ejercían."
+    },
+    {
+     "letra": "D",
+     "texto": "Que las elecciones dejen de realizarse en las fechas previstas.",
+     "correcta": false,
+     "explicacion": "El fragmento trata sobre quiénes votan, no sobre el calendario electoral."
+    }
+   ],
+   "hitos": [
+    "chile-voto-actual"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 15"
+    ]
+   ]
+  },
+  {
+   "id": "actual-04",
+   "tema": "ciudadania",
+   "unidad": "Estado, democracia y ciudadanía",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "En 2006 se movilizaron los estudiantes secundarios y en 2011 los universitarios, con críticas al lucro y al endeudamiento. En los años siguientes se aprobaron la Ley de Inclusión y la gratuidad en la educación superior. ¿Qué papel de los movimientos sociales muestra esta secuencia?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Reemplazan al Congreso en la tarea de redactar y aprobar las leyes.",
+     "correcta": false,
+     "explicacion": "Las leyes fueron tramitadas por el Congreso y promulgadas por la Presidencia."
+    },
+    {
+     "letra": "B",
+     "texto": "Actúan solo durante las campañas para apoyar a un candidato.",
+     "correcta": false,
+     "explicacion": "Las movilizaciones de 2006 y 2011 ocurrieron fuera de las campañas presidenciales."
+    },
+    {
+     "letra": "C",
+     "texto": "Pueden instalar demandas que más tarde se traducen en leyes.",
+     "correcta": true,
+     "explicacion": "Las movilizaciones pusieron el tema en la agenda. Después, el gobierno y el Congreso tramitaron las reformas."
+    },
+    {
+     "letra": "D",
+     "texto": "Pierden toda influencia cuando sus demandas no se cumplen de inmediato.",
+     "correcta": false,
+     "explicacion": "Hubo varios años entre las protestas y las leyes, y su influencia se mantuvo."
+    }
+   ],
+   "hitos": [
+    "chile-estudiantes"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 15"
+    ],
+    [
+     "Historia de la Ley 20.845, Biblioteca del Congreso Nacional",
+     "https://www.bcn.cl/historiadelaley/nc/historia-de-la-ley/4020/"
+    ]
+   ]
+  },
+  {
+   "id": "actual-05",
+   "tema": "ciudadania",
+   "unidad": "Institucionalidad democrática en Chile",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "El Instituto Nacional de Derechos Humanos (INDH) es un organismo público autónomo. Durante las protestas de 2019 registró personas heridas y presentó querellas contra agentes del Estado. ¿Por qué es importante que sea autónomo del gobierno?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Porque debe poder dictar leyes sobre el control del orden público.",
+     "correcta": false,
+     "explicacion": "Las leyes las aprueban el Congreso y la Presidencia, no este instituto."
+    },
+    {
+     "letra": "B",
+     "texto": "Porque debe poder denunciar abusos cometidos por el propio Estado.",
+     "correcta": true,
+     "explicacion": "Si dependiera de las autoridades que debe observar, estas podrían presionarlo o limitar sus acciones."
+    },
+    {
+     "letra": "C",
+     "texto": "Porque debe poder juzgar y condenar a los agentes responsables.",
+     "correcta": false,
+     "explicacion": "Juzgar corresponde a los tribunales. El INDH puede presentar acciones ante ellos."
+    },
+    {
+     "letra": "D",
+     "texto": "Porque debe poder dirigir a las policías durante las manifestaciones.",
+     "correcta": false,
+     "explicacion": "No tiene mando sobre las policías: observa y promueve el respeto de los derechos humanos."
+    }
+   ],
+   "hitos": [
+    "chile-estallido"
+   ],
+   "respaldo": [
+    [
+     "INDH, informe sobre la crisis social de 2019",
+     "https://bibliotecadigital.indh.cl/items/aee76b2b-9f30-45fb-a661-d94144b17304"
+    ]
+   ]
+  },
+  {
+   "id": "actual-06",
+   "tema": "economia",
+   "unidad": "Derechos laborales",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "La ley 21.561, de 2023, reduce la jornada laboral chilena de 45 a 40 horas semanales. El cambio se aplica por etapas durante cinco años. ¿Qué busca equilibrar esta aplicación gradual?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El derecho al descanso y el tiempo que necesitan las empresas para adaptarse.",
+     "correcta": true,
+     "explicacion": "La reducción mejora el tiempo libre de quienes trabajan, y las etapas permiten reorganizar turnos y costos."
+    },
+    {
+     "letra": "B",
+     "texto": "El aumento de la jornada y el pago de salarios más bajos a los trabajadores.",
+     "correcta": false,
+     "explicacion": "La ley reduce la jornada y establece que no puede significar una rebaja de las remuneraciones."
+    },
+    {
+     "letra": "C",
+     "texto": "El término del contrato de trabajo y la contratación por horas trabajadas.",
+     "correcta": false,
+     "explicacion": "La norma modifica la duración de la jornada, no elimina el contrato."
+    },
+    {
+     "letra": "D",
+     "texto": "El derecho a huelga y la prohibición de formar nuevos sindicatos.",
+     "correcta": false,
+     "explicacion": "La ley regula la jornada y no prohíbe sindicatos."
+    }
+   ],
+   "hitos": [
+    "chile-laboral-hoy"
+   ],
+   "respaldo": [
+    [
+     "Ley Chile, ley 21.561",
+     "https://www.bcn.cl/leychile/navegar?idLey=21561"
+    ]
+   ]
+  },
+  {
+   "id": "actual-07",
+   "tema": "economia",
+   "unidad": "Formación económica: mercado y Estado",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "La Pensión Garantizada Universal, creada en 2022, entrega un monto mensual a la mayoría de las personas de 65 años o más. Se financia con impuestos generales y no depende de cuánto haya ahorrado cada una. ¿Qué función económica del Estado se reconoce en esta medida?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La producción directa de bienes por medio de empresas públicas.",
+     "correcta": false,
+     "explicacion": "El beneficio es una transferencia de dinero, no un bien producido por una empresa estatal."
+    },
+    {
+     "letra": "B",
+     "texto": "La emisión de dinero para controlar el alza de los precios.",
+     "correcta": false,
+     "explicacion": "La política monetaria corresponde al Banco Central. Aquí se usan impuestos."
+    },
+    {
+     "letra": "C",
+     "texto": "La redistribución de recursos por medio del gasto social.",
+     "correcta": true,
+     "explicacion": "El Estado recauda impuestos y los transfiere a personas mayores, incluso a quienes no pudieron ahorrar."
+    },
+    {
+     "letra": "D",
+     "texto": "La regulación de la competencia entre empresas privadas.",
+     "correcta": false,
+     "explicacion": "Esa función busca evitar abusos como la colusión. No es el caso."
+    }
+   ],
+   "hitos": [
+    "chile-laboral-hoy"
+   ],
+   "respaldo": [
+    [
+     "Ley Chile, ley 21.419",
+     "https://www.bcn.cl/leychile/navegar?idLey=21419"
+    ]
+   ]
+  },
+  {
+   "id": "actual-08",
+   "tema": "ciudadania",
+   "unidad": "Institucionalidad democrática en Chile",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "La Constitución de 1980 impedía al Presidente remover por su sola decisión a los comandantes en jefe de las Fuerzas Armadas. La reforma de 2005 le devolvió esa facultad y eliminó a los senadores designados. ¿Qué cambio institucional expresan estas medidas?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La mayor autoridad de los civiles elegidos sobre los militares.",
+     "correcta": true,
+     "explicacion": "Las decisiones políticas quedaron en manos de autoridades elegidas por voto, y el mando militar quedó sujeto al poder civil."
+    },
+    {
+     "letra": "B",
+     "texto": "El aumento de la autonomía de las Fuerzas Armadas frente al gobierno.",
+     "correcta": false,
+     "explicacion": "Ocurrió lo contrario: perdieron parte de la autonomía que tenían."
+    },
+    {
+     "letra": "C",
+     "texto": "El traspaso del mando de las Fuerzas Armadas al Poder Judicial.",
+     "correcta": false,
+     "explicacion": "La facultad de remover a los comandantes corresponde al Presidente."
+    },
+    {
+     "letra": "D",
+     "texto": "El reemplazo completo de la Constitución por un texto diferente.",
+     "correcta": false,
+     "explicacion": "Fue una reforma. La Constitución de 1980 siguió vigente con cambios."
+    }
+   ],
+   "hitos": [
+    "chile-reformas2005"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 15"
+    ],
+    [
+     "Biblioteca del Congreso Nacional, Historia política desde 1990",
+     "https://www.bcn.cl/historiapolitica/hitos_periodo/detalle_periodo.html?per=1990-2022"
+    ]
+   ]
+  }
+ ]
+}

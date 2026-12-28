@@ -1,0 +1,393 @@
+{
+ "titulo": "Período conservador",
+ "proceso": "conservador",
+ "preguntas": [
+  {
+   "id": "conservador-01",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«El orden social se mantiene en Chile por el peso de la noche y porque no tenemos hombres sutiles, hábiles y quisquillosos: la tendencia general de la masa al reposo es la garantía de la tranquilidad pública».",
+     "referencia": "Diego Portales, carta a Joaquín Tocornal, 16 de julio de 1832."
+    }
+   ],
+   "enunciado": "Según Portales, ¿en qué se sostenía el orden social de Chile?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "En el acuerdo entre liberales y conservadores para compartir el gobierno.",
+     "correcta": false,
+     "explicacion": "No existía ese acuerdo: los liberales habían sido derrotados y perseguidos."
+    },
+    {
+     "letra": "B",
+     "texto": "En la participación de los ciudadanos en elecciones libres y frecuentes.",
+     "correcta": false,
+     "explicacion": "La carta no menciona elecciones. Describe a una masa que no participa."
+    },
+    {
+     "letra": "C",
+     "texto": "En el prestigio de una clase dirigente preparada para el debate público.",
+     "correcta": false,
+     "explicacion": "Dice lo contrario: que faltan hombres «sutiles, hábiles y quisquillosos»."
+    },
+    {
+     "letra": "D",
+     "texto": "En la pasividad de la mayoría más que en la solidez de las instituciones.",
+     "correcta": true,
+     "explicacion": "Portales atribuye la tranquilidad a la inercia y a la «tendencia al reposo», no a leyes respetadas por todos."
+    }
+   ],
+   "hitos": [
+    "chile-const1833"
+   ],
+   "respaldo": [
+    [
+     "Gabriel Salazar, Diego Portales. Monopolista, sedicioso, demoledor (Editorial Universidad de Santiago, 2010)"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 3"
+    ]
+   ]
+  },
+  {
+   "id": "conservador-02",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«Entre 1833 y 1914, por preceptos constitucionales y legales, más del 90 por ciento de los chilenos mayores de 21 años quedaron excluidos de la “ciudadanía activa” (derecho a sufragio)».",
+     "referencia": "Gabriel Salazar y Julio Pinto (eds.), Historia contemporánea de Chile, tomo I, 1999."
+    }
+   ],
+   "enunciado": "¿Para sustentar cuál de las siguientes afirmaciones es pertinente esta cita?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La república del siglo XIX tuvo una participación política muy limitada.",
+     "correcta": true,
+     "explicacion": "El dato muestra que la gran mayoría de los adultos no podía votar, aunque existieran elecciones y Constitución."
+    },
+    {
+     "letra": "B",
+     "texto": "El derecho a voto se amplió a las mujeres antes que a los campesinos.",
+     "correcta": false,
+     "explicacion": "La cita no compara grupos. Las mujeres votaron en elecciones municipales recién en 1935."
+    },
+    {
+     "letra": "C",
+     "texto": "La república del siglo XIX careció de leyes que regularan las elecciones.",
+     "correcta": false,
+     "explicacion": "La exclusión se hacía «por preceptos constitucionales y legales», es decir, por normas que sí existían."
+    },
+    {
+     "letra": "D",
+     "texto": "La mayoría de los adultos renunció voluntariamente a su derecho a votar.",
+     "correcta": false,
+     "explicacion": "El fragmento habla de personas excluidas, no de personas que decidieran abstenerse."
+    }
+   ],
+   "hitos": [
+    "chile-const1833",
+    "chile-reformas-lib"
+   ],
+   "respaldo": [
+    [
+     "Gabriel Salazar y Julio Pinto (eds.), Historia contemporánea de Chile, tomo I (LOM, 1999)"
+    ]
+   ]
+  },
+  {
+   "id": "conservador-03",
+   "tema": "economia",
+   "unidad": "Modelos de desarrollo y política económica",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "tabla",
+     "filas": [
+      [
+       "Año",
+       "Exportación chilena de trigo y harina a California"
+      ],
+      [
+       "1848",
+       "6.000 quintales métricos"
+      ],
+      [
+       "1850",
+       "Cerca de 500.000 quintales métricos"
+      ]
+     ],
+     "referencia": "Tabla elaborada con cifras de Simon Collier y William F. Sater, Historia de Chile, 1808-2017."
+    }
+   ],
+   "enunciado": "El auge de la tabla se debió a la fiebre del oro y terminó cuando California empezó a producir su propio trigo. ¿Qué característica de la economía chilena de la época ilustra este caso?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Su agricultura producía solo para el consumo de las ciudades chilenas.",
+     "correcta": false,
+     "explicacion": "La tabla muestra una exportación importante, no una producción limitada al mercado interno."
+    },
+    {
+     "letra": "B",
+     "texto": "Su crecimiento dependía de cambios en mercados que el país no controlaba.",
+     "correcta": true,
+     "explicacion": "La demanda apareció por un hecho externo y se perdió por otro. Es un rasgo de las economías que exportan materias primas."
+    },
+    {
+     "letra": "C",
+     "texto": "Su industria competía con ventaja frente a la de Estados Unidos.",
+     "correcta": false,
+     "explicacion": "Se exportaban trigo y harina, no productos de una industria avanzada."
+    },
+    {
+     "letra": "D",
+     "texto": "Su Estado fijaba los precios y las cantidades que se vendían afuera.",
+     "correcta": false,
+     "explicacion": "El auge respondió a la demanda externa, no a un control estatal de precios y cantidades."
+    }
+   ],
+   "hitos": [
+    "chile-trigo"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 4"
+    ]
+   ]
+  },
+  {
+   "id": "conservador-04",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "El ferrocarril de Copiapó a Caldera (1851) fue financiado por ricos mineros y comerciantes. El de Santiago a Valparaíso comenzó en 1852 como empresa mixta, pero ante las dificultades el gobierno compró en 1858 las acciones privadas y lo terminó en 1863. ¿Qué muestra esta comparación sobre la economía de la época?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El Estado prohibía a los particulares invertir en obras de transporte.",
+     "correcta": false,
+     "explicacion": "La línea de Copiapó fue privada y la de Valparaíso comenzó con capital privado y fiscal."
+    },
+    {
+     "letra": "B",
+     "texto": "Los empresarios mineros evitaban invertir en obras dentro del país.",
+     "correcta": false,
+     "explicacion": "Fueron precisamente mineros y comerciantes quienes financiaron la línea de Copiapó."
+    },
+    {
+     "letra": "C",
+     "texto": "El Estado asumió obras que el capital privado no lograba completar.",
+     "correcta": true,
+     "explicacion": "Aunque predominaban las ideas liberales, el gobierno intervino cuando el proyecto quedó en riesgo."
+    },
+    {
+     "letra": "D",
+     "texto": "Los ferrocarriles se construían solo con recursos de empresas extranjeras.",
+     "correcta": false,
+     "explicacion": "En ambos casos hubo capital chileno, aunque participaron ingenieros extranjeros."
+    }
+   ],
+   "hitos": [
+    "chile-ferrocarril"
+   ],
+   "respaldo": [
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 4"
+    ]
+   ]
+  },
+  {
+   "id": "conservador-05",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "La Universidad de Chile, creada en 1842, supervisó escuelas y liceos, y ayudó a fijar programas, exámenes y títulos comunes para el país. ¿Con qué proceso del siglo XIX se relaciona esta tarea?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Con la construcción de un Estado que buscaba unificar a la nación.",
+     "correcta": true,
+     "explicacion": "Una educación con reglas comunes permitía formar funcionarios y difundir una cultura nacional desde el Estado."
+    },
+    {
+     "letra": "B",
+     "texto": "Con el ingreso masivo de los sectores populares a la educación superior.",
+     "correcta": false,
+     "explicacion": "La universidad siguió siendo de una élite. La masificación ocurrió en el siglo XX."
+    },
+    {
+     "letra": "C",
+     "texto": "Con la descentralización de las decisiones educativas en cada provincia.",
+     "correcta": false,
+     "explicacion": "Los programas y exámenes comunes apuntaban a centralizar, no a descentralizar."
+    },
+    {
+     "letra": "D",
+     "texto": "Con la entrega de la educación al control exclusivo de la Iglesia.",
+     "correcta": false,
+     "explicacion": "La universidad fortaleció la dirección estatal de la enseñanza, aunque la Iglesia siguió teniendo influencia."
+    }
+   ],
+   "hitos": [
+    "chile-uch"
+   ],
+   "respaldo": [
+    [
+     "Memoria Chilena: Universidad de Chile (1842-1990)",
+     "https://www.memoriachilena.gob.cl/602/w3-article-720.html"
+    ],
+    [
+     "Iván Jaksić, Rebeldes académicos. La filosofía chilena desde la Independencia hasta 1989 (Ediciones UDP, 2013), capítulo I"
+    ]
+   ]
+  },
+  {
+   "id": "conservador-06",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "La Sociedad de la Igualdad, fundada en 1850 por Santiago Arcos y Francisco Bilbao, reunió a jóvenes de la élite con artesanos, impartió clases y organizó marchas opositoras. El gobierno la disolvió ese mismo año. ¿Por qué resultaba desafiante para el orden conservador?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Porque buscaba que la Iglesia dirigiera la educación de los artesanos.",
+     "correcta": false,
+     "explicacion": "Su prensa criticaba a la jerarquía de la Iglesia y promovía una instrucción laica y ciudadana."
+    },
+    {
+     "letra": "B",
+     "texto": "Porque llevaba a los artesanos a una política propia de la élite.",
+     "correcta": true,
+     "explicacion": "La novedad estaba en que los artesanos se reunían, debatían y marchaban junto a jóvenes liberales."
+    },
+    {
+     "letra": "C",
+     "texto": "Porque proponía restablecer los títulos de nobleza y los mayorazgos.",
+     "correcta": false,
+     "explicacion": "Su lema era libertad, igualdad y fraternidad, contrario a esos privilegios."
+    },
+    {
+     "letra": "D",
+     "texto": "Porque representaba a los terratenientes que se oponían a Manuel Bulnes.",
+     "correcta": false,
+     "explicacion": "Reunía a intelectuales y artesanos, no a una organización de terratenientes."
+    }
+   ],
+   "hitos": [
+    "chile-guerras-montt",
+    "chile-uch"
+   ],
+   "respaldo": [
+    [
+     "Memoria Chilena: Francisco Bilbao y la Sociedad de la Igualdad",
+     "https://www.memoriachilena.gob.cl/602/w3-article-631.html"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 5"
+    ]
+   ]
+  },
+  {
+   "id": "conservador-07",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "A mediados del siglo XIX el Estado chileno instaló un asentamiento en el estrecho de Magallanes y llevó colonos alemanes a Valdivia y Llanquihue. ¿Qué propósito compartían ambas acciones?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Trasladar la capital hacia el sur para proteger la zona central.",
+     "correcta": false,
+     "explicacion": "La capital siguió en Santiago y no existió un plan de traslado."
+    },
+    {
+     "letra": "B",
+     "texto": "Reconocer la autonomía de los pueblos indígenas que habitaban esas zonas.",
+     "correcta": false,
+     "explicacion": "La colonización no reconoció esa autonomía y a menudo ocupó tierras que ya estaban habitadas."
+    },
+    {
+     "letra": "C",
+     "texto": "Hacer efectiva la presencia del Estado en territorios alejados del centro.",
+     "correcta": true,
+     "explicacion": "Poblar y administrar esas zonas reforzaba la soberanía y las integraba a la economía, aunque muchas ya estaban habitadas por pueblos indígenas."
+    },
+    {
+     "letra": "D",
+     "texto": "Crear provincias independientes gobernadas por inmigrantes europeos.",
+     "correcta": false,
+     "explicacion": "Los colonos quedaron bajo las leyes y autoridades chilenas."
+    }
+   ],
+   "hitos": [
+    "chile-colonizacion"
+   ],
+   "respaldo": [
+    [
+     "Memoria Chilena: La colonización alemana",
+     "https://www.memoriachilena.gob.cl/602/w3-article-676.html"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 4"
+    ]
+   ]
+  },
+  {
+   "id": "conservador-08",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En 1859 la provincia de Atacama, enriquecida por la minería, se levantó contra el gobierno de Manuel Montt. Reunió un ejército, acuñó moneda propia y pidió una asamblea constituyente. ¿Qué conflicto del período se expresa en esta rebelión?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La resistencia de los campesinos al avance de la reforma agraria.",
+     "correcta": false,
+     "explicacion": "No había reforma agraria en el siglo XIX. El levantamiento fue minero y provincial."
+    },
+    {
+     "letra": "B",
+     "texto": "La disputa entre Chile y Bolivia por el control del desierto.",
+     "correcta": false,
+     "explicacion": "Fue una guerra civil. El conflicto con Bolivia por el salitre es posterior."
+    },
+    {
+     "letra": "C",
+     "texto": "La protesta de la Iglesia contra las leyes que limitaban su poder.",
+     "correcta": false,
+     "explicacion": "Las demandas eran políticas y regionales. Las leyes laicas se dictaron en la década de 1880."
+    },
+    {
+     "letra": "D",
+     "texto": "El rechazo de una región rica al centralismo y al autoritarismo.",
+     "correcta": true,
+     "explicacion": "Copiapó aportaba riqueza, pero las decisiones se tomaban en Santiago. Los rebeldes pedían reformas y más peso para las provincias."
+    }
+   ],
+   "hitos": [
+    "chile-guerras-montt"
+   ],
+   "respaldo": [
+    [
+     "Joaquín Fernández Abara, Regionalismo, liberalismo y rebelión. Copiapó en la Guerra Civil de 1859 (RIL, 2016)"
+    ],
+    [
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 5"
+    ]
+   ]
+  }
+ ]
+}
