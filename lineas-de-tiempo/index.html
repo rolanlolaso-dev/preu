@@ -8,6 +8,7 @@
 <link rel="icon" href="/assets/icono.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fuentes/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/sitio.css">
+<link rel="stylesheet" href="indicadores.css">
 <style>
 :root{--bg:#fff;--ink:#17151c;--soft:#57535f;--line:#d9d5df;
 --main:#1d3fbb;--mainInk:#1d3fbb;--b1:#eef2ff;--b2:#dfe6ff;
@@ -110,7 +111,9 @@ footer.tlp p{max-width:85ch;margin:0 0 8px}
     </div>
   </div>
   <div id="stage" tabindex="0" role="region" aria-label="Línea de tiempo, se desplaza hacia los lados"><div id="track"></div></div>
+  <section id="ind" aria-labelledby="ind-t" hidden></section>
   <article id="det" class="in" aria-live="polite"></article>
+  <section id="cambio" aria-label="Cómo ha cambiado Chile" hidden></section>
   <div class="all"><div class="in"><h2 id="lt"></h2><div id="list"></div></div></div>
 </main>
 <footer class="in tlp">
@@ -119,6 +122,7 @@ footer.tlp p{max-width:85ch;margin:0 0 8px}
 </footer>
 <script src="datos-universal.js"></script>
 <script src="datos-chile.js"></script>
+<script src="indicadores-chile.js"></script>
 <script>
 {
 const $ = id => document.getElementById(id);
@@ -216,7 +220,10 @@ function detalle() {
   <p class="practicar"><a class="btn" href="/practica/?unidad=${encodeURIComponent(unidadPractica(h))}">Practicar esta unidad</a></p>
   ${fuentes(h)}
   <p class="foot">${h.ctx ? 'Contexto' : 'Temario'}: ${[...h.u].map(k => UNIDADES[k]).join('; ')}.${h.s ? ` Fuente: <a href="${esc(h.s[1])}">${esc(h.s[0])}</a>.` : ''}</p>`;
+  INDICADORES.mostrar(st.l, h.a, irAnio);
 }
+// Al mover el año de los indicadores, la línea se desplaza hasta ese año.
+function irAnio(y) { const s = $('stage'); s.scrollLeft = (y - linea().periodos[0].a) * ZOOM[st.zoom] - s.clientWidth / 2; }
 function centrar(suave) {
   const e = $('track').querySelector(`.ev[data-id="${st.sel}"]`);
   if (e) $('stage').scrollTo({ left: e.offsetLeft - Math.max(20, ($('stage').clientWidth - 200) / 2), behavior: suave && !matchMedia('(prefers-reduced-motion:reduce)').matches ? 'smooth' : 'auto' });
@@ -227,7 +234,8 @@ function elegir(id, o = {}) {
   for (const e of $('track').querySelectorAll('.ev')) e.setAttribute('aria-pressed', e.dataset.id === id);
   detalle();
   if (o.centro) centrar(!o.l);
-  if (o.ver) { const t = $('det').getBoundingClientRect().top; if (t > innerHeight * .7 || t < 0) $('det').scrollIntoView({ block: t < 0 ? 'start' : innerHeight < 900 ? 'start' : 'end' }); }
+  const destino = $(st.l === 'chile' ? 'ind' : 'det');
+  if (o.ver) { const t = destino.getBoundingClientRect().top; if (t > innerHeight * .7 || t < 0) destino.scrollIntoView({ block: t < 0 ? 'start' : innerHeight < 900 ? 'start' : 'end' }); }
   const hash = '#' + st.l + '-' + id;
   if (location.hash !== hash) try { history.replaceState(null, '', hash); } catch { }
 }
