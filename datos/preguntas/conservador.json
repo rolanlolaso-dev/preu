@@ -169,36 +169,35 @@
    "unidad": "Chile durante el siglo XIX",
    "habilidad": "Pensamiento temporal y espacial",
    "fuentes": [],
-   "enunciado": "En 1851 comenzó a operar el ferrocarril entre Copiapó y el puerto de Caldera. ¿Qué función económica cumplía principalmente?",
+   "enunciado": "El ferrocarril de Copiapó a Caldera (1851) fue financiado por ricos mineros y comerciantes. El de Santiago a Valparaíso comenzó en 1852 como empresa mixta, pero ante las dificultades el gobierno compró en 1858 las acciones privadas y lo terminó en 1863. ¿Qué muestra esta comparación sobre la economía de la época?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "Unir Santiago con Buenos Aires para facilitar el comercio por tierra.",
+     "texto": "El Estado prohibía a los particulares invertir en obras de transporte.",
      "correcta": false,
-     "explicacion": "El recorrido era regional y no cruzaba la cordillera."
+     "explicacion": "La línea de Copiapó fue privada y la de Valparaíso comenzó con capital privado y fiscal."
     },
     {
      "letra": "B",
-     "texto": "Conducir colonos europeos hacia las tierras de Valdivia y Llanquihue.",
+     "texto": "Los empresarios mineros evitaban invertir en obras dentro del país.",
      "correcta": false,
-     "explicacion": "Esos colonos llegaron por mar al sur, muy lejos de Copiapó."
+     "explicacion": "Fueron precisamente mineros y comerciantes quienes financiaron la línea de Copiapó."
     },
     {
      "letra": "C",
-     "texto": "Llevar la producción minera al puerto para venderla en el exterior.",
+     "texto": "El Estado asumió obras que el capital privado no lograba completar.",
      "correcta": true,
-     "explicacion": "El tren unió la zona de la plata y el cobre con la costa. Su trazado respondía a la economía exportadora."
+     "explicacion": "Aunque predominaban las ideas liberales, el gobierno intervino cuando el proyecto quedó en riesgo."
     },
     {
      "letra": "D",
-     "texto": "Trasladar trigo desde el valle central hasta las ciudades del norte.",
+     "texto": "Los ferrocarriles se construían solo con recursos de empresas extranjeras.",
      "correcta": false,
-     "explicacion": "La línea no llegaba al valle central: conectaba una zona minera con su puerto."
+     "explicacion": "En ambos casos hubo capital chileno, aunque participaron ingenieros extranjeros."
     }
    ],
    "hitos": [
-    "chile-ferrocarril",
-    "chile-plata"
+    "chile-ferrocarril"
    ],
    "respaldo": [
     [

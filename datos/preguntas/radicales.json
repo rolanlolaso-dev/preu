@@ -160,31 +160,31 @@
    "unidad": "Primera mitad del siglo XX",
    "habilidad": "Pensamiento temporal y espacial",
    "fuentes": [],
-   "enunciado": "En 1946 Gabriel González Videla asumió con apoyo comunista. En 1947 expulsó a ese partido del gobierno, rompió relaciones con la Unión Soviética y en 1948 promulgó la ley que lo proscribió. ¿Qué proceso internacional contribuye a explicar este giro?",
+   "enunciado": "En octubre de 1947 unos 18.000 mineros del carbón iniciaron una huelga. Gabriel González Videla la calificó como un complot comunista para derribar al gobierno y envió tropas a la zona. ¿Cómo influyó el contexto internacional en la forma de enfrentar esta huelga?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "El inicio de la Guerra Fría y la división del mundo en bloques.",
+     "texto": "Favoreció que un conflicto laboral se tratara como una amenaza política.",
      "correcta": true,
-     "explicacion": "Desde 1947 el mundo se dividió en bloques. Ese contexto se sumó a las huelgas y a la rivalidad electoral dentro de Chile."
+     "explicacion": "Al comenzar la Guerra Fría, el gobierno presentó la huelga como parte de la acción comunista internacional. Eso justificó medidas de emergencia."
     },
     {
      "letra": "B",
-     "texto": "La crisis económica de 1929 y la caída de las exportaciones de salitre.",
+     "texto": "Permitió que la Unión Soviética actuara como mediadora con los mineros.",
      "correcta": false,
-     "explicacion": "Esa crisis explica hechos de comienzos de la década de 1930."
+     "explicacion": "Chile rompió relaciones con la Unión Soviética ese mismo mes. No hubo tal mediación."
     },
     {
      "letra": "C",
-     "texto": "El triunfo de la Revolución cubana y su influencia en América Latina.",
+     "texto": "Llevó al gobierno a detener la producción para no abastecer la guerra.",
      "correcta": false,
-     "explicacion": "La Revolución cubana triunfó en 1959, más de diez años después."
+     "explicacion": "La Segunda Guerra Mundial había terminado en 1945, y el gobierno quería reanudar la producción."
     },
     {
      "letra": "D",
-     "texto": "El avance del fascismo europeo antes de la Segunda Guerra Mundial.",
+     "texto": "Facilitó un pacto entre comunistas y conservadores en apoyo a la huelga.",
      "correcta": false,
-     "explicacion": "El fascismo había sido derrotado en 1945. Influyó en la formación del Frente Popular, no en esta ruptura."
+     "explicacion": "Los conservadores apoyaron después la ley que proscribió al Partido Comunista."
     }
    ],
    "hitos": [
@@ -195,8 +195,12 @@
      "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 9"
     ],
     [
-     "Memoria Chilena: Ley de Defensa Permanente de la Democracia",
-     "https://www.memoriachilena.gob.cl/602/w3-article-96368.html"
+     "Departamento de Estado de Estados Unidos, memorando del 8 de octubre de 1947",
+     "https://history.state.gov/historicaldocuments/frus1947v08/d451"
+    ],
+    [
+     "Memoria Chilena: Persecución a militantes",
+     "https://www.memoriachilena.gob.cl/602/w3-article-94602.html"
     ]
    ]
   },
@@ -293,33 +297,39 @@
    "id": "radicales-07",
    "tema": "chile",
    "unidad": "Primera mitad del siglo XX",
-   "habilidad": "Pensamiento temporal y espacial",
-   "fuentes": [],
-   "enunciado": "Entre 1938 y 1952 aumentó la matrícula escolar y crecieron los empleos en ministerios, escuelas y empresas estatales. ¿Qué grupo social se fortaleció especialmente con estos cambios?",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "Entre 1938 y 1955 la clase política «benefició más a los empleados que a los obreros, y a ambos más que a los campesinos, pobladores y empresarios».",
+     "referencia": "Gabriel Salazar y Julio Pinto, Historia contemporánea de Chile, tomo I, 1999. Los autores recogen una conclusión de Aníbal Pinto."
+    }
+   ],
+   "enunciado": "¿Qué crítica a las políticas de este período se puede apoyar en el fragmento?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "Los empresarios salitreros, ligados a la exportación hacia Europa.",
+     "texto": "Dejaron a los empleados sin participación en los beneficios.",
      "correcta": false,
-     "explicacion": "El ciclo del salitre había terminado con la crisis de 1930."
+     "explicacion": "Según el texto, los empleados fueron el grupo más favorecido."
     },
     {
      "letra": "B",
-     "texto": "Los campesinos, ligados a la propiedad de la tierra que trabajaban.",
+     "texto": "Dieron prioridad a las demandas de los trabajadores del campo.",
      "correcta": false,
-     "explicacion": "El campo quedó casi al margen de las reformas de este período."
+     "explicacion": "Los campesinos aparecen entre los menos beneficiados."
     },
     {
      "letra": "C",
-     "texto": "La oligarquía terrateniente, ligada al control de los ministerios.",
+     "texto": "Favorecieron a los empresarios por encima de los obreros.",
      "correcta": false,
-     "explicacion": "Conservó poder en el campo, pero los nuevos empleos públicos no la fortalecieron especialmente."
+     "explicacion": "El fragmento señala que los obreros recibieron más beneficios que los empresarios."
     },
     {
      "letra": "D",
-     "texto": "La clase media, ligada a la educación y al empleo público.",
+     "texto": "Distribuyeron los beneficios de forma desigual entre los grupos populares.",
      "correcta": true,
-     "explicacion": "Profesores, técnicos y empleados públicos crecieron en número e influencia. Por eso se habla de mesocracia."
+     "explicacion": "Obreros, campesinos y pobladores no recibieron lo mismo. Quienes tenían menos organización e influencia quedaron más atrás."
     }
    ],
    "hitos": [
@@ -327,10 +337,10 @@
    ],
    "respaldo": [
     [
-     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 9 y 10"
+     "Gabriel Salazar y Julio Pinto, Historia contemporánea de Chile, tomo I (LOM, 1999)"
     ],
     [
-     "Cristián Gazmuri, Historia de Chile 1891-1994 (RIL, 2012), sección 3.12 a 3.26"
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 9 y 10"
     ]
    ]
   },

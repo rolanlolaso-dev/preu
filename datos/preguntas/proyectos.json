@@ -303,40 +303,39 @@
    "unidad": "Chile a mediados del siglo XX",
    "habilidad": "Pensamiento temporal y espacial",
    "fuentes": [],
-   "enunciado": "En 1957 cientos de familias ocuparon terrenos en Santiago y fundaron La Victoria. En 1968 se reconocieron por ley las juntas de vecinos. ¿Qué proceso del período relaciona ambos hechos?",
+   "enunciado": "El gobierno de Eduardo Frei Montalva impulsó la Promoción Popular, que apoyaba juntas de vecinos y centros de madres. Los partidos de izquierda desconfiaron, porque temían que esas organizaciones terminaran apoyando a la Democracia Cristiana. ¿Qué tensión de la época muestra este debate?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "La prohibición de las organizaciones populares por parte del Estado.",
+     "texto": "La disputa entre la Iglesia y el Estado por el control de las escuelas.",
      "correcta": false,
-     "explicacion": "La ley de 1968 hizo lo contrario: las reconoció."
+     "explicacion": "El debate trataba sobre organizaciones vecinales, no sobre la educación."
     },
     {
      "letra": "B",
-     "texto": "La solución definitiva del problema de la vivienda en la capital.",
+     "texto": "El rechazo de toda la izquierda a la organización de los pobladores.",
      "correcta": false,
-     "explicacion": "Las tomas continuaron en los años siguientes porque la falta de vivienda no se resolvió."
+     "explicacion": "La izquierda también buscaba apoyo entre los pobladores. Su temor era que favoreciera a otro partido."
     },
     {
      "letra": "C",
-     "texto": "La salida de los habitantes de las ciudades hacia las zonas rurales.",
+     "texto": "El conflicto entre Santiago y las provincias por los recursos fiscales.",
      "correcta": false,
-     "explicacion": "La migración iba del campo a la ciudad y aumentó la falta de viviendas."
+     "explicacion": "La información no plantea una disputa entre regiones."
     },
     {
      "letra": "D",
-     "texto": "La organización de los pobladores como actores sociales y políticos.",
+     "texto": "La competencia entre los partidos por el apoyo de los sectores populares.",
      "correcta": true,
-     "explicacion": "Primero actuaron por su cuenta para conseguir vivienda. Después el Estado reconoció y promovió sus organizaciones."
+     "explicacion": "Los pobladores pesaban cada vez más en la política. Por eso, apoyar su organización podía verse también como una forma de ganar votos."
     }
    ],
    "hitos": [
-    "chile-la-victoria",
     "chile-frei"
    ],
    "respaldo": [
     [
-     "Mario Garcés, Tomando su sitio. El movimiento de pobladores de Santiago, 1957-1970 (LOM, 2002)"
+     "Cristián Gazmuri, Historia de Chile 1891-1994 (RIL, 2012), sección 5.26"
     ],
     [
      "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 11"

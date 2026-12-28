@@ -152,31 +152,31 @@
    "unidad": "Estado-nación en América y Europa, siglo XIX",
    "habilidad": "Pensamiento temporal y espacial",
    "fuentes": [],
-   "enunciado": "En 1808 Napoleón invadió España y apresó al rey. En 1810 se formaron juntas de gobierno en ciudades como Caracas, Buenos Aires, Bogotá y Santiago. ¿Qué relación existe entre ambos hechos?",
+   "enunciado": "En 1808, con el rey Fernando VII prisionero, se formaron juntas en ciudades de España para gobernar en su nombre. En 1810, los criollos de Santiago usaron un argumento semejante para crear su propia junta. ¿Qué permite concluir esta semejanza?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "Las juntas se formaron para reconocer a José Bonaparte como nuevo monarca.",
+     "texto": "Los criollos copiaron el sistema de gobierno impuesto por Napoleón.",
      "correcta": false,
-     "explicacion": "Las juntas rechazaron a Bonaparte y se presentaron como leales a Fernando VII."
+     "explicacion": "Las juntas se formaron para resistir a Napoleón, no para seguir su modelo."
     },
     {
      "letra": "B",
-     "texto": "El ejército francés ocupó las capitales americanas y organizó gobiernos aliados.",
+     "texto": "Las autoridades españolas ordenaron crear juntas en toda América.",
      "correcta": false,
-     "explicacion": "Francia invadió España, pero no ocupó estas ciudades americanas."
+     "explicacion": "La junta de Santiago fue una iniciativa del cabildo y de los criollos, resistida por parte de los españoles."
     },
     {
      "letra": "C",
-     "texto": "El gobierno español entregó la independencia a cambio de ayuda militar.",
+     "texto": "La junta de Santiago nació como un gobierno republicano e independiente.",
      "correcta": false,
-     "explicacion": "España no concedió la independencia. La mayoría de los territorios la consiguió por medio de guerras."
+     "explicacion": "La junta de 1810 juró fidelidad a Fernando VII. La Independencia se proclamó en 1818."
     },
     {
      "letra": "D",
-     "texto": "La ausencia del rey abrió la discusión sobre quién debía gobernar en América.",
+     "texto": "La autonomía criolla se apoyó al inicio en ideas de la propia monarquía.",
      "correcta": true,
-     "explicacion": "Los criollos sostuvieron que, sin rey, la soberanía volvía al pueblo representado en los cabildos. Con esa idea se formaron juntas en distintas ciudades."
+     "explicacion": "Se pensaba que, si faltaba el rey, el poder volvía a los pueblos. Ese principio permitió gobernarse sin declarar todavía la Independencia."
     }
    ],
    "hitos": [

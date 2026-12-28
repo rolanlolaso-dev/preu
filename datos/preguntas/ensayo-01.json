@@ -44,39 +44,39 @@
    "fuentes": [
     {
      "tipo": "texto",
-     "texto": "«La soberanía reside esencialmente en la Nación. Su ejercicio se realiza por el pueblo a través del plebiscito y de elecciones periódicas y, también, por las autoridades que esta Constitución establece».",
-     "referencia": "Constitución Política de la República de Chile, artículo 5°, inciso primero (fragmento)."
+     "texto": "«Son públicos los actos y resoluciones de los órganos del Estado, así como sus fundamentos y los procedimientos que utilicen. Sin embargo, sólo una ley de quórum calificado podrá establecer la reserva o secreto […]».",
+     "referencia": "Constitución Política de la República de Chile, artículo 8° (fragmento)."
     }
    ],
-   "enunciado": "A partir del fragmento, ¿qué característica del sistema político chileno se puede inferir?",
+   "enunciado": "Una vecina pide conocer las razones por las que un servicio público rechazó un proyecto. El jefe del servicio se niega y cita una instrucción interna que declara secretos esos documentos. Según el fragmento, ¿por qué la negativa es cuestionable?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "Reserva el ejercicio de la soberanía a las autoridades electas.",
+     "texto": "Porque los documentos del Estado nunca pueden mantenerse en secreto.",
      "correcta": false,
-     "explicacion": "El fragmento señala en primer lugar que la soberanía la ejerce el pueblo."
+     "explicacion": "El fragmento sí admite la reserva, pero solo cuando la establece una ley."
     },
     {
      "letra": "B",
-     "texto": "Subordina las elecciones a la decisión de los poderes del Estado.",
+     "texto": "Porque solo los tribunales pueden conocer los fundamentos de un acto.",
      "correcta": false,
-     "explicacion": "Las elecciones aparecen como una forma en que el pueblo ejerce la soberanía, no como una concesión de los poderes."
+     "explicacion": "El texto declara públicos los fundamentos: no los reserva a los tribunales."
     },
     {
      "letra": "C",
-     "texto": "Somete todas las leyes a la aprobación directa de la ciudadanía.",
+     "texto": "Porque la decisión debía someterse antes a la votación de los vecinos.",
      "correcta": false,
-     "explicacion": "Se nombra el plebiscito, pero no se dice que toda ley deba pasar por él."
+     "explicacion": "El fragmento trata sobre la publicidad de los actos, no sobre cómo se toman las decisiones."
     },
     {
      "letra": "D",
-     "texto": "Combina la representación política con formas de decisión directa.",
+     "texto": "Porque una instrucción interna no basta para establecer el secreto.",
      "correcta": true,
-     "explicacion": "El texto menciona elecciones periódicas y autoridades, que corresponden a la representación, y también el plebiscito, que es un mecanismo de decisión directa."
+     "explicacion": "La regla general es la publicidad. La excepción exige una ley aprobada con un quórum especial, no la voluntad de una autoridad."
     }
    ],
    "hitos": [
-    "chile-const1980"
+    "chile-reformas2005"
    ]
   },
   {
@@ -378,31 +378,31 @@
    "unidad": "Democracia en la sociedad de la información",
    "habilidad": "Pensamiento crítico",
    "fuentes": [],
-   "enunciado": "Una plataforma digital muestra a cada usuario publicaciones similares a las que ya ha aprobado antes. Un estudio escolar concluye que, tras varios meses, los participantes casi no recibían opiniones distintas a las propias. ¿Qué efecto sobre la vida democrática puede tener este funcionamiento?",
+   "enunciado": "En una elección ficticia, una campaña compra datos personales sin consentimiento y envía a cada votante un mensaje distinto. A unos les promete bajar un impuesto y a otros, subirlo. Nadie sabe qué recibieron los demás. ¿Qué problema para la democracia genera esta práctica?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "Puede favorecer la polarización, al reducir el contacto con otras posturas.",
+     "texto": "Dificulta que la ciudadanía compare y discuta las propuestas.",
      "correcta": true,
-     "explicacion": "La selección automática de contenidos afines reduce la exposición a ideas distintas. Eso dificulta comprender otras posturas y puede reforzar posiciones extremas."
+     "explicacion": "Si cada persona recibe una promesa distinta y oculta para el resto, no hay una propuesta común que se pueda contrastar ni exigir después."
     },
     {
      "letra": "B",
-     "texto": "Puede eliminar la censura, al traspasar la edición de contenidos al Estado.",
+     "texto": "Impide que las candidaturas usen internet para informar.",
      "correcta": false,
-     "explicacion": "La selección la realiza la plataforma, no el Estado."
+     "explicacion": "El problema no es el uso de internet, sino el uso oculto de datos y las promesas contradictorias."
     },
     {
      "letra": "C",
-     "texto": "Puede fortalecer la deliberación, al enfrentar argumentos contrapuestos.",
+     "texto": "Obliga a los votantes a revelar su preferencia en las urnas.",
      "correcta": false,
-     "explicacion": "El estudio señala que los participantes casi no recibían opiniones distintas."
+     "explicacion": "El voto sigue siendo secreto. Lo que se vulnera es la privacidad de los datos y la transparencia de la campaña."
     },
     {
      "letra": "D",
-     "texto": "Puede asegurar la neutralidad, al entregar a todos la misma información.",
+     "texto": "Entrega al Estado el control de los mensajes de campaña.",
      "correcta": false,
-     "explicacion": "Ocurre lo contrario: cada usuario recibe contenidos distintos según sus preferencias."
+     "explicacion": "Los mensajes los define la propia campaña, no el Estado."
     }
    ],
    "hitos": [
@@ -877,39 +877,38 @@
    "fuentes": [
     {
      "tipo": "texto",
-     "texto": "«La República es el sistema que hay que adoptar; ¿pero sabe cómo yo la entiendo para estos países? Un Gobierno fuerte, centralizador, cuyos hombres sean verdaderos modelos de virtud y patriotismo, y así enderezar a los ciudadanos por el camino del orden y de las virtudes. Cuando se hayan moralizado, venga el Gobierno completamente liberal, libre y lleno de ideales».",
-     "referencia": "Diego Portales, carta a José M. Cea, marzo de 1822."
+     "texto": "«De mí sé decirle que con ley o sin ella, esa señora que llaman la Constitución, hay que violarla cuando las circunstancias son extremas».",
+     "referencia": "Diego Portales, carta a Antonio Garfias, 6 de diciembre de 1834. Citada en Gabriel Salazar, Diego Portales."
     }
    ],
-   "enunciado": "¿Qué idea sobre la organización política se desprende de la carta?",
+   "enunciado": "¿Qué idea sobre el poder político expresa Portales en este fragmento?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "La autoridad debe distribuirse entre las provincias para formar buenos ciudadanos.",
+     "texto": "El gobierno debe obedecer la ley aun cuando peligre su continuidad.",
      "correcta": false,
-     "explicacion": "Propone un gobierno «centralizador»."
+     "explicacion": "Sostiene lo contrario: en circunstancias extremas acepta violar la Constitución."
     },
     {
      "letra": "B",
-     "texto": "La libertad política debe esperar a que la ciudadanía adquiera virtudes cívicas.",
+     "texto": "La conservación del orden puede estar por encima de la norma escrita.",
      "correcta": true,
-     "explicacion": "Portales propone primero un gobierno fuerte que «enderece» a los ciudadanos y deja el gobierno «completamente liberal» para cuando se hayan moralizado."
+     "explicacion": "Para Portales, la Constitución podía ser violada en situaciones extremas. La autoridad quedaba así por sobre el límite legal."
     },
     {
      "letra": "C",
-     "texto": "El gobierno liberal debe instaurarse de inmediato para corregir los vicios sociales.",
+     "texto": "La Constitución debe reemplazarse por la antigua legislación colonial.",
      "correcta": false,
-     "explicacion": "El gobierno liberal vendría después de moralizar a los ciudadanos, no antes."
+     "explicacion": "No propone volver a las leyes coloniales ni cambiar de Constitución."
     },
     {
      "letra": "D",
-     "texto": "La monarquía es el régimen más adecuado para mantener el orden en América.",
+     "texto": "El Congreso debe decidir cuándo corresponde suspender las leyes.",
      "correcta": false,
-     "explicacion": "El autor afirma que la República es el sistema que hay que adoptar."
+     "explicacion": "El fragmento no menciona al Congreso ni un procedimiento para suspender la ley."
     }
    ],
    "hitos": [
-    "chile-lircay",
     "chile-const1833"
    ]
   },
@@ -917,33 +916,52 @@
    "id": "e1-23",
    "tema": "chile",
    "unidad": "Chile durante el siglo XIX",
-   "habilidad": "Pensamiento temporal y espacial",
-   "fuentes": [],
-   "enunciado": "Entre 1823 y 1830, Chile ensayó distintas fórmulas de organización política. ¿Qué cambio introdujo la Constitución de 1833 respecto de esa etapa?",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "tabla",
+     "filas": [
+      [
+       "Constitución",
+       "Designación de los intendentes de provincia"
+      ],
+      [
+       "1828",
+       "El Ejecutivo los nombraba a partir de una terna propuesta por la asamblea provincial"
+      ],
+      [
+       "1833",
+       "El Presidente los designaba y eran su «agente natural e inmediato»"
+      ]
+     ],
+     "referencia": "Elaboración propia a partir de la Constitución de 1828 (artículos 114 y 116) y de Simon Collier y William F. Sater, Historia de Chile, 1808-2017."
+    }
+   ],
+   "enunciado": "¿Qué consecuencia política tuvo el cambio que muestra la tabla?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "Creó un régimen democrático con sufragio para toda la población adulta.",
+     "texto": "Las asambleas provinciales ganaron influencia sobre el gobierno.",
      "correcta": false,
-     "explicacion": "El sufragio era censitario y masculino."
+     "explicacion": "Perdieron la facultad de proponer candidatos y desaparecieron en 1833."
     },
     {
      "letra": "B",
-     "texto": "Instauró un régimen parlamentario con un Presidente sin poder efectivo.",
+     "texto": "Los intendentes pasaron a ser elegidos por votación popular.",
      "correcta": false,
-     "explicacion": "El predominio parlamentario se impuso en la práctica después de 1891."
+     "explicacion": "En ninguna de las dos constituciones los elegía directamente la población."
     },
     {
      "letra": "C",
-     "texto": "Estableció un régimen federal con asambleas provinciales autónomas.",
+     "texto": "El Congreso obtuvo la dirección de la administración regional.",
      "correcta": false,
-     "explicacion": "El ensayo federal corresponde a 1826 y fue abandonado antes de 1833."
+     "explicacion": "La tabla muestra que la designación quedó en manos del Presidente."
     },
     {
      "letra": "D",
-     "texto": "Consolidó un régimen centralizado con un Presidente de amplios poderes.",
+     "texto": "El Presidente aumentó su control sobre las provincias.",
      "correcta": true,
-     "explicacion": "Tras una etapa de proyectos diversos, entre ellos las leyes federales de 1826 y la Constitución liberal de 1828, la de 1833 fortaleció al Ejecutivo y estabilizó un orden centralista."
+     "explicacion": "Sin la propuesta de las asambleas, el intendente dependía del Presidente. Eso reforzó el centralismo y facilitó la intervención electoral."
     }
    ],
    "hitos": [
@@ -955,39 +973,33 @@
    "id": "e1-24",
    "tema": "chile",
    "unidad": "Chile durante el siglo XIX",
-   "habilidad": "Análisis de fuentes de información",
-   "fuentes": [
-    {
-     "tipo": "texto",
-     "texto": "«La relijión de la República de Chile es la Católica, Apostólica, Romana», con exclusión del ejercicio público de cualquier otra.",
-     "referencia": "Constitución de la República de Chile, 1833, artículo 5° (cita y paráfrasis; ortografía original)."
-    }
-   ],
-   "enunciado": "¿Para sustentar cuál de las siguientes afirmaciones sirve como evidencia esta disposición?",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "La Constitución de 1833 declaró católica a la República y excluyó el ejercicio público de otras religiones. En 1865 una ley interpretativa permitió a los no católicos practicar su culto en edificios particulares y mantener escuelas privadas para sus hijos. ¿Qué cambio y qué continuidad muestra esta ley?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "Durante la organización de la República, la Iglesia católica perdió su reconocimiento oficial.",
+     "texto": "Separó la Iglesia del Estado y mantuvo la enseñanza católica obligatoria.",
      "correcta": false,
-     "explicacion": "El texto otorga reconocimiento oficial a la Iglesia católica."
+     "explicacion": "La separación entre la Iglesia y el Estado se estableció recién con la Constitución de 1925."
     },
     {
      "letra": "B",
-     "texto": "Al redactarse la Constitución, la mayoría de la población había abandonado la religión.",
+     "texto": "Prohibió las escuelas religiosas y mantuvo el culto público de todos los credos.",
      "correcta": false,
-     "explicacion": "Una norma sobre la religión oficial no permite concluir eso, y el contexto histórico lo contradice."
+     "explicacion": "La ley permitió escuelas privadas a los no católicos, y antes no existía culto público para todos."
     },
     {
      "letra": "C",
-     "texto": "Desde la Independencia, el Estado chileno garantizó la igualdad entre todos los cultos.",
+     "texto": "Impuso el registro civil y mantuvo a la Iglesia a cargo de los cementerios.",
      "correcta": false,
-     "explicacion": "La disposición excluye el ejercicio público de otras religiones."
+     "explicacion": "El registro civil y los cementerios laicos corresponden a leyes de la década de 1880."
     },
     {
      "letra": "D",
-     "texto": "En la primera mitad del siglo XIX, el Estado chileno no separaba el orden político del religioso.",
+     "texto": "Amplió la tolerancia hacia otros cultos y mantuvo la religión oficial.",
      "correcta": true,
-     "explicacion": "La Constitución fija una religión oficial y excluye el culto público de las demás. Eso prueba la unión entre Estado e Iglesia católica, que terminó recién con la Constitución de 1925."
+     "explicacion": "Los no católicos obtuvieron un espacio privado para su culto, pero el Estado siguió siendo católico. Fue un paso previo a las leyes laicas."
     }
    ],
    "hitos": [
@@ -1039,31 +1051,31 @@
    "unidad": "Chile durante el siglo XIX",
    "habilidad": "Pensamiento temporal y espacial",
    "fuentes": [],
-   "enunciado": "Tras la guerra del Pacífico, Chile incorporó las provincias salitreras. ¿Qué transformación produjo la explotación del salitre en el Estado chileno hasta la Primera Guerra Mundial?",
+   "enunciado": "Durante la guerra del Pacífico, el Congreso chileno discutió qué hacer con las salitreras de Tarapacá, que el Perú había nacionalizado en 1875. Para quedarse con ellas, el Estado debía asumir una deuda cercana a 4 millones de libras. En 1881 decidió entregarlas a particulares. ¿Qué razones ayudan a explicar esta decisión?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "Aumentó los ingresos fiscales por el impuesto a la exportación y amplió el gasto público.",
+     "texto": "El costo de la deuda y el rechazo a que el Estado fuera dueño de empresas.",
      "correcta": true,
-     "explicacion": "El impuesto a la exportación de salitre se volvió la principal entrada fiscal y financió ferrocarriles, escuelas y administración pública. También volvió al Estado dependiente de un solo producto."
+     "explicacion": "El país seguía en guerra y la suma era enorme. Además, predominaba la idea de que el Estado podía fomentar la economía, pero no poseer los medios de producción."
     },
     {
      "letra": "B",
-     "texto": "Trasladó la recaudación a los municipios y debilitó la presencia estatal en el norte.",
+     "texto": "La baja demanda mundial y el agotamiento de los yacimientos de Tarapacá.",
      "correcta": false,
-     "explicacion": "El impuesto lo recaudaba el fisco y el Estado amplió su presencia en el norte."
+     "explicacion": "El salitre estaba en expansión: las exportaciones se duplicaron en los primeros años de la década de 1880."
     },
     {
      "letra": "C",
-     "texto": "Redujo los ingresos fiscales por la estatización de las oficinas y frenó las obras públicas.",
+     "texto": "La presión de los sindicatos y la promesa de repartir las oficinas a los obreros.",
      "correcta": false,
-     "explicacion": "Las oficinas quedaron en manos privadas, con fuerte presencia británica, y las obras públicas aumentaron."
+     "explicacion": "En esos años no había sindicatos salitreros con ese peso, y las oficinas pasaron a empresarios."
     },
     {
      "letra": "D",
-     "texto": "Reemplazó las exportaciones por la industria pesada y eliminó la dependencia externa.",
+     "texto": "La exigencia del Perú de recuperar las salitreras y el fin de la ocupación.",
      "correcta": false,
-     "explicacion": "El salitre reforzó el modelo exportador y la dependencia del mercado externo."
+     "explicacion": "Chile mantuvo el control de Tarapacá, que el Perú le cedió por el Tratado de Ancón de 1883."
     }
    ],
    "hitos": [
@@ -1154,40 +1166,39 @@
    "fuentes": [
     {
      "tipo": "texto",
-     "texto": "«[…] nada tenemos que ver con esta fecha que se llama el aniversario de la independencia nacional, creemos necesario indicar al pueblo el verdadero significado de esta fecha, que en nuestro concepto sólo tienen razón de conmemorarla los burgueses, porque ellos, sublevados en 1810 contra la corona de España, conquistaron esta patria para gozarla ellos».",
-     "referencia": "Luis Emilio Recabarren, Ricos y pobres, conferencia en Rengo, 3 de septiembre de 1910."
+     "texto": "«La Junta Suprema sólo ha podido mandar en América en el único caso de que sus reinos y provincias hubiesen convenido en nombrar diputados que los representasen en la misma Junta […]».",
+     "referencia": "Catecismo político cristiano, 1810. Citado en Sergio Villalobos, Tradición y reforma en 1810. El texto se refiere a la junta formada en España tras la prisión del rey."
     }
    ],
-   "enunciado": "¿Qué interpretación de la Independencia sostiene el autor?",
+   "enunciado": "¿Qué principio político sostiene el autor de este escrito?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "Fue un proceso inconcluso porque España mantuvo su dominio político en Chile.",
+     "texto": "La autoridad de la metrópoli es válida por derecho de conquista.",
      "correcta": false,
-     "explicacion": "No cuestiona que se haya terminado el dominio español, sino a quién favoreció."
+     "explicacion": "El autor pone una condición para obedecer a la Junta. No reconoce un derecho de conquista."
     },
     {
      "letra": "B",
-     "texto": "Fue un proceso que benefició a un grupo social y no al conjunto del pueblo.",
+     "texto": "El poder solo es legítimo si los gobernados están representados.",
      "correcta": true,
-     "explicacion": "Recabarren afirma que la burguesía «conquistó esta patria» para sí misma, por lo que solo ella tendría motivos para celebrarla."
+     "explicacion": "La Junta española no podía mandar en América porque los americanos no habían elegido diputados que los representaran en ella."
     },
     {
      "letra": "C",
-     "texto": "Fue un proceso impulsado por los trabajadores contra la burguesía criolla.",
+     "texto": "Las provincias deben obedecer a todo gobierno que reemplace al rey.",
      "correcta": false,
-     "explicacion": "Según el texto, quienes se sublevaron fueron los burgueses."
+     "explicacion": "Afirma lo contrario: la Junta no podía mandar solo por ocupar el lugar del rey."
     },
     {
      "letra": "D",
-     "texto": "Fue un proceso que igualó las condiciones de vida de todas las clases sociales.",
+     "texto": "La monarquía debe ser sustituida por un gobierno militar en América.",
      "correcta": false,
-     "explicacion": "El autor sostiene que solo un grupo disfrutó de sus beneficios."
+     "explicacion": "El fragmento discute la representación. No propone un gobierno militar."
     }
    ],
    "hitos": [
-    "chile-junta",
-    "chile-organizacion"
+    "chile-junta"
    ]
   },
   {
@@ -1245,31 +1256,31 @@
    "unidad": "Chile durante el siglo XIX",
    "habilidad": "Pensamiento temporal y espacial",
    "fuentes": [],
-   "enunciado": "Entre fines del siglo XIX y comienzos del XX, miles de personas se desplazaron desde el campo hacia Santiago, Valparaíso y las oficinas salitreras. ¿Qué consecuencia tuvo este movimiento en las ciudades?",
+   "enunciado": "En 1910 había en Santiago unos 1.600 conventillos, donde vivían cerca de 75.000 personas. Sus piezas solían carecer de ventanas y alcantarillado. Aun así, arrendarlas era un gran negocio. ¿Qué factor explica esta situación?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "La población urbana disminuyó y las ciudades perdieron su importancia económica.",
+     "texto": "El Estado fijaba arriendos altos para financiar obras sanitarias.",
      "correcta": false,
-     "explicacion": "El desplazamiento hizo crecer las ciudades."
+     "explicacion": "No existía esa política. Los arriendos subían por la escasez de viviendas."
     },
     {
      "letra": "B",
-     "texto": "Los nuevos habitantes accedieron de inmediato a viviendas estables y servicios básicos.",
+     "texto": "Los trabajadores preferían vivir fuera de la ciudad y arrendar por temporadas.",
      "correcta": false,
-     "explicacion": "Predominaron los conventillos y ranchos, con malas condiciones sanitarias."
+     "explicacion": "Los conventillos alojaban de forma permanente a quienes llegaban a trabajar a la ciudad."
     },
     {
      "letra": "C",
-     "texto": "La planificación estatal distribuyó a la población de manera equilibrada en el territorio.",
+     "texto": "La ley obligaba a los dueños a mejorar las piezas antes de arrendarlas.",
      "correcta": false,
-     "explicacion": "No hubo una planificación de ese tipo. La población se concentró en pocos centros."
+     "explicacion": "La ley de habitaciones obreras de 1906 tuvo un efecto muy limitado."
     },
     {
      "letra": "D",
-     "texto": "El crecimiento urbano superó la oferta de viviendas y servicios, y agravó el hacinamiento.",
+     "texto": "La llegada de población aumentó la demanda por viviendas escasas.",
      "correcta": true,
-     "explicacion": "Las ciudades crecieron más rápido que su capacidad de alojar a la población. Conventillos, falta de alcantarillado y epidemias fueron parte de la llamada cuestión social."
+     "explicacion": "La migración desde el campo superó la oferta de viviendas. Los dueños podían subir los arriendos aunque las piezas fueran insalubres."
     }
    ],
    "hitos": [
@@ -2021,31 +2032,31 @@
    "unidad": "Chile a mediados del siglo XX",
    "habilidad": "Pensamiento temporal y espacial",
    "fuentes": [],
-   "enunciado": "La reforma agraria chilena comenzó con una ley de alcance limitado en 1962, se profundizó con la ley 16.640 de 1967 y aceleró las expropiaciones entre 1970 y 1973. ¿Cuál fue un efecto de este proceso en el mundo rural?",
+   "enunciado": "En 1967 se aprobaron dos leyes para el campo chileno: la 16.625, que facilitó la formación de sindicatos campesinos, y la 16.640, que amplió las causales para expropiar predios. ¿De qué manera se complementaban ambas leyes?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "La concentración de la propiedad agrícola en manos de los hacendados.",
+     "texto": "Una fijaba precios agrícolas y la otra abría el mercado a las importaciones.",
      "correcta": false,
-     "explicacion": "El proceso buscaba redistribuir la tierra de los grandes predios."
+     "explicacion": "Ninguna de las dos leyes tenía ese objetivo."
     },
     {
      "letra": "B",
-     "texto": "El debilitamiento del latifundio y de la autoridad de los terratenientes.",
+     "texto": "Una fortalecía la organización campesina y la otra permitía redistribuir la tierra.",
      "correcta": true,
-     "explicacion": "Las expropiaciones afectaron a los grandes predios y, junto con la sindicalización, alteraron las relaciones de autoridad propias de la hacienda."
+     "explicacion": "Los sindicatos dieron a los campesinos capacidad de negociar y presionar, mientras la expropiación cambiaba la propiedad de la tierra."
     },
     {
      "letra": "C",
-     "texto": "La disminución de la participación política de los trabajadores del campo.",
+     "texto": "Una devolvía predios a los hacendados y la otra limitaba las huelgas rurales.",
      "correcta": false,
-     "explicacion": "La participación aumentó mediante sindicatos, asentamientos y movilizaciones."
+     "explicacion": "La devolución de predios ocurrió después del Golpe de 1973."
     },
     {
      "letra": "D",
-     "texto": "La consolidación del inquilinaje como principal forma de trabajo agrícola.",
+     "texto": "Una promovía la migración a las ciudades y la otra vendía las tierras fiscales.",
      "correcta": false,
-     "explicacion": "El inquilinaje se debilitó junto con la hacienda tradicional."
+     "explicacion": "Las leyes buscaban transformar el campo, no trasladar a su población."
     }
    ],
    "hitos": [
@@ -2154,35 +2165,34 @@
    "unidad": "Dictadura militar y retorno a la democracia",
    "habilidad": "Pensamiento crítico",
    "fuentes": [],
-   "enunciado": "Durante la dictadura militar en Chile, miles de personas fueron detenidas, torturadas, ejecutadas o hechas desaparecer. Los tribunales rechazaron la mayoría de los recursos de amparo y agentes del Estado negaron las detenciones. ¿Por qué estos hechos se consideran violaciones sistemáticas a los derechos humanos?",
+   "enunciado": "La Comisión Nacional de Verdad y Reconciliación, creada en 1990, investigó las violaciones a los derechos humanos con resultado de muerte o desaparición. Podía reunir antecedentes e identificar a las víctimas, pero no tenía facultades judiciales. ¿Qué se desprende de estas atribuciones?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "Porque fueron una práctica extendida y organizada, realizada por agentes del Estado.",
+     "texto": "Podía establecer una verdad oficial, pero la sanción quedaba en los tribunales.",
      "correcta": true,
-     "explicacion": "El carácter sistemático se refiere a una práctica organizada, extendida y con participación del Estado, no a hechos aislados. La falta de protección judicial agravó la indefensión."
+     "explicacion": "La comisión reconoció hechos y víctimas en nombre del Estado. Juzgar y condenar a los responsables seguía siendo tarea de los jueces."
     },
     {
      "letra": "B",
-     "texto": "Porque se produjeron durante un enfrentamiento entre ejércitos de dos países.",
+     "texto": "Podía dictar condenas, pero su cumplimiento dependía de las Fuerzas Armadas.",
      "correcta": false,
-     "explicacion": "No hubo una guerra entre países. Fueron actos del Estado contra personas bajo su jurisdicción."
+     "explicacion": "No tenía facultades judiciales, por lo que no podía condenar."
     },
     {
      "letra": "C",
-     "texto": "Porque fueron autorizados por un Congreso que mantuvo sus funciones habituales.",
+     "texto": "Podía cerrar las causas judiciales, pero debía pagar una compensación.",
      "correcta": false,
-     "explicacion": "El Congreso Nacional fue clausurado en septiembre de 1973."
+     "explicacion": "Su informe no cerraba causas. Los antecedentes de posibles delitos se enviaban a los tribunales."
     },
     {
      "letra": "D",
-     "texto": "Porque fueron actos aislados de individuos que actuaron contra las órdenes recibidas.",
+     "texto": "Podía reformar la Constitución, pero necesitaba la aprobación de las víctimas.",
      "correcta": false,
-     "explicacion": "Los informes oficiales de verdad documentaron la acción de organismos del Estado, como la DINA."
+     "explicacion": "Reformar la Constitución corresponde a otros órganos. La comisión solo investigaba y proponía medidas."
     }
    ],
    "hitos": [
-    "chile-ddhh",
     "chile-rettig"
    ]
   },
@@ -2268,37 +2278,63 @@
    "id": "e1-56",
    "tema": "chile",
    "unidad": "Dictadura militar y retorno a la democracia",
-   "habilidad": "Pensamiento temporal y espacial",
-   "fuentes": [],
-   "enunciado": "El triunfo del No en 1988 condujo a las elecciones de 1989 y al gobierno de Patricio Aylwin desde 1990. Sin embargo, los senadores designados se mantuvieron hasta las reformas de 2005 y el sistema binominal se usó por última vez en 2013. ¿Qué característica de la transición chilena evidencian estos hechos?",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "tabla",
+     "filas": [
+      [
+       "Presidente o Presidenta",
+       "Años que duró su período"
+      ],
+      [
+       "Patricio Aylwin (1990-1994)",
+       "4"
+      ],
+      [
+       "Eduardo Frei Ruiz-Tagle (1994-2000)",
+       "6"
+      ],
+      [
+       "Ricardo Lagos (2000-2006)",
+       "6"
+      ],
+      [
+       "Michelle Bachelet (2006-2010)",
+       "4"
+      ]
+     ],
+     "referencia": "Elaboración propia. La duración del mandato se modificó en 1994 y en 2005."
+    }
+   ],
+   "enunciado": "Los cambios que muestra la tabla se hicieron sin reemplazar la Constitución de 1980. ¿Qué característica del período ejemplifican?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "El cambio de gobierno convivió con instituciones creadas por la dictadura.",
+     "texto": "La modificación gradual de las instituciones mediante reformas.",
      "correcta": true,
-     "explicacion": "La transición combinó cambio y continuidad: se recuperó la elección de autoridades, pero parte del diseño institucional de la Constitución de 1980 se modificó en forma gradual."
+     "explicacion": "El Congreso cambió la duración del mandato con reformas constitucionales. La Constitución de 1980 siguió vigente, pero con reglas distintas."
     },
     {
      "letra": "B",
-     "texto": "La derrota del Sí dio inicio a una nueva Constitución aprobada en 1990.",
+     "texto": "La libertad de cada Presidente para fijar la duración de su cargo.",
      "correcta": false,
-     "explicacion": "En 1989 se reformó la Constitución de 1980, pero no se reemplazó."
+     "explicacion": "El Presidente no podía decidirlo solo: se necesitaba una reforma aprobada por el Congreso."
     },
     {
      "letra": "C",
-     "texto": "El gobierno de Aylwin restableció las instituciones vigentes antes de 1973.",
+     "texto": "La interrupción de los gobiernos por crisis entre los poderes.",
      "correcta": false,
-     "explicacion": "No se restableció la Constitución de 1925. Se gobernó con la de 1980 reformada."
+     "explicacion": "Los cuatro terminaron su período en la fecha establecida."
     },
     {
      "letra": "D",
-     "texto": "La transición eliminó de inmediato todas las normas creadas por la dictadura.",
+     "texto": "La aplicación de las normas que regían antes del Golpe de Estado.",
      "correcta": false,
-     "explicacion": "Varias normas siguieron vigentes por quince años o más."
+     "explicacion": "Se reformó la Constitución de 1980. No se volvió a la de 1925."
     }
    ],
    "hitos": [
-    "chile-reformas89",
     "chile-aylwin",
     "chile-reformas2005"
    ]

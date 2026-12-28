@@ -128,31 +128,31 @@
      "referencia": "Tabla elaborada con cifras aproximadas de Simon Collier y William F. Sater, Historia de Chile, 1808-2017."
     }
    ],
-   "enunciado": "¿Qué factor explica que la crisis mundial de 1929 golpeara a Chile de la forma que muestra la tabla?",
+   "enunciado": "¿Qué afirmación se puede sostener a partir de los datos de la tabla?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "La abundancia de industrias que producían para el mercado interno.",
+     "texto": "Chile dejó de exportar cobre durante los años de la crisis.",
      "correcta": false,
-     "explicacion": "Una industria interna fuerte habría amortiguado la caída. La tabla muestra actividades exportadoras."
+     "explicacion": "Las exportaciones cayeron con fuerza, pero siguieron llegando a 33 millones de dólares."
     },
     {
      "letra": "B",
-     "texto": "La dependencia de las ventas de minerales al extranjero.",
+     "texto": "El empleo salitrero cayó en mayor proporción que las ventas de cobre.",
      "correcta": true,
-     "explicacion": "Cuando los países industriales dejaron de comprar, cayeron las exportaciones y con ellas el empleo minero."
+     "explicacion": "De 60.000 a 8.000 trabajadores hay una baja cercana a 87 %. De 111 a 33 millones, la baja es de alrededor de 70 %."
     },
     {
      "letra": "C",
-     "texto": "La nacionalización de las empresas mineras de capital extranjero.",
+     "texto": "Los trabajadores del salitre encontraron empleo en la minería del cobre.",
      "correcta": false,
-     "explicacion": "La nacionalización de la gran minería del cobre fue en 1971."
+     "explicacion": "La tabla no informa adónde fueron los trabajadores. Muchos quedaron cesantes y viajaron al centro del país."
     },
     {
      "letra": "D",
-     "texto": "La decisión del gobierno de prohibir la exportación de cobre.",
+     "texto": "La crisis afectó al salitre, pero no a las demás exportaciones.",
      "correcta": false,
-     "explicacion": "No hubo tal prohibición: cayeron la demanda y los precios."
+     "explicacion": "El valor de las exportaciones de cobre también disminuyó, según la primera fila de datos."
     }
    ],
    "hitos": [

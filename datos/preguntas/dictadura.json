@@ -94,7 +94,7 @@
    "id": "dictadura-03",
    "tema": "economia",
    "unidad": "Modelos de desarrollo y política económica",
-   "habilidad": "Análisis de fuentes de información",
+   "habilidad": "Pensamiento crítico",
    "fuentes": [
     {
      "tipo": "texto",
@@ -102,31 +102,31 @@
      "referencia": "Gabriel Salazar y Julio Pinto (eds.), Historia contemporánea de Chile, tomo III, 2002. Los autores se refieren al modelo neoliberal."
     }
    ],
-   "enunciado": "¿Qué medida aplicada en Chile desde 1973 es coherente con esta propuesta?",
+   "enunciado": "¿Qué objeción a esta propuesta habría planteado un defensor de la industrialización impulsada por la CORFO?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "La creación de empresas públicas para impulsar la industrialización.",
+     "texto": "El mercado interno debe quedar abierto a todos los productos extranjeros.",
      "correcta": false,
-     "explicacion": "Esa política corresponde al modelo desarrollista, con la CORFO desde 1939."
+     "explicacion": "La apertura era parte del modelo neoliberal. La industrialización se apoyaba en la protección."
     },
     {
      "letra": "B",
-     "texto": "La venta de empresas estatales y la liberación de precios.",
+     "texto": "Sin apoyo estatal, la industria nacional quedaría expuesta a rivales más fuertes.",
      "correcta": true,
-     "explicacion": "Ambas medidas reducen la intervención del Estado y dejan que la oferta y la demanda orienten la economía."
+     "explicacion": "La CORFO, creada en 1939, partía de la idea de que el Estado debía financiar y proteger el desarrollo industrial."
     },
     {
      "letra": "C",
-     "texto": "El aumento de los aranceles para proteger a la industria nacional.",
+     "texto": "Las empresas públicas deben venderse para reducir el gasto del Estado.",
      "correcta": false,
-     "explicacion": "Los aranceles bajaron de un promedio cercano a 70 % a 10 %."
+     "explicacion": "Vender empresas públicas coincide con la propuesta. No es una objeción."
     },
     {
      "letra": "D",
-     "texto": "La fijación estatal de los precios de los productos esenciales.",
+     "texto": "La economía debe depender solo de la exportación de materias primas.",
      "correcta": false,
-     "explicacion": "Fijar precios es una intervención estatal, contraria a la propuesta."
+     "explicacion": "La industrialización buscaba justamente reducir esa dependencia."
     }
    ],
    "hitos": [
@@ -137,7 +137,7 @@
      "Gabriel Salazar y Julio Pinto (eds.), Historia contemporánea de Chile, tomo III (LOM, 2002)"
     ],
     [
-     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 13"
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 10 y 13"
     ]
    ]
   },
@@ -281,44 +281,43 @@
    "unidad": "Dictadura militar y retorno a la democracia",
    "habilidad": "Pensamiento temporal y espacial",
    "fuentes": [],
-   "enunciado": "Desde mayo de 1983 se realizaron jornadas nacionales de protesta, con cacerolazos, paros y barricadas en las poblaciones, pese a la fuerte represión. ¿Qué importancia tuvieron en la historia de la dictadura?",
+   "enunciado": "En agosto de 1983 hubo muertos en una nueva jornada de protesta. Ese mismo mes, el ministro del Interior Sergio Onofre Jarpa se reunió con la Alianza Democrática, que agrupaba a partidos opositores. No hubo acuerdo sobre el fin del régimen. ¿Qué muestran estos hechos sobre la respuesta de la dictadura?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "Obligaron a Pinochet a renunciar y a llamar a elecciones ese mismo año.",
+     "texto": "Aceptó adelantar la elección presidencial que pedía la oposición.",
      "correcta": false,
-     "explicacion": "Pinochet siguió en el poder hasta marzo de 1990."
+     "explicacion": "Jarpa no aceptó el petitorio opositor y se mantuvieron los plazos de la Constitución de 1980."
     },
     {
      "letra": "B",
-     "texto": "Unieron a toda la oposición en torno a una misma estrategia política.",
+     "texto": "Reemplazó la represión por un gobierno compartido con la oposición.",
      "correcta": false,
-     "explicacion": "La oposición siguió dividida entre negociación, movilización y vía armada."
+     "explicacion": "La represión continuó y la oposición no entró al gobierno."
     },
     {
      "letra": "C",
-     "texto": "Expresaron el apoyo de los trabajadores a las reformas neoliberales.",
+     "texto": "Ignoró las protestas porque no alteraban la situación política.",
      "correcta": false,
-     "explicacion": "Las convocó una organización de trabajadores del cobre contra la política del régimen."
+     "explicacion": "El gobierno reprimió y también abrió conversaciones, señal de que las protestas lo presionaban."
     },
     {
      "letra": "D",
-     "texto": "Mostraron un descontento masivo y reactivaron la oposición pública.",
+     "texto": "Combinó el uso de la fuerza con una apertura política limitada.",
      "correcta": true,
-     "explicacion": "La crisis de 1982 y la falta de libertades llevaron a sindicatos y pobladores a movilizarse. Los partidos volvieron a actuar en público."
+     "explicacion": "El diálogo reconoció a la oposición como interlocutora, algo nuevo, pero la represión siguió y no cambió el itinerario del régimen."
     }
    ],
    "hitos": [
-    "chile-protestas",
-    "chile-crisis1982"
+    "chile-protestas"
    ],
    "respaldo": [
     [
-     "Memoria Chilena: Protestas nacionales",
-     "https://www.memoriachilena.gob.cl/602/w3-article-92408.html"
+     "Cristián Gazmuri, Historia de Chile 1891-1994 (RIL, 2012)"
     ],
     [
-     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 13"
+     "Memoria Chilena: Protestas nacionales",
+     "https://www.memoriachilena.gob.cl/602/w3-article-92408.html"
     ]
    ]
   },

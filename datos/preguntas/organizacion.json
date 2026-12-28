@@ -106,31 +106,31 @@
    "unidad": "Chile durante el siglo XIX",
    "habilidad": "Pensamiento temporal y espacial",
    "fuentes": [],
-   "enunciado": "En 1826 el Congreso dividió el país en ocho provincias, creó asambleas provinciales y discutió una Constitución federal. ¿Qué demanda política explica el apoyo que tuvieron estas ideas?",
+   "enunciado": "Las leyes federales de 1826 crearon asambleas provinciales, pero pocas llegaron a funcionar. Al mismo tiempo hubo desórdenes locales, indisciplina en el ejército y choques entre el Congreso y el Ejecutivo. ¿Qué permite explicar el fracaso de este ensayo político?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "El interés de los pelucones por fortalecer la autoridad presidencial.",
+     "texto": "La oposición del Congreso a discutir una Constitución federal.",
      "correcta": false,
-     "explicacion": "Los conservadores preferían un gobierno central fuerte y rechazaban el federalismo."
+     "explicacion": "El propio Congreso impulsó las leyes federales, influido por José Miguel Infante."
     },
     {
      "letra": "B",
-     "texto": "La intención de Chiloé de volver a depender de la Corona española.",
+     "texto": "La invasión de un ejército español que ocupó las provincias.",
      "correcta": false,
-     "explicacion": "Chiloé se incorporó a Chile en 1826, después de la derrota realista. No era una demanda federalista."
+     "explicacion": "Las últimas fuerzas españolas se rindieron en Chiloé en enero de 1826."
     },
     {
      "letra": "C",
-     "texto": "La exigencia de los campesinos de obtener tierras y derecho a voto.",
+     "texto": "La riqueza de las provincias, que hizo innecesario un gobierno común.",
      "correcta": false,
-     "explicacion": "El debate federal fue impulsado por grupos dirigentes. No incluía el reparto de tierras."
+     "explicacion": "Las provincias tenían pocos recursos y no buscaron separarse del país."
     },
     {
      "letra": "D",
-     "texto": "El deseo de las provincias de reducir el predominio de Santiago.",
+     "texto": "La inestabilidad del país, que impidió consolidar las nuevas instituciones.",
      "correcta": true,
-     "explicacion": "Concepción y Coquimbo desconfiaban de la capital y querían elegir autoridades y decidir sobre sus asuntos."
+     "explicacion": "Las asambleas necesitaban autoridad y orden para funcionar. El fracaso reforzó a quienes pedían un gobierno centralizado."
     }
    ],
    "hitos": [
@@ -304,40 +304,39 @@
    "unidad": "Chile durante el siglo XIX",
    "habilidad": "Pensamiento temporal y espacial",
    "fuentes": [],
-   "enunciado": "El 17 de abril de 1830 las fuerzas conservadoras de José Joaquín Prieto derrotaron a las de Ramón Freire en Lircay. ¿Qué consecuencia política tuvo esta batalla?",
+   "enunciado": "Después del triunfo conservador en Lircay, Portales reorganizó la Guardia Cívica, formada por artesanos y otros vecinos y mandada por oficiales de clase alta. A mediados de 1831 reunía unos 25.000 hombres, mientras el ejército regular rara vez pasaba de 3.000. ¿Qué objetivo político tenía esta medida?",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "Devolvió el gobierno a Bernardo O’Higgins tras su exilio en el Perú.",
+     "texto": "Preparar una expedición para recuperar el territorio de Chiloé.",
      "correcta": false,
-     "explicacion": "Sus partidarios apoyaron a los vencedores, pero O’Higgins nunca volvió a Chile."
+     "explicacion": "Chiloé ya se había incorporado a Chile en 1826."
     },
     {
      "letra": "B",
-     "texto": "Aseguró la aplicación de la Constitución liberal de 1828 por treinta años.",
+     "texto": "Entregar a los artesanos la dirección del gobierno y del Congreso.",
      "correcta": false,
-     "explicacion": "Los vencedores reemplazaron esa Constitución por la de 1833."
+     "explicacion": "Los artesanos eran soldados rasos. El mando seguía en manos de la clase alta."
     },
     {
      "letra": "C",
-     "texto": "Provocó la separación de Concepción y Coquimbo del resto del país.",
+     "texto": "Devolver a los generales liberales el control de las provincias.",
      "correcta": false,
-     "explicacion": "Ninguna provincia se separó. El poder se concentró en Santiago."
+     "explicacion": "Los liberales habían sido derrotados y la medida buscaba impedir su regreso."
     },
     {
      "letra": "D",
-     "texto": "Abrió paso a un orden centralizado y dirigido por los conservadores.",
+     "texto": "Contar con una fuerza capaz de frenar los alzamientos militares.",
      "correcta": true,
-     "explicacion": "La derrota liberal permitió a pelucones, estanqueros y o’higginistas gobernar y dictar después la Constitución de 1833."
+     "explicacion": "Era un contrapeso frente a un ejército que había intervenido en la política. En 1837 y 1851 ayudó a evitar la caída del gobierno."
     }
    ],
    "hitos": [
-    "chile-lircay",
-    "chile-const1833"
+    "chile-lircay"
    ],
    "respaldo": [
     [
-     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 2 y 3"
+     "Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 3"
     ],
     [
      "Memoria Chilena: Batalla de Lircay",
