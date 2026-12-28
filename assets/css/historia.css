@@ -72,3 +72,8 @@
 .procesos .nota a{display:inline-block;padding-block:4px}
 @media(max-width:860px){.ficha-cuerpo,.tres,.tramo{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.procesos li{grid-template-columns:minmax(0,1fr)}.relato p{font-size:17px}}
+/* Historiadores */
+.ficha-cuerpo h2.separa{margin-top:40px}
+.ficha-cuerpo .aviso:first-child{margin-top:0}
+.miradas dt{font-size:20px}
+.hechos cite{font-weight:700}

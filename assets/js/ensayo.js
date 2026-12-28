@@ -33,7 +33,7 @@ function tiempo() { const q = total() - st.seg; $('reloj').textContent = reloj(q
 function mostrar(foco) {
   const q = ens.preguntas[st.i], n = ens.preguntas.length;
   $('avance').textContent = `${Object.keys(st.resp).length} de ${n} respondidas`;
-  $('pregunta').innerHTML = `<p class="tema" style="--k:var(--${q.tema})">Pregunta ${st.i + 1} · ${TEMAS[q.tema]}</p>${dibujarPregunta(q, st.resp[q.id], false)}`;
+  $('pregunta').innerHTML = `<p class="tema" style="--k:var(--${q.tema})">Pregunta ${st.i + 1} · ${TEMAS[q.tema]}</p>${dibujarPregunta(q, st.resp[q.id], false, false)}`;
   $('ant').disabled = !st.i; $('sig').disabled = st.i === n - 1;
   const d = st.duda.includes(q.id);
   $('duda').setAttribute('aria-pressed', d); $('duda').textContent = d ? 'Quitar marca' : 'Marcar para revisar';

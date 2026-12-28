@@ -8,6 +8,7 @@
     ['/lineas-de-tiempo/', 'Líneas de tiempo'],
     ['/procesos/', 'Procesos'],
     ['/personajes/', 'Presidentes y personajes'],
+    ['/historiadores/', 'Historiadores'],
     ['/como-es-la-paes/', 'Cómo es la PAES'],
     ['/material-oficial/', 'Material oficial'],
     ['/mi-progreso/', 'Mi progreso']

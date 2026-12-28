@@ -1,5 +1,6 @@
 // Carga los bancos de preguntas, dibuja una pregunta y dibuja los resultados.
 import { esc, pct, TEMAS, porTema, barras, duracion } from './comun.js';
+import { enlacesAutores } from './autores.js';
 
 const RUTA = '/datos/preguntas/';
 const json = async u => { const r = await fetch(u); if (!r.ok) throw new Error(`${u}: ${r.status}`); return r.json(); };
@@ -15,16 +16,17 @@ export const errorCarga = el => { el.innerHTML = '<div class="aviso"><h3>No se p
 const clave = q => q.alternativas.find(a => a.correcta).letra;
 export const evaluar = (q, letra) => ({ id: q.id, tema: q.tema, unidad: q.unidad, letra: letra || null, ok: letra === clave(q) });
 
-function fuente(f) {
+// ayuda: enlaza a la ficha del historiador citado. En el ensayo con reloj se apaga hasta terminar.
+function fuente(f, ayuda) {
   const cuerpo = f.tipo === 'tabla'
     ? `<div class="tabla"><table><thead><tr>${f.filas[0].map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${f.filas.slice(1).map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
     : `<p>${esc(f.texto)}</p>`;
-  return `<figure class="fuente">${cuerpo}${f.referencia ? `<figcaption>${esc(f.referencia)}</figcaption>` : ''}</figure>`;
+  return `<figure class="fuente">${cuerpo}${f.referencia ? `<figcaption>${esc(f.referencia)}${ayuda ? enlacesAutores([f.referencia]) : ''}</figcaption>` : ''}</figure>`;
 }
 const respaldo = l => `<div class="respaldo"><b>De dónde sale</b><ul>${l.map(([t, u]) => `<li>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>` : esc(t)}</li>`).join('')}</ul></div>`;
 // revelada: muestra la clave, la explicación de cada alternativa y las fuentes que la respaldan.
-export function dibujarPregunta(q, letra, revelada) {
-  return q.fuentes.map(fuente).join('') + `<p class="enunciado">${esc(q.enunciado)}</p><div class="alts" role="group" aria-label="Alternativas">` +
+export function dibujarPregunta(q, letra, revelada, ayuda = true) {
+  return q.fuentes.map(f => fuente(f, ayuda)).join('') + `<p class="enunciado">${esc(q.enunciado)}</p><div class="alts" role="group" aria-label="Alternativas">` +
     q.alternativas.map(a => {
       const mia = a.letra === letra, nota = !revelada ? '' : a.correcta ? (mia ? 'Correcta, tu respuesta' : 'Correcta') : mia ? 'Tu respuesta' : '';
       const dentro = `<i>${a.letra}</i><span>${nota ? `<strong>${nota}</strong>` : ''}${esc(a.texto)}${revelada ? `<small>${esc(a.explicacion)}</small>` : ''}</span>`;

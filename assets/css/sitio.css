@@ -80,6 +80,8 @@ button:disabled{opacity:.4;cursor:default}
 .fuente{border-left:4px solid var(--tinta);padding:2px 0 2px 18px;margin:0 0 18px}
 .fuente p{margin-bottom:6px}
 .fuente figcaption{font-size:15px;color:var(--suave)}
+.autores{display:flex;flex-wrap:wrap;gap:0 18px}
+.autores a{display:inline-flex;align-items:center;min-height:44px;color:var(--tinta);font-weight:650}
 .tabla{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.35}
 th,td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid var(--linea);vertical-align:top}
