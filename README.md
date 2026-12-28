@@ -20,6 +20,10 @@ Importa el repositorio en https://vercel.com/new, deja «Framework Preset» en �
 | --- | --- |
 | Nombre del preu y menú | `assets/js/marco.js` |
 | Colores | inicio de `assets/css/sitio.css` |
+| Fichas de presidentes y personajes | `personajes/datos-presidentes.js` y `datos-personajes.js` |
+| Historias de vida | `personajes/datos-vidas.js` |
+| Procesos históricos | `procesos/datos-procesos.js` |
+| Temas para profundizar | `procesos/datos-temas.js` |
 | Preguntas | `datos/preguntas/` |
 | Hitos de las líneas de tiempo | `lineas-de-tiempo/datos-chile.js` y `datos-universal.js` |
 | Población, moneda, salario, salud y economía de Chile | `lineas-de-tiempo/indicadores-chile.js` |
@@ -38,6 +42,14 @@ Cada hito lleva sus fuentes en `fu`, una lista de `[nombre, enlace]`. Los libros
 Campos de cada pregunta: `id` (único, no se cambia nunca, porque el progreso lo usa), `tema` (`chile`, `mundo`, `ciudadania` o `economia`), `unidad`, `habilidad`, `fuentes`, `enunciado`, `alternativas` con su explicación y `hitos` de la línea de tiempo para repasar.
 
 No se publican preguntas de DEMRE, ni iguales ni parafraseadas. Solo se enlaza a su página.
+
+## Editar presidentes, personajes y procesos
+
+Los campos están explicados al inicio de cada archivo de datos. Las fichas, los procesos y la línea de tiempo se enlazan por `id`, así que no conviene cambiarlos. Después de editar, ejecuta `node herramientas/revisar-historia.mjs`, que avisa si un enlace apunta a algo que no existe o si falta una fuente.
+
+Las citas se escriben dentro del texto: `{1}` o `{1,3}` enlaza a la primera o a la primera y tercera fuente de la lista de esa ficha, proceso, tema o historia. El mismo revisor avisa si un párrafo no tiene cita o si una fuente quedó sin usar.
+
+Los textos son propios y citan sus fuentes. No se copian párrafos de libros ni de sitios.
 
 ## Lo que falta
 
