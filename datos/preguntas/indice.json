@@ -1,0 +1,6 @@
+{
+  "bancos": ["ensayo-01.json"],
+  "ensayos": [
+    { "id": "ensayo-01", "titulo": "Ensayo 1", "banco": "ensayo-01.json", "minutos": 120 }
+  ]
+}

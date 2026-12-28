@@ -1,0 +1,2709 @@
+{
+ "titulo": "Ensayo 1 PAES Historia y Ciencias Sociales",
+ "preguntas": [
+  {
+   "id": "e1-01",
+   "tema": "ciudadania",
+   "unidad": "Estado, democracia y ciudadanía",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En una comuna, el concejo municipal discute el uso de un terreno público. Antes de votar, el concejo recibe en audiencia a un club deportivo, a una comunidad indígena, a comerciantes y a una agrupación ambiental, y deja constancia escrita de las posturas que no fueron acogidas. ¿Qué principio de la democracia se expresa principalmente en este procedimiento?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La soberanía nacional, porque la comunidad resuelve directamente la materia.",
+     "correcta": false,
+     "explicacion": "La decisión la toma el concejo. Los grupos opinan, pero no resuelven."
+    },
+    {
+     "letra": "B",
+     "texto": "La alternancia en el poder, porque distintos grupos ejercen el gobierno local.",
+     "correcta": false,
+     "explicacion": "Los grupos son escuchados, pero no pasan a ejercer el gobierno de la comuna."
+    },
+    {
+     "letra": "C",
+     "texto": "La separación de poderes, porque se distribuyen las funciones del Estado.",
+     "correcta": false,
+     "explicacion": "El caso trata de la participación de la comunidad, no del reparto de funciones entre poderes."
+    },
+    {
+     "letra": "D",
+     "texto": "El pluralismo, porque se reconocen como legítimas posturas e intereses diversos.",
+     "correcta": true,
+     "explicacion": "Escuchar a grupos con intereses distintos y registrar las posturas minoritarias supone aceptar que todas son legítimas dentro del debate público. Eso define al pluralismo."
+    }
+   ],
+   "hitos": []
+  },
+  {
+   "id": "e1-02",
+   "tema": "ciudadania",
+   "unidad": "Estado, democracia y ciudadanía",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«La soberanía reside esencialmente en la Nación. Su ejercicio se realiza por el pueblo a través del plebiscito y de elecciones periódicas y, también, por las autoridades que esta Constitución establece».",
+     "referencia": "Constitución Política de la República de Chile, artículo 5°, inciso primero (fragmento)."
+    }
+   ],
+   "enunciado": "A partir del fragmento, ¿qué característica del sistema político chileno se puede inferir?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Reserva el ejercicio de la soberanía a las autoridades electas.",
+     "correcta": false,
+     "explicacion": "El fragmento señala en primer lugar que la soberanía la ejerce el pueblo."
+    },
+    {
+     "letra": "B",
+     "texto": "Subordina las elecciones a la decisión de los poderes del Estado.",
+     "correcta": false,
+     "explicacion": "Las elecciones aparecen como una forma en que el pueblo ejerce la soberanía, no como una concesión de los poderes."
+    },
+    {
+     "letra": "C",
+     "texto": "Somete todas las leyes a la aprobación directa de la ciudadanía.",
+     "correcta": false,
+     "explicacion": "Se nombra el plebiscito, pero no se dice que toda ley deba pasar por él."
+    },
+    {
+     "letra": "D",
+     "texto": "Combina la representación política con formas de decisión directa.",
+     "correcta": true,
+     "explicacion": "El texto menciona elecciones periódicas y autoridades, que corresponden a la representación, y también el plebiscito, que es un mecanismo de decisión directa."
+    }
+   ],
+   "hitos": [
+    "chile-const1980"
+   ]
+  },
+  {
+   "id": "e1-03",
+   "tema": "ciudadania",
+   "unidad": "Estado, democracia y ciudadanía",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En un país ficticio, el Presidente anuncia que no cumplirá una sentencia del tribunal supremo que anuló uno de sus decretos, y declara que «quien gana la elección no necesita permiso de los jueces». ¿Qué fundamento del Estado de derecho se vulnera en esta situación?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La sujeción de los gobernantes a la ley y al control de otros poderes.",
+     "correcta": true,
+     "explicacion": "En un Estado de derecho, el origen electoral de una autoridad no la exime de cumplir la ley ni las sentencias judiciales. El caso muestra el rechazo a ese límite."
+    },
+    {
+     "letra": "B",
+     "texto": "La obligación del Presidente de gobernar con los partidos de oposición.",
+     "correcta": false,
+     "explicacion": "Ninguna democracia exige gobernar con la oposición. El problema es incumplir un fallo."
+    },
+    {
+     "letra": "C",
+     "texto": "La elección de los jueces mediante el voto popular de los ciudadanos.",
+     "correcta": false,
+     "explicacion": "La elección popular de jueces no es un requisito del Estado de derecho ni se menciona en el caso."
+    },
+    {
+     "letra": "D",
+     "texto": "La facultad del Congreso para dictar leyes sin intervención del Ejecutivo.",
+     "correcta": false,
+     "explicacion": "El conflicto es entre el Presidente y un tribunal, no sobre la formación de leyes."
+    }
+   ],
+   "hitos": []
+  },
+  {
+   "id": "e1-04",
+   "tema": "ciudadania",
+   "unidad": "Institucionalidad democrática en Chile",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Un grupo de diputados sospecha que un ministerio entregó recursos públicos sin respetar los requisitos legales. Para conocer los antecedentes, la Cámara aprueba la creación de una comisión especial investigadora. ¿Qué atribución de la Cámara de Diputadas y Diputados se está ejerciendo?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Fiscalizar los actos del Gobierno.",
+     "correcta": true,
+     "explicacion": "La Constitución entrega a la Cámara, como atribución exclusiva, la fiscalización de los actos del Gobierno. Las comisiones investigadoras son una de sus herramientas."
+    },
+    {
+     "letra": "B",
+     "texto": "Controlar la constitucionalidad de las leyes.",
+     "correcta": false,
+     "explicacion": "Esa función corresponde al Tribunal Constitucional."
+    },
+    {
+     "letra": "C",
+     "texto": "Juzgar los delitos de los funcionarios.",
+     "correcta": false,
+     "explicacion": "Juzgar delitos corresponde a los tribunales de justicia. La Cámara reúne antecedentes y establece responsabilidades políticas."
+    },
+    {
+     "letra": "D",
+     "texto": "Administrar el presupuesto ministerial.",
+     "correcta": false,
+     "explicacion": "La ejecución del presupuesto corresponde al Ejecutivo."
+    }
+   ],
+   "hitos": [
+    "chile-reformas2005"
+   ]
+  },
+  {
+   "id": "e1-05",
+   "tema": "ciudadania",
+   "unidad": "Estado, democracia y ciudadanía",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [
+    {
+     "tipo": "tabla",
+     "filas": [
+      [
+       "Año",
+       "Cambio en el derecho a voto en Chile"
+      ],
+      [
+       "1874",
+       "La ley electoral presume que quien sabe leer y escribir tiene la renta exigida para votar"
+      ],
+      [
+       "1934",
+       "Se reconoce el voto femenino en elecciones municipales"
+      ],
+      [
+       "1949",
+       "Se reconoce el voto femenino en elecciones presidenciales y parlamentarias"
+      ],
+      [
+       "1970",
+       "Se reconoce el voto a las personas analfabetas y se rebaja la edad mínima a 18 años"
+      ]
+     ],
+     "referencia": "Tabla elaborada para este ensayo."
+    }
+   ],
+   "enunciado": "Considerando la tabla, ¿cuál de las siguientes afirmaciones interpreta correctamente la evolución del derecho a voto en Chile?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La universalidad del sufragio se alcanzó desde los inicios de la República.",
+     "correcta": false,
+     "explicacion": "La tabla muestra que aún en 1970 había grupos sin derecho a voto."
+    },
+    {
+     "letra": "B",
+     "texto": "La ampliación del cuerpo electoral fue gradual y eliminó sucesivas exclusiones.",
+     "correcta": true,
+     "explicacion": "Entre 1874 y 1970 se eliminan, en momentos distintos, barreras de renta, de sexo, de alfabetización y de edad. Es un cambio gradual y acumulativo."
+    },
+    {
+     "letra": "C",
+     "texto": "El requisito de alfabetización se eliminó antes que las restricciones por sexo.",
+     "correcta": false,
+     "explicacion": "Ocurrió al revés: el voto analfabeto se reconoció en 1970, después de 1949."
+    },
+    {
+     "letra": "D",
+     "texto": "El voto femenino se reconoció en un mismo momento para todas las elecciones.",
+     "correcta": false,
+     "explicacion": "Hubo quince años entre el voto municipal (1934) y el presidencial y parlamentario (1949)."
+    }
+   ],
+   "hitos": [
+    "chile-voto1934",
+    "chile-voto1949",
+    "chile-voto1970"
+   ]
+  },
+  {
+   "id": "e1-06",
+   "tema": "ciudadania",
+   "unidad": "Acceso a la justicia",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Una persona es detenida en la calle y llevada a un recinto policial. Pasan las horas y no se le informa el motivo, no existe orden judicial y tampoco fue sorprendida cometiendo un delito. Su familia quiere que un tribunal revise de inmediato la legalidad de la detención. ¿Qué acción judicial corresponde presentar?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Una demanda laboral, porque la detención impide asistir al trabajo.",
+     "correcta": false,
+     "explicacion": "Los tribunales laborales resuelven conflictos entre trabajadores y empleadores."
+    },
+    {
+     "letra": "B",
+     "texto": "Una acusación constitucional, porque está involucrado un agente del Estado.",
+     "correcta": false,
+     "explicacion": "La acusación constitucional la presenta la Cámara contra altas autoridades y no revisa detenciones."
+    },
+    {
+     "letra": "C",
+     "texto": "Un recurso de amparo, porque está afectada la libertad personal.",
+     "correcta": true,
+     "explicacion": "El recurso de amparo protege la libertad personal y la seguridad individual frente a detenciones que infringen la Constitución o las leyes."
+    },
+    {
+     "letra": "D",
+     "texto": "Un recurso de protección, porque está afectado el derecho de propiedad.",
+     "correcta": false,
+     "explicacion": "El caso trata de una privación de libertad, no de un daño a la propiedad."
+    }
+   ],
+   "hitos": []
+  },
+  {
+   "id": "e1-07",
+   "tema": "ciudadania",
+   "unidad": "Acceso a la justicia",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En el sistema procesal penal chileno, el Ministerio Público dirige la investigación de los delitos, mientras que los tribunales controlan las garantías y dictan sentencia. ¿Cuál es el principal propósito de separar estas funciones?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Permitir que el Gobierno decida qué delitos serán sancionados.",
+     "correcta": false,
+     "explicacion": "El Ministerio Público es autónomo y los tribunales son independientes del Gobierno."
+    },
+    {
+     "letra": "B",
+     "texto": "Trasladar a las víctimas la responsabilidad de reunir las pruebas.",
+     "correcta": false,
+     "explicacion": "La investigación la dirige el Ministerio Público, no las víctimas."
+    },
+    {
+     "letra": "C",
+     "texto": "Evitar que las personas imputadas cuenten con defensa durante el juicio.",
+     "correcta": false,
+     "explicacion": "El sistema garantiza la defensa. La separación de funciones refuerza esa garantía."
+    },
+    {
+     "letra": "D",
+     "texto": "Resguardar la imparcialidad de quien juzga respecto de quien investiga.",
+     "correcta": true,
+     "explicacion": "Si la misma persona investiga, acusa y juzga, llega al juicio con una postura ya formada. Separar esas funciones protege la imparcialidad y el derecho a un juicio justo."
+    }
+   ],
+   "hitos": [
+    "chile-justicia"
+   ]
+  },
+  {
+   "id": "e1-08",
+   "tema": "ciudadania",
+   "unidad": "Democracia en la sociedad de la información",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Dos días antes de una elección circula en redes sociales un video en que una candidata anuncia que retira su postulación. Horas después, un equipo de verificación demuestra que las imágenes fueron creadas con inteligencia artificial, pero el video ya superó el millón de reproducciones. ¿Qué riesgo para la democracia ilustra esta situación?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Que las candidaturas queden impedidas de usar plataformas digitales.",
+     "correcta": false,
+     "explicacion": "No se prohíbe el uso de plataformas. El problema es el contenido falso."
+    },
+    {
+     "letra": "B",
+     "texto": "Que la ciudadanía decida su voto a partir de información manipulada.",
+     "correcta": true,
+     "explicacion": "La democracia requiere que las personas puedan decidir con información confiable. Un contenido falso y masivo altera esa condición, aunque después sea desmentido."
+    },
+    {
+     "letra": "C",
+     "texto": "Que la verificación de datos reemplace al escrutinio de los votos.",
+     "correcta": false,
+     "explicacion": "La verificación revisó un video y no interviene en el recuento de votos."
+    },
+    {
+     "letra": "D",
+     "texto": "Que los medios tradicionales pierdan el derecho a cubrir elecciones.",
+     "correcta": false,
+     "explicacion": "El caso no menciona ninguna restricción a los medios."
+    }
+   ],
+   "hitos": []
+  },
+  {
+   "id": "e1-09",
+   "tema": "ciudadania",
+   "unidad": "Democracia en la sociedad de la información",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "Texto 1. «Las redes sociales abrieron la conversación pública. Hoy una junta de vecinos puede instalar un problema en la agenda nacional sin esperar que un canal de televisión le dé espacio».",
+     "referencia": ""
+    },
+    {
+     "tipo": "texto",
+     "texto": "Texto 2. «Las redes sociales amplifican a quienes ya tienen más seguidores y recursos. La conversación parece abierta, pero unos pocos siguen decidiendo de qué se habla».",
+     "referencia": "Textos ficticios elaborados para este ensayo."
+    }
+   ],
+   "enunciado": "Al comparar ambos textos, ¿en qué aspecto difieren sus autores?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "En la necesidad de que el Estado prohíba el uso político de las redes.",
+     "correcta": false,
+     "explicacion": "Ninguno de los textos propone prohibiciones."
+    },
+    {
+     "letra": "B",
+     "texto": "En la confiabilidad de las noticias que transmite la televisión.",
+     "correcta": false,
+     "explicacion": "El primer texto nombra la televisión, pero no evalúa si es confiable. El segundo no la menciona."
+    },
+    {
+     "letra": "C",
+     "texto": "En la existencia de una relación entre redes sociales y agenda pública.",
+     "correcta": false,
+     "explicacion": "Ambos textos reconocen que las redes se relacionan con los temas que se discuten."
+    },
+    {
+     "letra": "D",
+     "texto": "En el grado en que las redes sociales democratizan el debate público.",
+     "correcta": true,
+     "explicacion": "El primer texto sostiene que las redes permiten a grupos pequeños influir en la agenda. El segundo afirma que esa apertura es aparente porque la influencia sigue concentrada."
+    }
+   ],
+   "hitos": [
+    "universal-internet"
+   ]
+  },
+  {
+   "id": "e1-10",
+   "tema": "ciudadania",
+   "unidad": "Democracia en la sociedad de la información",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Una plataforma digital muestra a cada usuario publicaciones similares a las que ya ha aprobado antes. Un estudio escolar concluye que, tras varios meses, los participantes casi no recibían opiniones distintas a las propias. ¿Qué efecto sobre la vida democrática puede tener este funcionamiento?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Puede favorecer la polarización, al reducir el contacto con otras posturas.",
+     "correcta": true,
+     "explicacion": "La selección automática de contenidos afines reduce la exposición a ideas distintas. Eso dificulta comprender otras posturas y puede reforzar posiciones extremas."
+    },
+    {
+     "letra": "B",
+     "texto": "Puede eliminar la censura, al traspasar la edición de contenidos al Estado.",
+     "correcta": false,
+     "explicacion": "La selección la realiza la plataforma, no el Estado."
+    },
+    {
+     "letra": "C",
+     "texto": "Puede fortalecer la deliberación, al enfrentar argumentos contrapuestos.",
+     "correcta": false,
+     "explicacion": "El estudio señala que los participantes casi no recibían opiniones distintas."
+    },
+    {
+     "letra": "D",
+     "texto": "Puede asegurar la neutralidad, al entregar a todos la misma información.",
+     "correcta": false,
+     "explicacion": "Ocurre lo contrario: cada usuario recibe contenidos distintos según sus preferencias."
+    }
+   ],
+   "hitos": [
+    "universal-internet"
+   ]
+  },
+  {
+   "id": "e1-11",
+   "tema": "ciudadania",
+   "unidad": "Estado, democracia y ciudadanía",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "La Constitución asegura a todas las personas «la libertad de emitir opinión y la de informar, sin censura previa, en cualquier forma y por cualquier medio, sin perjuicio de responder de los delitos y abusos que se cometan en el ejercicio de estas libertades, en conformidad a la ley».",
+     "referencia": "Constitución Política de la República de Chile, artículo 19 N° 12 (fragmento)."
+    }
+   ],
+   "enunciado": "De acuerdo con el fragmento, ¿de qué manera se regula la libertad de expresión en Chile?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Se reserva la libertad de informar a quienes ejercen el periodismo como profesión.",
+     "correcta": false,
+     "explicacion": "El derecho se asegura a todas las personas, no a una profesión."
+    },
+    {
+     "letra": "B",
+     "texto": "Se garantiza una libertad absoluta, sin consecuencias legales para quien la ejerce.",
+     "correcta": false,
+     "explicacion": "El texto contempla responder por los delitos y abusos cometidos."
+    },
+    {
+     "letra": "C",
+     "texto": "Se exige autorización previa solo a los medios de comunicación masiva.",
+     "correcta": false,
+     "explicacion": "El texto excluye la censura previa «en cualquier forma y por cualquier medio»."
+    },
+    {
+     "letra": "D",
+     "texto": "Se permite sin control previo, con responsabilidad posterior por los abusos.",
+     "correcta": true,
+     "explicacion": "El fragmento prohíbe la censura previa y, a la vez, establece que quien cometa delitos o abusos al expresarse debe responder después ante la ley."
+    }
+   ],
+   "hitos": [
+    "chile-const1980"
+   ]
+  },
+  {
+   "id": "e1-12",
+   "tema": "ciudadania",
+   "unidad": "Institucionalidad democrática en Chile",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Un ministerio dicta un decreto para reorganizar un servicio público. Antes de que entre en vigencia, un organismo autónomo revisa si el decreto se ajusta a la Constitución y a las leyes, y lo devuelve por exceder las facultades del ministerio. ¿Qué institución chilena cumple esta función?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El Servicio Electoral.",
+     "correcta": false,
+     "explicacion": "Organiza y supervisa elecciones y plebiscitos."
+    },
+    {
+     "letra": "B",
+     "texto": "La Contraloría General de la República.",
+     "correcta": true,
+     "explicacion": "La Contraloría es un organismo autónomo que controla la legalidad de los actos de la Administración, entre otras vías, mediante el trámite de toma de razón."
+    },
+    {
+     "letra": "C",
+     "texto": "El Banco Central.",
+     "correcta": false,
+     "explicacion": "Su función se relaciona con la estabilidad de la moneda y de los pagos."
+    },
+    {
+     "letra": "D",
+     "texto": "El Consejo para la Transparencia.",
+     "correcta": false,
+     "explicacion": "Vela por el acceso a la información pública, no revisa la legalidad previa de los decretos."
+    }
+   ],
+   "hitos": []
+  },
+  {
+   "id": "e1-13",
+   "tema": "ciudadania",
+   "unidad": "Acceso a la justicia",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Una joven es imputada por un delito y no tiene dinero para pagar un abogado. El Estado le asigna una defensora que la representa durante todo el proceso. ¿Qué principio del sistema de justicia se busca asegurar con esta medida?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La inocencia definitiva de quienes carecen de recursos.",
+     "correcta": false,
+     "explicacion": "La defensa no determina el resultado del juicio. Solo garantiza las condiciones para enfrentarlo."
+    },
+    {
+     "letra": "B",
+     "texto": "La gratuidad de todos los servicios que entrega el Estado.",
+     "correcta": false,
+     "explicacion": "La medida se refiere a la defensa penal, no al conjunto de los servicios públicos."
+    },
+    {
+     "letra": "C",
+     "texto": "La igualdad de las personas al ejercer el derecho a defensa.",
+     "correcta": true,
+     "explicacion": "Sin defensa gratuita, solo podrían defenderse adecuadamente quienes tienen recursos. La defensa pública busca que la situación económica no determine el acceso a un juicio justo."
+    },
+    {
+     "letra": "D",
+     "texto": "La dependencia de los tribunales respecto de la defensa.",
+     "correcta": false,
+     "explicacion": "Los tribunales son independientes de quienes defienden y de quienes acusan."
+    }
+   ],
+   "hitos": [
+    "chile-justicia"
+   ]
+  },
+  {
+   "id": "e1-14",
+   "tema": "ciudadania",
+   "unidad": "Estado, democracia y ciudadanía",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [
+    {
+     "tipo": "tabla",
+     "filas": [
+      [
+       "Comuna",
+       "Tiempo medio de viaje al local de votación",
+       "Participación electoral"
+      ],
+      [
+       "A (urbana)",
+       "15 minutos",
+       "71%"
+      ],
+      [
+       "B (urbana)",
+       "20 minutos",
+       "69%"
+      ],
+      [
+       "C (rural)",
+       "55 minutos",
+       "56%"
+      ],
+      [
+       "D (rural)",
+       "90 minutos",
+       "44%"
+      ]
+     ],
+     "referencia": "Datos ficticios elaborados para este ensayo."
+    }
+   ],
+   "enunciado": "A partir de los datos, ¿qué relación entre territorio y participación se observa en estas comunas?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La distancia al local de votación disminuye a medida que aumenta la ruralidad.",
+     "correcta": false,
+     "explicacion": "En las comunas rurales el tiempo de viaje es mayor, no menor."
+    },
+    {
+     "letra": "B",
+     "texto": "Las comunas rurales superan en participación electoral a las comunas urbanas.",
+     "correcta": false,
+     "explicacion": "Las comunas rurales registran 56% y 44%, menos que las urbanas."
+    },
+    {
+     "letra": "C",
+     "texto": "La participación electoral es similar en todas, sin importar su ubicación.",
+     "correcta": false,
+     "explicacion": "Hay 27 puntos de diferencia entre la comuna A y la D."
+    },
+    {
+     "letra": "D",
+     "texto": "A mayor tiempo de viaje al local, menor es la participación electoral.",
+     "correcta": true,
+     "explicacion": "Al ordenar las comunas por tiempo de viaje (15, 20, 55 y 90 minutos), la participación baja en el mismo orden (71%, 69%, 56% y 44%)."
+    }
+   ],
+   "hitos": [
+    "chile-voto-actual"
+   ]
+  },
+  {
+   "id": "e1-15",
+   "tema": "ciudadania",
+   "unidad": "Estado, democracia y ciudadanía",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«Toda persona tiene derecho a participar en el gobierno de su país, directamente o por medio de representantes libremente escogidos. […] La voluntad del pueblo es la base de la autoridad del poder público».",
+     "referencia": "Declaración Universal de Derechos Humanos, artículo 21 (fragmentos), 1948."
+    }
+   ],
+   "enunciado": "¿Para respaldar cuál de los siguientes argumentos es pertinente utilizar esta fuente?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Un país debe reservar los cargos públicos a personas con estudios superiores.",
+     "correcta": false,
+     "explicacion": "El texto reconoce el derecho a participar a toda persona, sin exigir estudios."
+    },
+    {
+     "letra": "B",
+     "texto": "Un pueblo solo puede gobernarse mediante asambleas sin representantes.",
+     "correcta": false,
+     "explicacion": "El texto admite también la participación por medio de representantes."
+    },
+    {
+     "letra": "C",
+     "texto": "Un Estado debe adoptar una religión oficial para asegurar su unidad.",
+     "correcta": false,
+     "explicacion": "El fragmento no se refiere a la religión."
+    },
+    {
+     "letra": "D",
+     "texto": "Un gobierno impuesto por la fuerza carece de legitimidad democrática.",
+     "correcta": true,
+     "explicacion": "Si la autoridad del poder público se basa en la voluntad del pueblo, un gobierno que llega por la fuerza no cumple esa condición. La fuente sirve como evidencia de esa idea."
+    }
+   ],
+   "hitos": [
+    "universal-dudh"
+   ]
+  },
+  {
+   "id": "e1-16",
+   "tema": "mundo",
+   "unidad": "Estado-nación en América y Europa, siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«Una nación es un alma, un principio espiritual. […] Una está en el pasado, la otra en el presente. Una es la posesión en común de un rico legado de recuerdos; la otra es el consentimiento actual, el deseo de vivir juntos».",
+     "referencia": "Ernest Renan, ¿Qué es una nación?, conferencia en la Sorbona, 1882 (traducción propia)."
+    }
+   ],
+   "enunciado": "Según el fragmento, ¿en qué se fundamenta la existencia de una nación?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "En un origen racial común y en una lengua única.",
+     "correcta": false,
+     "explicacion": "El fragmento no menciona la raza ni la lengua. Funda la nación en recuerdos y voluntad."
+    },
+    {
+     "letra": "B",
+     "texto": "En unas fronteras naturales y en un ejército poderoso.",
+     "correcta": false,
+     "explicacion": "No hay referencias a la geografía ni a la fuerza militar."
+    },
+    {
+     "letra": "C",
+     "texto": "En una memoria compartida y en la voluntad de convivir.",
+     "correcta": true,
+     "explicacion": "Renan nombra dos elementos: el legado común de recuerdos, que está en el pasado, y el deseo de vivir juntos, que está en el presente."
+    },
+    {
+     "letra": "D",
+     "texto": "En una dinastía gobernante y en una religión oficial.",
+     "correcta": false,
+     "explicacion": "«Principio espiritual» alude a un vínculo colectivo, no a una religión ni a una casa real."
+    }
+   ],
+   "hitos": [
+    "universal-italia",
+    "universal-alemania"
+   ]
+  },
+  {
+   "id": "e1-17",
+   "tema": "chile",
+   "unidad": "Estado-nación en América y Europa, siglo XIX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Entre 1859 y 1871 se desarrollaron los principales episodios de las unificaciones de Italia y Alemania. ¿Qué proceso político se desarrollaba en Chile en esos mismos años?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El inicio de los gobiernos liberales y de las reformas al poder del Presidente.",
+     "correcta": true,
+     "explicacion": "La etapa liberal se inicia en 1861 y en 1871 se prohíbe la reelección presidencial inmediata. Ambos hechos son simultáneos a las unificaciones europeas."
+    },
+    {
+     "letra": "B",
+     "texto": "El predominio del Congreso sobre el Ejecutivo y la rotativa de los ministerios.",
+     "correcta": false,
+     "explicacion": "El período parlamentario comienza después de la guerra civil de 1891."
+    },
+    {
+     "letra": "C",
+     "texto": "La promulgación de las primeras leyes sociales y la elección de Arturo Alessandri.",
+     "correcta": false,
+     "explicacion": "Alessandri fue elegido en 1920 y las leyes sociales son de 1924."
+    },
+    {
+     "letra": "D",
+     "texto": "La instalación del primer Congreso Nacional y los inicios del proceso de independencia.",
+     "correcta": false,
+     "explicacion": "El primer Congreso se instaló en 1811, medio siglo antes."
+    }
+   ],
+   "hitos": [
+    "chile-reformas-lib",
+    "universal-italia",
+    "universal-alemania"
+   ]
+  },
+  {
+   "id": "e1-18",
+   "tema": "chile",
+   "unidad": "Estado-nación en América y Europa, siglo XIX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Durante la segunda mitad del siglo XIX, los Estados de Chile y Argentina avanzaron militarmente sobre territorios que permanecían bajo control indígena, como la Araucanía, la Pampa y la Patagonia. ¿Qué consecuencia tuvo este proceso en la organización del territorio?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La incorporación de esas tierras a la soberanía estatal y a la economía nacional.",
+     "correcta": true,
+     "explicacion": "La ocupación buscaba hacer efectiva la soberanía del Estado en todo el territorio reclamado y destinar esas tierras a la agricultura, la ganadería y la colonización, con el despojo de sus habitantes."
+    },
+    {
+     "letra": "B",
+     "texto": "El reconocimiento de Estados indígenas independientes en ambos lados de los Andes.",
+     "correcta": false,
+     "explicacion": "Ocurrió lo contrario: los pueblos indígenas perdieron la autonomía que conservaban."
+    },
+    {
+     "letra": "C",
+     "texto": "La devolución a España de las zonas que había dominado durante la Colonia.",
+     "correcta": false,
+     "explicacion": "España ya no gobernaba en la región, y gran parte de esas zonas nunca estuvo bajo su control efectivo."
+    },
+    {
+     "letra": "D",
+     "texto": "El traslado de las capitales nacionales hacia los nuevos espacios conquistados.",
+     "correcta": false,
+     "explicacion": "Santiago y Buenos Aires siguieron siendo las capitales."
+    }
+   ],
+   "hitos": [
+    "chile-araucania"
+   ]
+  },
+  {
+   "id": "e1-19",
+   "tema": "mundo",
+   "unidad": "Estado-nación en América y Europa, siglo XIX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "A mediados del siglo XIX, un periódico exige que el gobierno respete la libertad de imprenta, que los impuestos sean aprobados por un parlamento y que el comercio no dependa de permisos de la autoridad. ¿Con qué corriente de pensamiento se identifican estas demandas?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Con el absolutismo, por su defensa de la concentración del poder en el monarca.",
+     "correcta": false,
+     "explicacion": "Las demandas buscan limitar a la autoridad, no concentrar el poder en ella."
+    },
+    {
+     "letra": "B",
+     "texto": "Con el socialismo, por su defensa de la propiedad colectiva de los medios de producción.",
+     "correcta": false,
+     "explicacion": "El periódico pide libertad de comercio y no cuestiona la propiedad privada."
+    },
+    {
+     "letra": "C",
+     "texto": "Con el liberalismo, por su defensa de las libertades y de los límites al poder.",
+     "correcta": true,
+     "explicacion": "Libertad de expresión, control parlamentario y libertad de comercio son demandas propias del liberalismo político y económico del siglo XIX."
+    },
+    {
+     "letra": "D",
+     "texto": "Con el tradicionalismo, por su defensa de los privilegios de la nobleza y del clero.",
+     "correcta": false,
+     "explicacion": "No se defienden privilegios de estamentos, sino libertades y representación."
+    }
+   ],
+   "hitos": [
+    "universal-rev-liberales"
+   ]
+  },
+  {
+   "id": "e1-20",
+   "tema": "mundo",
+   "unidad": "Estado-nación en América y Europa, siglo XIX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "En 1820, 1830 y 1848 se produjeron oleadas revolucionarias en distintos lugares de Europa. Pese a sus diferencias, ¿qué elemento de continuidad se reconoce entre ellas?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El liderazgo de partidos comunistas organizados que buscaban instalar un Estado obrero.",
+     "correcta": false,
+     "explicacion": "El Manifiesto Comunista recién se publicó en 1848 y no existían partidos comunistas de masas."
+    },
+    {
+     "letra": "B",
+     "texto": "La alianza entre las monarquías y la burguesía para detener la expansión de la industria.",
+     "correcta": false,
+     "explicacion": "La burguesía liberal participó en el bando contrario a las monarquías restauradas."
+    },
+    {
+     "letra": "C",
+     "texto": "La oposición al orden de la Restauración, con demandas liberales, nacionales o ambas.",
+     "correcta": true,
+     "explicacion": "Las tres oleadas enfrentaron el orden monárquico restaurado después de 1815 con banderas liberales, nacionales o ambas. En 1848 se sumaron con más fuerza demandas democráticas y sociales."
+    },
+    {
+     "letra": "D",
+     "texto": "El propósito de restituir los derechos feudales eliminados durante la Revolución francesa.",
+     "correcta": false,
+     "explicacion": "Los revolucionarios rechazaban el Antiguo Régimen y sus privilegios."
+    }
+   ],
+   "hitos": [
+    "universal-viena",
+    "universal-rev-liberales"
+   ]
+  },
+  {
+   "id": "e1-21",
+   "tema": "mundo",
+   "unidad": "Estado-nación en América y Europa, siglo XIX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Durante el siglo XIX, muchos Estados europeos y americanos extendieron la escuela primaria pública, uniformaron la enseñanza de la lengua e incorporaron la historia patria a los programas. ¿De qué manera contribuyeron estas políticas a consolidar el Estado-nación?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Reforzaron la autonomía cultural de las regiones frente al gobierno central.",
+     "correcta": false,
+     "explicacion": "La uniformidad de la enseñanza redujo las diferencias regionales."
+    },
+    {
+     "letra": "B",
+     "texto": "Difundieron una identidad común entre poblaciones de costumbres diversas.",
+     "correcta": true,
+     "explicacion": "La escuela transmitió una lengua, unos símbolos y un relato histórico compartidos. Así ayudó a que poblaciones diversas se reconocieran como parte de una misma nación."
+    },
+    {
+     "letra": "C",
+     "texto": "Traspasaron a las comunidades locales el control de los contenidos escolares.",
+     "correcta": false,
+     "explicacion": "Fue el Estado el que definió los programas y los extendió por el territorio."
+    },
+    {
+     "letra": "D",
+     "texto": "Limitaron la alfabetización a los grupos que ya participaban en la política.",
+     "correcta": false,
+     "explicacion": "La escuela primaria pública amplió la alfabetización hacia nuevos sectores."
+    }
+   ],
+   "hitos": [
+    "chile-instr1860",
+    "universal-estados-latam"
+   ]
+  },
+  {
+   "id": "e1-22",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«La República es el sistema que hay que adoptar; ¿pero sabe cómo yo la entiendo para estos países? Un Gobierno fuerte, centralizador, cuyos hombres sean verdaderos modelos de virtud y patriotismo, y así enderezar a los ciudadanos por el camino del orden y de las virtudes. Cuando se hayan moralizado, venga el Gobierno completamente liberal, libre y lleno de ideales».",
+     "referencia": "Diego Portales, carta a José M. Cea, marzo de 1822."
+    }
+   ],
+   "enunciado": "¿Qué idea sobre la organización política se desprende de la carta?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La autoridad debe distribuirse entre las provincias para formar buenos ciudadanos.",
+     "correcta": false,
+     "explicacion": "Propone un gobierno «centralizador»."
+    },
+    {
+     "letra": "B",
+     "texto": "La libertad política debe esperar a que la ciudadanía adquiera virtudes cívicas.",
+     "correcta": true,
+     "explicacion": "Portales propone primero un gobierno fuerte que «enderece» a los ciudadanos y deja el gobierno «completamente liberal» para cuando se hayan moralizado."
+    },
+    {
+     "letra": "C",
+     "texto": "El gobierno liberal debe instaurarse de inmediato para corregir los vicios sociales.",
+     "correcta": false,
+     "explicacion": "El gobierno liberal vendría después de moralizar a los ciudadanos, no antes."
+    },
+    {
+     "letra": "D",
+     "texto": "La monarquía es el régimen más adecuado para mantener el orden en América.",
+     "correcta": false,
+     "explicacion": "El autor afirma que la República es el sistema que hay que adoptar."
+    }
+   ],
+   "hitos": [
+    "chile-lircay",
+    "chile-const1833"
+   ]
+  },
+  {
+   "id": "e1-23",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Entre 1823 y 1830, Chile ensayó distintas fórmulas de organización política. ¿Qué cambio introdujo la Constitución de 1833 respecto de esa etapa?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Creó un régimen democrático con sufragio para toda la población adulta.",
+     "correcta": false,
+     "explicacion": "El sufragio era censitario y masculino."
+    },
+    {
+     "letra": "B",
+     "texto": "Instauró un régimen parlamentario con un Presidente sin poder efectivo.",
+     "correcta": false,
+     "explicacion": "El predominio parlamentario se impuso en la práctica después de 1891."
+    },
+    {
+     "letra": "C",
+     "texto": "Estableció un régimen federal con asambleas provinciales autónomas.",
+     "correcta": false,
+     "explicacion": "El ensayo federal corresponde a 1826 y fue abandonado antes de 1833."
+    },
+    {
+     "letra": "D",
+     "texto": "Consolidó un régimen centralizado con un Presidente de amplios poderes.",
+     "correcta": true,
+     "explicacion": "Tras una etapa de proyectos diversos, entre ellos las leyes federales de 1826 y la Constitución liberal de 1828, la de 1833 fortaleció al Ejecutivo y estabilizó un orden centralista."
+    }
+   ],
+   "hitos": [
+    "chile-ensayos",
+    "chile-const1833"
+   ]
+  },
+  {
+   "id": "e1-24",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«La relijión de la República de Chile es la Católica, Apostólica, Romana», con exclusión del ejercicio público de cualquier otra.",
+     "referencia": "Constitución de la República de Chile, 1833, artículo 5° (cita y paráfrasis; ortografía original)."
+    }
+   ],
+   "enunciado": "¿Para sustentar cuál de las siguientes afirmaciones sirve como evidencia esta disposición?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Durante la organización de la República, la Iglesia católica perdió su reconocimiento oficial.",
+     "correcta": false,
+     "explicacion": "El texto otorga reconocimiento oficial a la Iglesia católica."
+    },
+    {
+     "letra": "B",
+     "texto": "Al redactarse la Constitución, la mayoría de la población había abandonado la religión.",
+     "correcta": false,
+     "explicacion": "Una norma sobre la religión oficial no permite concluir eso, y el contexto histórico lo contradice."
+    },
+    {
+     "letra": "C",
+     "texto": "Desde la Independencia, el Estado chileno garantizó la igualdad entre todos los cultos.",
+     "correcta": false,
+     "explicacion": "La disposición excluye el ejercicio público de otras religiones."
+    },
+    {
+     "letra": "D",
+     "texto": "En la primera mitad del siglo XIX, el Estado chileno no separaba el orden político del religioso.",
+     "correcta": true,
+     "explicacion": "La Constitución fija una religión oficial y excluye el culto público de las demás. Eso prueba la unión entre Estado e Iglesia católica, que terminó recién con la Constitución de 1925."
+    }
+   ],
+   "hitos": [
+    "chile-const1833",
+    "chile-laicas"
+   ]
+  },
+  {
+   "id": "e1-25",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Entre 1830 y 1870 aumentaron las exportaciones chilenas de plata, cobre y trigo, estas últimas con destinos como California y Australia. ¿Cómo se insertó la economía chilena en el comercio mundial de ese período?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Como potencia financiera, dedicada a prestar capitales a Europa.",
+     "correcta": false,
+     "explicacion": "Los capitales y préstamos venían principalmente del extranjero."
+    },
+    {
+     "letra": "B",
+     "texto": "Como exportadora de manufacturas, protegida de la competencia externa.",
+     "correcta": false,
+     "explicacion": "Chile importaba manufacturas, sobre todo desde Europa."
+    },
+    {
+     "letra": "C",
+     "texto": "Como exportadora de materias primas, dependiente de la demanda externa.",
+     "correcta": true,
+     "explicacion": "Chile vendía minerales y alimentos e importaba manufacturas. La apertura y el cierre de mercados como California mostraron cuánto dependía el país de factores externos."
+    },
+    {
+     "letra": "D",
+     "texto": "Como economía cerrada, orientada solo al abastecimiento interno.",
+     "correcta": false,
+     "explicacion": "El auge descrito se basó en las ventas al exterior."
+    }
+   ],
+   "hitos": [
+    "chile-plata",
+    "chile-trigo"
+   ]
+  },
+  {
+   "id": "e1-26",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Tras la guerra del Pacífico, Chile incorporó las provincias salitreras. ¿Qué transformación produjo la explotación del salitre en el Estado chileno hasta la Primera Guerra Mundial?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Aumentó los ingresos fiscales por el impuesto a la exportación y amplió el gasto público.",
+     "correcta": true,
+     "explicacion": "El impuesto a la exportación de salitre se volvió la principal entrada fiscal y financió ferrocarriles, escuelas y administración pública. También volvió al Estado dependiente de un solo producto."
+    },
+    {
+     "letra": "B",
+     "texto": "Trasladó la recaudación a los municipios y debilitó la presencia estatal en el norte.",
+     "correcta": false,
+     "explicacion": "El impuesto lo recaudaba el fisco y el Estado amplió su presencia en el norte."
+    },
+    {
+     "letra": "C",
+     "texto": "Redujo los ingresos fiscales por la estatización de las oficinas y frenó las obras públicas.",
+     "correcta": false,
+     "explicacion": "Las oficinas quedaron en manos privadas, con fuerte presencia británica, y las obras públicas aumentaron."
+    },
+    {
+     "letra": "D",
+     "texto": "Reemplazó las exportaciones por la industria pesada y eliminó la dependencia externa.",
+     "correcta": false,
+     "explicacion": "El salitre reforzó el modelo exportador y la dependencia del mercado externo."
+    }
+   ],
+   "hitos": [
+    "chile-pacifico",
+    "chile-salitre"
+   ]
+  },
+  {
+   "id": "e1-27",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "La guerra civil de 1891 suele explicarse por la negativa del Congreso a aprobar el presupuesto y la decisión del presidente Balmaceda de prorrogar el anterior. ¿Qué factor permite ampliar esa explicación hacia causas de más largo plazo?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La decisión de los países vencidos en 1883 de recuperar militarmente el salitre.",
+     "correcta": false,
+     "explicacion": "La guerra de 1891 fue un conflicto interno, no una invasión de Perú o Bolivia."
+    },
+    {
+     "letra": "B",
+     "texto": "La presión de un movimiento campesino organizado que exigía una reforma agraria.",
+     "correcta": false,
+     "explicacion": "No existía un movimiento campesino de ese tipo en 1891. La reforma agraria es un tema del siglo XX."
+    },
+    {
+     "letra": "C",
+     "texto": "La disputa prolongada entre el Ejecutivo y el Congreso por el poder político.",
+     "correcta": true,
+     "explicacion": "El conflicto por el presupuesto fue el detonante. Detrás había décadas de reformas para limitar al Presidente y rechazo a la intervención electoral del Ejecutivo."
+    },
+    {
+     "letra": "D",
+     "texto": "La intervención de las leyes sociales en las relaciones entre obreros y patrones.",
+     "correcta": false,
+     "explicacion": "Las leyes sociales se aprobaron en 1924, más de treinta años después."
+    }
+   ],
+   "hitos": [
+    "chile-guerra1891"
+   ]
+  },
+  {
+   "id": "e1-28",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Entre 1891 y 1925, el Congreso predominó sobre el Presidente mediante interpelaciones, censuras a los ministerios y retraso de las leyes periódicas. ¿Qué elemento de continuidad se reconoce entre este período y el anterior?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La estabilidad de los gabinetes ministeriales, sostenida por el Presidente.",
+     "correcta": false,
+     "explicacion": "La rotativa ministerial fue justamente un rasgo de este período."
+    },
+    {
+     "letra": "B",
+     "texto": "La exclusión de los partidos políticos, reemplazados por gobiernos militares.",
+     "correcta": false,
+     "explicacion": "Los partidos fueron protagonistas del período parlamentario."
+    },
+    {
+     "letra": "C",
+     "texto": "La vigencia de la Constitución de 1833, con una práctica política distinta.",
+     "correcta": true,
+     "explicacion": "El parlamentarismo chileno no nació de una nueva Constitución. Se mantuvo la de 1833, ya reformada, pero interpretada a favor del Congreso."
+    },
+    {
+     "letra": "D",
+     "texto": "La autoridad predominante del Presidente, reforzada por la guerra civil.",
+     "correcta": false,
+     "explicacion": "La derrota de Balmaceda debilitó al Presidente."
+    }
+   ],
+   "hitos": [
+    "chile-parlamentarismo",
+    "chile-const1833"
+   ]
+  },
+  {
+   "id": "e1-29",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«[…] nada tenemos que ver con esta fecha que se llama el aniversario de la independencia nacional, creemos necesario indicar al pueblo el verdadero significado de esta fecha, que en nuestro concepto sólo tienen razón de conmemorarla los burgueses, porque ellos, sublevados en 1810 contra la corona de España, conquistaron esta patria para gozarla ellos».",
+     "referencia": "Luis Emilio Recabarren, Ricos y pobres, conferencia en Rengo, 3 de septiembre de 1910."
+    }
+   ],
+   "enunciado": "¿Qué interpretación de la Independencia sostiene el autor?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Fue un proceso inconcluso porque España mantuvo su dominio político en Chile.",
+     "correcta": false,
+     "explicacion": "No cuestiona que se haya terminado el dominio español, sino a quién favoreció."
+    },
+    {
+     "letra": "B",
+     "texto": "Fue un proceso que benefició a un grupo social y no al conjunto del pueblo.",
+     "correcta": true,
+     "explicacion": "Recabarren afirma que la burguesía «conquistó esta patria» para sí misma, por lo que solo ella tendría motivos para celebrarla."
+    },
+    {
+     "letra": "C",
+     "texto": "Fue un proceso impulsado por los trabajadores contra la burguesía criolla.",
+     "correcta": false,
+     "explicacion": "Según el texto, quienes se sublevaron fueron los burgueses."
+    },
+    {
+     "letra": "D",
+     "texto": "Fue un proceso que igualó las condiciones de vida de todas las clases sociales.",
+     "correcta": false,
+     "explicacion": "El autor sostiene que solo un grupo disfrutó de sus beneficios."
+    }
+   ],
+   "hitos": [
+    "chile-junta",
+    "chile-organizacion"
+   ]
+  },
+  {
+   "id": "e1-30",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "Texto 1. «Me parece que no somos felices, se nota un malestar que no es de cierta clase de personas ni de ciertas regiones del país […]».",
+     "referencia": "Enrique Mac-Iver, Discurso sobre la crisis moral de la República, 1900 (fragmento)."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Texto 2. «Y si a los cien años de vida republicana, democrática y progresista como se le quiere llamar, existen estos antros de degeneración, ¿cómo se pretende asociar al pueblo a los regocijos del primer centenario?».",
+     "referencia": "Luis Emilio Recabarren, Ricos y pobres, 1910. El autor se refiere a los conventillos."
+    }
+   ],
+   "enunciado": "Considerando ambos textos, ¿en qué coinciden sus autores?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "En atribuir los problemas del país únicamente a las condiciones de la vivienda obrera.",
+     "correcta": false,
+     "explicacion": "Solo Recabarren se refiere a los conventillos. Mac-Iver habla de un malestar general."
+    },
+    {
+     "letra": "B",
+     "texto": "En proponer la revolución obrera como solución a los problemas de la República.",
+     "correcta": false,
+     "explicacion": "Ninguno de los fragmentos plantea una revolución. Mac-Iver era, además, un político radical."
+    },
+    {
+     "letra": "C",
+     "texto": "En celebrar los avances alcanzados durante los primeros cien años de vida republicana.",
+     "correcta": false,
+     "explicacion": "Ambos textos expresan una mirada crítica."
+    },
+    {
+     "letra": "D",
+     "texto": "En cuestionar la visión optimista sobre el progreso del país a comienzos del siglo XX.",
+     "correcta": true,
+     "explicacion": "Mac-Iver percibe un malestar extendido y Recabarren contrasta la celebración con la miseria de los conventillos. Los dos ponen en duda el relato de progreso de la época."
+    }
+   ],
+   "hitos": [
+    "chile-cuestion-social",
+    "chile-parlamentarismo"
+   ]
+  },
+  {
+   "id": "e1-31",
+   "tema": "chile",
+   "unidad": "Chile durante el siglo XIX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Entre fines del siglo XIX y comienzos del XX, miles de personas se desplazaron desde el campo hacia Santiago, Valparaíso y las oficinas salitreras. ¿Qué consecuencia tuvo este movimiento en las ciudades?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La población urbana disminuyó y las ciudades perdieron su importancia económica.",
+     "correcta": false,
+     "explicacion": "El desplazamiento hizo crecer las ciudades."
+    },
+    {
+     "letra": "B",
+     "texto": "Los nuevos habitantes accedieron de inmediato a viviendas estables y servicios básicos.",
+     "correcta": false,
+     "explicacion": "Predominaron los conventillos y ranchos, con malas condiciones sanitarias."
+    },
+    {
+     "letra": "C",
+     "texto": "La planificación estatal distribuyó a la población de manera equilibrada en el territorio.",
+     "correcta": false,
+     "explicacion": "No hubo una planificación de ese tipo. La población se concentró en pocos centros."
+    },
+    {
+     "letra": "D",
+     "texto": "El crecimiento urbano superó la oferta de viviendas y servicios, y agravó el hacinamiento.",
+     "correcta": true,
+     "explicacion": "Las ciudades crecieron más rápido que su capacidad de alojar a la población. Conventillos, falta de alcantarillado y epidemias fueron parte de la llamada cuestión social."
+    }
+   ],
+   "hitos": [
+    "chile-cuestion-social"
+   ]
+  },
+  {
+   "id": "e1-32",
+   "tema": "mundo",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Tras la Primera Guerra Mundial y, sobre todo, después de 1929, en varios países europeos se debilitó la confianza en la democracia liberal. ¿Qué combinación de factores explica mejor esta crisis?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La descolonización de África, la crisis del petróleo y el rearme nuclear.",
+     "correcta": false,
+     "explicacion": "Son procesos posteriores a la Segunda Guerra Mundial."
+    },
+    {
+     "letra": "B",
+     "texto": "El fortalecimiento de los parlamentos, el libre comercio y el desarme europeo.",
+     "correcta": false,
+     "explicacion": "Los parlamentos se debilitaron y aumentó el proteccionismo."
+    },
+    {
+     "letra": "C",
+     "texto": "El desempleo, el descontento de la posguerra y el temor a una revolución social.",
+     "correcta": true,
+     "explicacion": "La crisis fue multicausal. Se sumaron los efectos económicos de la guerra y de 1929, los resentimientos nacionales y el miedo de sectores medios y propietarios a una revolución como la rusa."
+    },
+    {
+     "letra": "D",
+     "texto": "El pleno empleo, la estabilidad monetaria y el fin de los conflictos nacionales.",
+     "correcta": false,
+     "explicacion": "Hubo desempleo masivo, inflación en varios países y fuertes tensiones nacionales."
+    }
+   ],
+   "hitos": [
+    "universal-crisis29",
+    "universal-fascismo",
+    "universal-nazismo"
+   ]
+  },
+  {
+   "id": "e1-33",
+   "tema": "mundo",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«[…] para el fascista, todo está en el Estado, y nada humano o espiritual existe, y mucho menos tiene valor, fuera del Estado. En tal sentido el fascismo es totalitario».",
+     "referencia": "Giovanni Gentile y Benito Mussolini, La doctrina del fascismo, 1932 (traducción propia)."
+    }
+   ],
+   "enunciado": "¿Qué relación entre individuo y Estado propone el fragmento?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El Estado debe intervenir solo en la economía y respetar la vida privada.",
+     "correcta": false,
+     "explicacion": "El texto incluye en el Estado todo lo «humano o espiritual», no solo la economía."
+    },
+    {
+     "letra": "B",
+     "texto": "El Estado existe para proteger los derechos previos del individuo.",
+     "correcta": false,
+     "explicacion": "Esa es la idea liberal, a la que el fascismo se opone."
+    },
+    {
+     "letra": "C",
+     "texto": "El individuo solo adquiere sentido y valor como parte del Estado.",
+     "correcta": true,
+     "explicacion": "Al afirmar que nada tiene valor fuera del Estado, el texto subordina al individuo y toda su vida al Estado."
+    },
+    {
+     "letra": "D",
+     "texto": "El individuo y el Estado deben desaparecer en una sociedad sin clases.",
+     "correcta": false,
+     "explicacion": "Esa es una meta del pensamiento marxista. El fascismo exalta el Estado."
+    }
+   ],
+   "hitos": [
+    "universal-fascismo"
+   ]
+  },
+  {
+   "id": "e1-34",
+   "tema": "mundo",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Un régimen ficticio de la década de 1930 prohíbe todos los partidos excepto el oficial, controla la prensa y la escuela, crea una policía secreta y organiza a niños y jóvenes en agrupaciones de culto al líder. ¿Por qué este régimen puede clasificarse como totalitario y no solo como autoritario?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Porque busca controlar, además de la política, la vida social y las ideas.",
+     "correcta": true,
+     "explicacion": "Un régimen autoritario restringe la participación política. El totalitario aspira además a dirigir la educación, la información, el tiempo libre y las creencias, como muestra el caso."
+    },
+    {
+     "letra": "B",
+     "texto": "Porque limita la competencia política, algo que no ocurre en los regímenes autoritarios.",
+     "correcta": false,
+     "explicacion": "Los regímenes autoritarios también limitan la competencia política, así que eso no los distingue."
+    },
+    {
+     "letra": "C",
+     "texto": "Porque llega al gobierno por medio de elecciones y mantiene la división de poderes.",
+     "correcta": false,
+     "explicacion": "El caso no menciona elecciones y la división de poderes es incompatible con el totalitarismo."
+    },
+    {
+     "letra": "D",
+     "texto": "Porque reduce el tamaño del Estado y deja la educación en manos de las familias.",
+     "correcta": false,
+     "explicacion": "El régimen descrito interviene en la escuela y en la formación de los jóvenes."
+    }
+   ],
+   "hitos": [
+    "universal-nazismo",
+    "universal-estalinismo"
+   ]
+  },
+  {
+   "id": "e1-35",
+   "tema": "mundo",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«Nuestra tarea primordial es poner a la gente a trabajar. […] Puede lograrse en parte mediante la contratación directa por el propio Gobierno, tratando la tarea como trataríamos la emergencia de una guerra. […] debe haber una estricta supervisión de toda la banca, los créditos y las inversiones».",
+     "referencia": "Franklin D. Roosevelt, discurso inaugural, 4 de marzo de 1933 (traducción propia)."
+    }
+   ],
+   "enunciado": "¿Qué cambio en el papel del Estado se expresa en este discurso?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El paso hacia un Estado que elimina la propiedad privada y planifica toda la economía.",
+     "correcta": false,
+     "explicacion": "Regular la banca y crear empleos no equivale a eliminar la propiedad privada."
+    },
+    {
+     "letra": "B",
+     "texto": "El paso hacia un Estado que interviene en el empleo y regula las finanzas.",
+     "correcta": true,
+     "explicacion": "Roosevelt propone contratar directamente a trabajadores y supervisar la banca. Es una intervención estatal frente a la Gran Depresión, propia del New Deal."
+    },
+    {
+     "letra": "C",
+     "texto": "El paso hacia un Estado que financia su economía mediante la expansión militar.",
+     "correcta": false,
+     "explicacion": "La guerra se usa como comparación para expresar urgencia, no como política económica."
+    },
+    {
+     "letra": "D",
+     "texto": "El paso hacia un Estado que reduce su acción y confía en el ajuste del mercado.",
+     "correcta": false,
+     "explicacion": "El discurso propone más acción del Gobierno, no menos."
+    }
+   ],
+   "hitos": [
+    "universal-new-deal",
+    "universal-bienestar"
+   ]
+  },
+  {
+   "id": "e1-36",
+   "tema": "mundo",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Los gobiernos de Lázaro Cárdenas en México, Getúlio Vargas en Brasil y Juan Domingo Perón en Argentina suelen estudiarse en conjunto como experiencias populistas. ¿Qué rasgo común permite agruparlos?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La entrega de los recursos naturales a empresas extranjeras para atraer capitales.",
+     "correcta": false,
+     "explicacion": "Predominó el nacionalismo económico, como en la nacionalización del petróleo mexicano de 1938."
+    },
+    {
+     "letra": "B",
+     "texto": "La incorporación de sectores populares bajo un líder nacionalista.",
+     "correcta": true,
+     "explicacion": "Con diferencias entre sí, los tres apelaron a las masas trabajadoras, otorgaron derechos sociales, impulsaron un discurso nacionalista y se organizaron en torno a un líder."
+    },
+    {
+     "letra": "C",
+     "texto": "La defensa del Estado liberal y la reducción de los derechos laborales.",
+     "correcta": false,
+     "explicacion": "Ampliaron los derechos laborales y la intervención estatal."
+    },
+    {
+     "letra": "D",
+     "texto": "La instauración de Estados socialistas aliados de la Unión Soviética.",
+     "correcta": false,
+     "explicacion": "Ninguno instauró un régimen socialista ni se alineó con la Unión Soviética."
+    }
+   ],
+   "hitos": [
+    "universal-populismos"
+   ]
+  },
+  {
+   "id": "e1-37",
+   "tema": "chile",
+   "unidad": "Primera mitad del siglo XX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "En 1939 se creó en Chile la Corporación de Fomento de la Producción (CORFO), que impulsó empresas de electricidad, acero y petróleo en los años siguientes. ¿Qué cambio respecto del modelo económico anterior a 1929 representa esta política?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El Estado dejó la inversión industrial en manos exclusivas de los privados.",
+     "correcta": false,
+     "explicacion": "La CORFO implicó una participación directa del Estado en la inversión."
+    },
+    {
+     "letra": "B",
+     "texto": "El Estado abandonó la minería para convertir al país en exportador agrícola.",
+     "correcta": false,
+     "explicacion": "El cobre siguió siendo central y el objetivo era industrializar."
+    },
+    {
+     "letra": "C",
+     "texto": "El Estado pasó a impulsar directamente la industrialización del país.",
+     "correcta": true,
+     "explicacion": "Antes de 1929 predominaba el crecimiento basado en exportar materias primas. La crisis mostró su fragilidad y el Estado asumió un papel activo en la industrialización."
+    },
+    {
+     "letra": "D",
+     "texto": "El Estado eliminó los aranceles para favorecer las manufacturas extranjeras.",
+     "correcta": false,
+     "explicacion": "Se protegió a la industria nacional frente a los productos importados."
+    }
+   ],
+   "hitos": [
+    "chile-corfo"
+   ]
+  },
+  {
+   "id": "e1-38",
+   "tema": "mundo",
+   "unidad": "Segunda mitad del siglo XX y nuevo orden internacional",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "La Organización de las Naciones Unidas se fundó en 1945 y proclamó la Declaración Universal de Derechos Humanos en 1948. ¿Qué relación existe entre estos hechos y la Segunda Guerra Mundial?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Respondieron a la necesidad de prevenir nuevas guerras y crímenes masivos.",
+     "correcta": true,
+     "explicacion": "La magnitud de la guerra y del Holocausto impulsó un orden internacional que resguardara la paz y reconociera derechos comunes a toda persona."
+    },
+    {
+     "letra": "B",
+     "texto": "Permitieron a los países derrotados definir las condiciones de la paz.",
+     "correcta": false,
+     "explicacion": "Las potencias vencedoras lideraron el nuevo orden."
+    },
+    {
+     "letra": "C",
+     "texto": "Buscaron restituir los imperios coloniales que la guerra había debilitado.",
+     "correcta": false,
+     "explicacion": "La Carta de la ONU reconoció la libre determinación y la organización fue un espacio para la descolonización."
+    },
+    {
+     "letra": "D",
+     "texto": "Dieron continuidad a la Sociedad de las Naciones por su éxito en evitar el conflicto.",
+     "correcta": false,
+     "explicacion": "La Sociedad de las Naciones no logró evitar la guerra y fue reemplazada."
+    }
+   ],
+   "hitos": [
+    "universal-onu",
+    "universal-dudh",
+    "universal-holocausto"
+   ]
+  },
+  {
+   "id": "e1-39",
+   "tema": "mundo",
+   "unidad": "Segunda mitad del siglo XX y nuevo orden internacional",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«Todos los pueblos tienen el derecho de libre determinación […]. La falta de preparación en el orden político, económico, social o educativo no deberá servir nunca de pretexto para retrasar la independencia».",
+     "referencia": "Asamblea General de la ONU, resolución 1514 (XV), 14 de diciembre de 1960 (fragmentos)."
+    }
+   ],
+   "enunciado": "¿Qué argumento utilizado por las potencias coloniales busca rebatir este documento?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Que las colonias generaban gastos superiores a sus beneficios económicos.",
+     "correcta": false,
+     "explicacion": "El documento no discute costos ni beneficios para las metrópolis."
+    },
+    {
+     "letra": "B",
+     "texto": "Que los pueblos colonizados aún no estaban preparados para gobernarse.",
+     "correcta": true,
+     "explicacion": "Al decir que la falta de preparación no puede ser un pretexto, la resolución responde a la idea de la tutela colonial, que justificaba aplazar la independencia."
+    },
+    {
+     "letra": "C",
+     "texto": "Que los territorios coloniales debían repartirse entre los países vecinos.",
+     "correcta": false,
+     "explicacion": "No hay referencia a un reparto. El tema es el retraso de la independencia."
+    },
+    {
+     "letra": "D",
+     "texto": "Que la independencia debía decidirse por medio de una guerra entre potencias.",
+     "correcta": false,
+     "explicacion": "El fragmento no se refiere a enfrentamientos entre potencias."
+    }
+   ],
+   "hitos": [
+    "universal-descolonizacion"
+   ]
+  },
+  {
+   "id": "e1-40",
+   "tema": "mundo",
+   "unidad": "Segunda mitad del siglo XX y nuevo orden internacional",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "India y Pakistán se independizaron en 1947, mientras que solo en 1960 lo hicieron diecisiete países africanos. Angola y Mozambique lo lograron en 1975. ¿Qué característica de la descolonización ilustran estos datos?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Fue un proceso de ritmo desigual, con momentos de aceleración y casos tardíos.",
+     "correcta": true,
+     "explicacion": "Entre 1947 y 1975 hubo décadas con pocos cambios, un año con muchas independencias y casos demorados, como los de las colonias portuguesas."
+    },
+    {
+     "letra": "B",
+     "texto": "Fue un proceso breve, terminado antes del comienzo de la Guerra Fría.",
+     "correcta": false,
+     "explicacion": "Se desarrolló en gran parte durante la Guerra Fría."
+    },
+    {
+     "letra": "C",
+     "texto": "Fue un proceso simultáneo, concretado en todos los continentes al terminar la guerra.",
+     "correcta": false,
+     "explicacion": "Hay casi treinta años entre la primera y la última fecha."
+    },
+    {
+     "letra": "D",
+     "texto": "Fue un proceso iniciado en África y extendido después hacia el continente asiático.",
+     "correcta": false,
+     "explicacion": "Los datos muestran independencias asiáticas en 1947, antes de la oleada africana de 1960."
+    }
+   ],
+   "hitos": [
+    "universal-descolonizacion"
+   ]
+  },
+  {
+   "id": "e1-41",
+   "tema": "mundo",
+   "unidad": "Segunda mitad del siglo XX y nuevo orden internacional",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«En el momento actual de la historia del mundo, casi todas las naciones deben elegir entre modos de vida alternativos. […] Creo que la política de los Estados Unidos debe ser apoyar a los pueblos libres que resisten los intentos de subyugación por minorías armadas o por presiones externas».",
+     "referencia": "Harry S. Truman, discurso ante el Congreso de Estados Unidos, 12 de marzo de 1947 (traducción propia)."
+    }
+   ],
+   "enunciado": "¿Qué característica de la Guerra Fría se reconoce en el discurso?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La defensa de la revolución armada como vía legítima de cambio político.",
+     "correcta": false,
+     "explicacion": "El texto rechaza la imposición por parte de «minorías armadas»."
+    },
+    {
+     "letra": "B",
+     "texto": "La búsqueda de neutralidad de Estados Unidos frente a los conflictos externos.",
+     "correcta": false,
+     "explicacion": "El discurso anuncia que Estados Unidos apoyará a otros pueblos."
+    },
+    {
+     "letra": "C",
+     "texto": "La cooperación entre las superpotencias para administrar los países liberados.",
+     "correcta": false,
+     "explicacion": "Se plantea una oposición, no una administración conjunta."
+    },
+    {
+     "letra": "D",
+     "texto": "La comprensión del mundo como una división entre dos sistemas opuestos.",
+     "correcta": true,
+     "explicacion": "Truman presenta el escenario mundial como una elección entre dos modos de vida y compromete el apoyo de su país a uno de ellos. Es la base de la política de contención."
+    }
+   ],
+   "hitos": [
+    "universal-guerra-fria"
+   ]
+  },
+  {
+   "id": "e1-42",
+   "tema": "mundo",
+   "unidad": "Segunda mitad del siglo XX y nuevo orden internacional",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Las guerras de Corea y Vietnam y los conflictos de Angola y Afganistán ocurrieron durante la Guerra Fría fuera del territorio de las dos superpotencias. ¿Qué dinámica del período explica esta localización?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Las superpotencias carecían de armamento para enfrentarse en su propio territorio.",
+     "correcta": false,
+     "explicacion": "Poseían los mayores arsenales del mundo."
+    },
+    {
+     "letra": "B",
+     "texto": "Las superpotencias acordaron repartirse esos países como colonias permanentes.",
+     "correcta": false,
+     "explicacion": "No existió ese acuerdo. Ambas competían por influencia en Estados formalmente independientes."
+    },
+    {
+     "letra": "C",
+     "texto": "Las superpotencias se mantuvieron al margen y dejaron actuar solo a la ONU.",
+     "correcta": false,
+     "explicacion": "Intervinieron con tropas, armas, asesores o financiamiento."
+    },
+    {
+     "letra": "D",
+     "texto": "Las superpotencias evitaron el choque directo y rivalizaron en otros países.",
+     "correcta": true,
+     "explicacion": "El riesgo de una guerra nuclear desalentó el enfrentamiento directo. La rivalidad se trasladó a regiones donde ambas apoyaban a bandos opuestos o intervenían en forma limitada."
+    }
+   ],
+   "hitos": [
+    "universal-corea",
+    "universal-vietnam"
+   ]
+  },
+  {
+   "id": "e1-43",
+   "tema": "mundo",
+   "unidad": "Segunda mitad del siglo XX y nuevo orden internacional",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En 1957 la Unión Soviética puso en órbita el Sputnik y en 1969 Estados Unidos llevó astronautas a la Luna. Ambos países difundieron estos logros por la prensa, el cine y la televisión. ¿Qué función cumplió la carrera espacial en la Guerra Fría?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Entregar a la ONU el control de la tecnología desarrollada en cada bloque.",
+     "correcta": false,
+     "explicacion": "Cada superpotencia conservó el control de su tecnología."
+    },
+    {
+     "letra": "B",
+     "texto": "Reducir el gasto público destinado a la investigación en ambos bloques.",
+     "correcta": false,
+     "explicacion": "Los programas espaciales exigieron enormes inversiones estatales."
+    },
+    {
+     "letra": "C",
+     "texto": "Demostrar ante el mundo la superioridad científica y cultural de cada sistema.",
+     "correcta": true,
+     "explicacion": "Los logros espaciales funcionaron como propaganda: mostraban capacidad tecnológica, con posibles usos militares, y presentaban cada modelo de sociedad como el más avanzado."
+    },
+    {
+     "letra": "D",
+     "texto": "Reemplazar la carrera armamentista por un proyecto científico compartido.",
+     "correcta": false,
+     "explicacion": "La carrera armamentista continuó y los programas espaciales compitieron entre sí."
+    }
+   ],
+   "hitos": [
+    "universal-guerra-fria"
+   ]
+  },
+  {
+   "id": "e1-44",
+   "tema": "mundo",
+   "unidad": "Segunda mitad del siglo XX y nuevo orden internacional",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«[…] a menos que las reformas sociales necesarias, incluidas la reforma agraria y la tributaria, se realicen libremente, a menos que ampliemos las oportunidades de todo nuestro pueblo […] nuestra alianza, nuestra revolución, nuestro sueño y nuestra libertad fracasarán. […] ¡Progreso sí, tiranía no!».",
+     "referencia": "John F. Kennedy, discurso sobre la Alianza para el Progreso, 13 de marzo de 1961 (traducción propia)."
+    }
+   ],
+   "enunciado": "Considerando el contexto latinoamericano de la época, ¿qué propósito político se infiere de este discurso?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apoyar la instalación de gobiernos socialistas mediante la reforma agraria.",
+     "correcta": false,
+     "explicacion": "La reforma agraria se propone como alternativa dentro de la democracia liberal."
+    },
+    {
+     "letra": "B",
+     "texto": "Promover reformas para evitar que se extendieran revoluciones como la cubana.",
+     "correcta": true,
+     "explicacion": "Dos años después de la Revolución cubana, Kennedy vincula las reformas con la libertad y opone el progreso a la «tiranía». Las reformas buscaban responder a la desigualdad por una vía no revolucionaria."
+    },
+    {
+     "letra": "C",
+     "texto": "Retirar a Estados Unidos de los asuntos económicos de América Latina.",
+     "correcta": false,
+     "explicacion": "Kennedy propone una alianza, es decir, mayor participación."
+    },
+    {
+     "letra": "D",
+     "texto": "Mantener sin cambios la propiedad de la tierra para proteger a los latifundistas.",
+     "correcta": false,
+     "explicacion": "El discurso considera necesaria la reforma agraria."
+    }
+   ],
+   "hitos": [
+    "universal-rev-cubana",
+    "universal-alianza"
+   ]
+  },
+  {
+   "id": "e1-45",
+   "tema": "mundo",
+   "unidad": "Segunda mitad del siglo XX y nuevo orden internacional",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En las décadas de 1960 y 1970, militares de varios países latinoamericanos fueron formados en la idea de que el principal enemigo ya no era un ejército extranjero, sino ciudadanos del propio país influidos por el comunismo. ¿Qué relación tuvo esta doctrina con las dictaduras de la región?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Impulsó la entrega del gobierno a los partidos de izquierda.",
+     "correcta": false,
+     "explicacion": "Consideraba a la izquierda como el enemigo interno."
+    },
+    {
+     "letra": "B",
+     "texto": "Justificó la represión de opositores en nombre de la seguridad del Estado.",
+     "correcta": true,
+     "explicacion": "La Doctrina de Seguridad Nacional trasladó la lógica de la guerra al interior de la sociedad. Al definir a los opositores como enemigos, dio un argumento para detenerlos, torturarlos o hacerlos desaparecer."
+    },
+    {
+     "letra": "C",
+     "texto": "Fortaleció el control de los tribunales civiles sobre las Fuerzas Armadas.",
+     "correcta": false,
+     "explicacion": "En las dictaduras, los controles civiles se debilitaron o dejaron de funcionar."
+    },
+    {
+     "letra": "D",
+     "texto": "Limitó la acción militar a la defensa de las fronteras nacionales.",
+     "correcta": false,
+     "explicacion": "La doctrina amplió la acción militar hacia la vida política interna."
+    }
+   ],
+   "hitos": [
+    "universal-dictaduras"
+   ]
+  },
+  {
+   "id": "e1-46",
+   "tema": "mundo",
+   "unidad": "Segunda mitad del siglo XX y nuevo orden internacional",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Considera los siguientes hechos: inicio de las reformas de Gorbachov (1985), caída del Muro de Berlín (1989) y disolución de la Unión Soviética (1991). ¿Qué interpretación de esta secuencia es correcta?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Las reformas para renovar el sistema soviético aceleraron su crisis y su disolución.",
+     "correcta": true,
+     "explicacion": "La perestroika y la glásnost buscaban salvar el sistema, pero permitieron expresar demandas políticas y nacionales. En seis años cayó el bloque oriental y se disolvió la URSS."
+    },
+    {
+     "letra": "B",
+     "texto": "Las reformas consolidaron el bloque oriental y extendieron la Guerra Fría por otra década.",
+     "correcta": false,
+     "explicacion": "El bloque se desintegró y la Guerra Fría terminó."
+    },
+    {
+     "letra": "C",
+     "texto": "La disolución de la Unión Soviética permitió la posterior caída del Muro de Berlín.",
+     "correcta": false,
+     "explicacion": "El Muro cayó en 1989 y la URSS se disolvió en 1991."
+    },
+    {
+     "letra": "D",
+     "texto": "La caída del Muro de Berlín motivó a Gorbachov a iniciar las reformas soviéticas.",
+     "correcta": false,
+     "explicacion": "Las reformas comenzaron en 1985, cuatro años antes de la caída del Muro."
+    }
+   ],
+   "hitos": [
+    "universal-perestroika",
+    "universal-fin-urss"
+   ]
+  },
+  {
+   "id": "e1-47",
+   "tema": "mundo",
+   "unidad": "Segunda mitad del siglo XX y nuevo orden internacional",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Los intercambios comerciales y culturales a larga distancia existen desde hace siglos. ¿Qué distingue a la globalización de fines del siglo XX de esos procesos anteriores?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El cierre de los mercados nacionales para proteger las industrias locales.",
+     "correcta": false,
+     "explicacion": "La tendencia dominante fue la apertura comercial."
+    },
+    {
+     "letra": "B",
+     "texto": "La mayor velocidad, volumen y extensión mundial de los intercambios.",
+     "correcta": true,
+     "explicacion": "La novedad no es el intercambio en sí, sino su velocidad, volumen y extensión. Internet, el transporte en contenedores y la liberalización comercial tras el fin de la Guerra Fría lo aceleraron."
+    },
+    {
+     "letra": "C",
+     "texto": "La desaparición de los Estados nacionales y de sus fronteras políticas.",
+     "correcta": false,
+     "explicacion": "Los Estados y sus fronteras siguen existiendo, aunque enfrentan nuevas presiones."
+    },
+    {
+     "letra": "D",
+     "texto": "La aparición por primera vez del comercio entre continentes distintos.",
+     "correcta": false,
+     "explicacion": "El comercio intercontinental existía al menos desde siglos antes."
+    }
+   ],
+   "hitos": [
+    "universal-globalizacion"
+   ]
+  },
+  {
+   "id": "e1-48",
+   "tema": "chile",
+   "unidad": "Chile a mediados del siglo XX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [
+    {
+     "tipo": "tabla",
+     "filas": [
+      [
+       "Censo",
+       "Población total",
+       "Población urbana",
+       "Población rural"
+      ],
+      [
+       "1952",
+       "5.932.995",
+       "60,7%",
+       "39,3%"
+      ],
+      [
+       "1960",
+       "7.374.115",
+       "68,2%",
+       "31,8%"
+      ],
+      [
+       "1970",
+       "8.884.768",
+       "75,1%",
+       "24,9%"
+      ]
+     ],
+     "referencia": "Elaboración propia a partir de cifras censales publicadas por Memoria Chilena."
+    }
+   ],
+   "enunciado": "¿Qué proceso de la sociedad chilena de mediados del siglo XX permite explicar la tendencia de la tabla?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El retorno de la población urbana al campo, que siguió a la expansión del latifundio.",
+     "correcta": false,
+     "explicacion": "La proporción de población rural disminuye en cada censo."
+    },
+    {
+     "letra": "B",
+     "texto": "La caída de la población total, que redujo la demanda de vivienda en las ciudades.",
+     "correcta": false,
+     "explicacion": "La población total aumentó en casi tres millones de personas."
+    },
+    {
+     "letra": "C",
+     "texto": "La migración desde el campo a la ciudad, que contribuyó a formar poblaciones precarias.",
+     "correcta": true,
+     "explicacion": "La población urbana pasó de 60,7% a 75,1% en dieciocho años. La migración rural contribuyó a ese aumento y a la falta de vivienda que originó tomas de terreno y poblaciones callampa."
+    },
+    {
+     "letra": "D",
+     "texto": "El equilibrio entre campo y ciudad, que mantuvo estable la distribución de la población.",
+     "correcta": false,
+     "explicacion": "La distribución cambió de forma sostenida a favor de las ciudades."
+    }
+   ],
+   "hitos": [
+    "chile-migracion",
+    "chile-la-victoria"
+   ]
+  },
+  {
+   "id": "e1-49",
+   "tema": "chile",
+   "unidad": "Chile a mediados del siglo XX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "En 1958 se estableció la cédula única electoral, en 1967 se amplió la sindicalización campesina y en 1970 se reconoció el voto de las personas analfabetas. ¿Qué proceso del siglo XX chileno expresan en conjunto estas medidas?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La democratización, por la incorporación de sectores antes excluidos o controlados.",
+     "correcta": true,
+     "explicacion": "La cédula única dificultó el cohecho y el control del voto campesino, la sindicalización dio organización a los trabajadores rurales y la reforma de 1970 sumó a quienes no sabían leer ni escribir."
+    },
+    {
+     "letra": "B",
+     "texto": "La despolitización, por la disminución del número de votantes y de organizaciones.",
+     "correcta": false,
+     "explicacion": "Aumentaron tanto los votantes como las organizaciones."
+    },
+    {
+     "letra": "C",
+     "texto": "La militarización, por el traspaso de las decisiones electorales a las Fuerzas Armadas.",
+     "correcta": false,
+     "explicacion": "Ninguna de las medidas entrega decisiones a las Fuerzas Armadas."
+    },
+    {
+     "letra": "D",
+     "texto": "La restauración oligárquica, por el refuerzo del poder electoral de los hacendados.",
+     "correcta": false,
+     "explicacion": "Estas medidas debilitaron la influencia de los hacendados sobre los campesinos."
+    }
+   ],
+   "hitos": [
+    "chile-cedula",
+    "chile-sind-campesina",
+    "chile-voto1970"
+   ]
+  },
+  {
+   "id": "e1-50",
+   "tema": "chile",
+   "unidad": "Chile a mediados del siglo XX",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "La reforma agraria chilena comenzó con una ley de alcance limitado en 1962, se profundizó con la ley 16.640 de 1967 y aceleró las expropiaciones entre 1970 y 1973. ¿Cuál fue un efecto de este proceso en el mundo rural?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La concentración de la propiedad agrícola en manos de los hacendados.",
+     "correcta": false,
+     "explicacion": "El proceso buscaba redistribuir la tierra de los grandes predios."
+    },
+    {
+     "letra": "B",
+     "texto": "El debilitamiento del latifundio y de la autoridad de los terratenientes.",
+     "correcta": true,
+     "explicacion": "Las expropiaciones afectaron a los grandes predios y, junto con la sindicalización, alteraron las relaciones de autoridad propias de la hacienda."
+    },
+    {
+     "letra": "C",
+     "texto": "La disminución de la participación política de los trabajadores del campo.",
+     "correcta": false,
+     "explicacion": "La participación aumentó mediante sindicatos, asentamientos y movilizaciones."
+    },
+    {
+     "letra": "D",
+     "texto": "La consolidación del inquilinaje como principal forma de trabajo agrícola.",
+     "correcta": false,
+     "explicacion": "El inquilinaje se debilitó junto con la hacienda tradicional."
+    }
+   ],
+   "hitos": [
+    "chile-agraria"
+   ]
+  },
+  {
+   "id": "e1-51",
+   "tema": "chile",
+   "unidad": "Dictadura militar y retorno a la democracia",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "Interpretación 1. El quiebre de 1973 se entiende ante todo por la polarización interna: los proyectos políticos se volvieron excluyentes y desapareció el espacio para los acuerdos.",
+     "referencia": ""
+    },
+    {
+     "tipo": "texto",
+     "texto": "Interpretación 2. El quiebre de 1973 se entiende ante todo por la acción de grupos económicos y del gobierno de Estados Unidos, que buscaron impedir la continuidad del proyecto de la Unidad Popular.",
+     "referencia": "Síntesis de posturas historiográficas, elaborada para este ensayo."
+    }
+   ],
+   "enunciado": "¿Cuál de las siguientes afirmaciones evalúa adecuadamente ambas interpretaciones?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Priorizan causas distintas de un mismo proceso y pueden contrastarse.",
+     "correcta": true,
+     "explicacion": "Una pone el acento en la dinámica política interna y la otra en la acción de grupos económicos y de una potencia extranjera. Son énfasis distintos que se evalúan según las fuentes que los respaldan."
+    },
+    {
+     "letra": "B",
+     "texto": "Demuestran que un proceso histórico admite una única explicación verdadera.",
+     "correcta": false,
+     "explicacion": "La existencia de ambas muestra que el pasado admite distintas explicaciones fundadas."
+    },
+    {
+     "letra": "C",
+     "texto": "Describen procesos diferentes, por lo que no es posible compararlas entre sí.",
+     "correcta": false,
+     "explicacion": "Ambas explican el mismo hecho: el quiebre de la democracia en 1973."
+    },
+    {
+     "letra": "D",
+     "texto": "Coinciden en la causa principal y solo difieren en la fecha de los hechos.",
+     "correcta": false,
+     "explicacion": "Difieren justamente en la causa principal y no discuten la fecha."
+    }
+   ],
+   "hitos": [
+    "chile-golpe"
+   ]
+  },
+  {
+   "id": "e1-52",
+   "tema": "chile",
+   "unidad": "Dictadura militar y retorno a la democracia",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "Texto 1. «[…] las Fuerzas Armadas han asumido el deber moral que la Patria les impone de destituir al Gobierno […] asumiendo el Poder por el solo lapso en que las circunstancias lo exijan».",
+     "referencia": "Junta de Gobierno, Bando N° 5, 11 de septiembre de 1973."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Texto 2. «Las Fuerzas Armadas y de Orden no fijan plazo a su gestión de Gobierno, porque la tarea de reconstruir moral, institucional y materialmente al país, requiere de una acción profunda y prolongada».",
+     "referencia": "Junta de Gobierno, Declaración de principios del Gobierno de Chile, 11 de marzo de 1974."
+    }
+   ],
+   "enunciado": "Al comparar ambos documentos, ¿qué cambio se observa en el planteamiento de la Junta?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Pasó de reconocer la legalidad del gobierno depuesto a cuestionar su origen electoral.",
+     "correcta": false,
+     "explicacion": "Los fragmentos no muestran ese cambio: el primero ya justifica la destitución."
+    },
+    {
+     "letra": "B",
+     "texto": "Pasó de presentar su gobierno como transitorio a plantearlo como una tarea sin plazo.",
+     "correcta": true,
+     "explicacion": "El bando habla de asumir el poder «por el solo lapso» necesario. Seis meses después, la declaración no fija plazo y anuncia una acción «profunda y prolongada»."
+    },
+    {
+     "letra": "C",
+     "texto": "Pasó de anunciar una transformación del país a proponer una pronta entrega del mando.",
+     "correcta": false,
+     "explicacion": "El cambio fue en sentido contrario, hacia una mayor permanencia."
+    },
+    {
+     "letra": "D",
+     "texto": "Pasó de rechazar la participación militar en el gobierno a considerarla necesaria.",
+     "correcta": false,
+     "explicacion": "El bando ya anunciaba que las Fuerzas Armadas asumían el poder."
+    }
+   ],
+   "hitos": [
+    "chile-golpe"
+   ]
+  },
+  {
+   "id": "e1-53",
+   "tema": "chile",
+   "unidad": "Dictadura militar y retorno a la democracia",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Durante la dictadura militar en Chile, miles de personas fueron detenidas, torturadas, ejecutadas o hechas desaparecer. Los tribunales rechazaron la mayoría de los recursos de amparo y agentes del Estado negaron las detenciones. ¿Por qué estos hechos se consideran violaciones sistemáticas a los derechos humanos?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Porque fueron una práctica extendida y organizada, realizada por agentes del Estado.",
+     "correcta": true,
+     "explicacion": "El carácter sistemático se refiere a una práctica organizada, extendida y con participación del Estado, no a hechos aislados. La falta de protección judicial agravó la indefensión."
+    },
+    {
+     "letra": "B",
+     "texto": "Porque se produjeron durante un enfrentamiento entre ejércitos de dos países.",
+     "correcta": false,
+     "explicacion": "No hubo una guerra entre países. Fueron actos del Estado contra personas bajo su jurisdicción."
+    },
+    {
+     "letra": "C",
+     "texto": "Porque fueron autorizados por un Congreso que mantuvo sus funciones habituales.",
+     "correcta": false,
+     "explicacion": "El Congreso Nacional fue clausurado en septiembre de 1973."
+    },
+    {
+     "letra": "D",
+     "texto": "Porque fueron actos aislados de individuos que actuaron contra las órdenes recibidas.",
+     "correcta": false,
+     "explicacion": "Los informes oficiales de verdad documentaron la acción de organismos del Estado, como la DINA."
+    }
+   ],
+   "hitos": [
+    "chile-ddhh",
+    "chile-rettig"
+   ]
+  },
+  {
+   "id": "e1-54",
+   "tema": "chile",
+   "unidad": "Dictadura militar y retorno a la democracia",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "Entre 1975 y 1981, la dictadura redujo aranceles, privatizó empresas, modificó la legislación laboral y creó un sistema de pensiones de capitalización individual. ¿Qué cambio representan estas medidas respecto del modelo vigente a mediados del siglo XX?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El paso de una legislación laboral flexible a una que fortaleció a los sindicatos.",
+     "correcta": false,
+     "explicacion": "El Plan Laboral de 1979 limitó el alcance de la negociación colectiva y de la huelga."
+    },
+    {
+     "letra": "B",
+     "texto": "El paso de una economía abierta al comercio exterior a una de industrialización protegida.",
+     "correcta": false,
+     "explicacion": "El cambio fue inverso: se redujo la protección a la industria nacional."
+    },
+    {
+     "letra": "C",
+     "texto": "El paso de un sistema de pensiones privado a uno administrado solo por el Estado.",
+     "correcta": false,
+     "explicacion": "Se crearon las AFP, entidades privadas de administración de fondos."
+    },
+    {
+     "letra": "D",
+     "texto": "El paso de un Estado promotor de la industria a un modelo centrado en el mercado.",
+     "correcta": true,
+     "explicacion": "El modelo anterior protegía la industria nacional y contaba con empresas públicas. Las reformas abrieron la economía, redujeron el papel empresarial del Estado y dieron más espacio a los privados."
+    }
+   ],
+   "hitos": [
+    "chile-neoliberal",
+    "chile-plan-laboral",
+    "chile-afp"
+   ]
+  },
+  {
+   "id": "e1-55",
+   "tema": "chile",
+   "unidad": "Dictadura militar y retorno a la democracia",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En la década de 1980 coincidieron la crisis económica de 1982, las jornadas de protesta desde 1983, la labor de organismos de derechos humanos y los acuerdos entre partidos opositores. ¿Cómo se relacionan estos factores con la recuperación de la democracia?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Actuaron en forma inmediata, al provocar la renuncia de la Junta durante 1983.",
+     "correcta": false,
+     "explicacion": "La Junta no renunció en 1983. El traspaso del mando fue en marzo de 1990."
+    },
+    {
+     "letra": "B",
+     "texto": "Actuaron a favor del régimen, al reforzar el apoyo a la continuidad de Pinochet.",
+     "correcta": false,
+     "explicacion": "La opción por su continuidad perdió el plebiscito de 1988."
+    },
+    {
+     "letra": "C",
+     "texto": "Actuaron por separado, ya que solo la crisis económica influyó en la salida del régimen.",
+     "correcta": false,
+     "explicacion": "El régimen siguió hasta 1990, y la salida pasó por la movilización y la organización política."
+    },
+    {
+     "letra": "D",
+     "texto": "Actuaron en conjunto, al desgastar al régimen y permitir que se articulara la oposición.",
+     "correcta": true,
+     "explicacion": "Ningún factor basta por sí solo. La crisis alimentó el descontento, las protestas lo hicieron visible, las denuncias presionaron al régimen y los acuerdos permitieron enfrentar unidos el plebiscito de 1988."
+    }
+   ],
+   "hitos": [
+    "chile-crisis1982",
+    "chile-protestas",
+    "chile-plebiscito88"
+   ]
+  },
+  {
+   "id": "e1-56",
+   "tema": "chile",
+   "unidad": "Dictadura militar y retorno a la democracia",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [],
+   "enunciado": "El triunfo del No en 1988 condujo a las elecciones de 1989 y al gobierno de Patricio Aylwin desde 1990. Sin embargo, los senadores designados se mantuvieron hasta las reformas de 2005 y el sistema binominal se usó por última vez en 2013. ¿Qué característica de la transición chilena evidencian estos hechos?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El cambio de gobierno convivió con instituciones creadas por la dictadura.",
+     "correcta": true,
+     "explicacion": "La transición combinó cambio y continuidad: se recuperó la elección de autoridades, pero parte del diseño institucional de la Constitución de 1980 se modificó en forma gradual."
+    },
+    {
+     "letra": "B",
+     "texto": "La derrota del Sí dio inicio a una nueva Constitución aprobada en 1990.",
+     "correcta": false,
+     "explicacion": "En 1989 se reformó la Constitución de 1980, pero no se reemplazó."
+    },
+    {
+     "letra": "C",
+     "texto": "El gobierno de Aylwin restableció las instituciones vigentes antes de 1973.",
+     "correcta": false,
+     "explicacion": "No se restableció la Constitución de 1925. Se gobernó con la de 1980 reformada."
+    },
+    {
+     "letra": "D",
+     "texto": "La transición eliminó de inmediato todas las normas creadas por la dictadura.",
+     "correcta": false,
+     "explicacion": "Varias normas siguieron vigentes por quince años o más."
+    }
+   ],
+   "hitos": [
+    "chile-reformas89",
+    "chile-aylwin",
+    "chile-reformas2005"
+   ]
+  },
+  {
+   "id": "e1-57",
+   "tema": "economia",
+   "unidad": "Formación económica: mercado y Estado",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Una helada destruye gran parte de la cosecha de paltas de la zona central. La cantidad de paltas que las personas quieren comprar a cada precio no cambia. Si los demás factores se mantienen constantes, ¿qué ocurre en este mercado?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La demanda disminuye y el precio de equilibrio tiende a bajar.",
+     "correcta": false,
+     "explicacion": "El enunciado señala que la demanda no cambia."
+    },
+    {
+     "letra": "B",
+     "texto": "La oferta disminuye y el precio de equilibrio tiende a subir.",
+     "correcta": true,
+     "explicacion": "La helada reduce la cantidad ofrecida a cada precio. Con la misma demanda, el producto se vuelve más escaso y su precio sube."
+    },
+    {
+     "letra": "C",
+     "texto": "La oferta aumenta y el precio de equilibrio tiende a bajar.",
+     "correcta": false,
+     "explicacion": "La pérdida de la cosecha reduce la oferta."
+    },
+    {
+     "letra": "D",
+     "texto": "La demanda aumenta y el precio de equilibrio tiende a subir.",
+     "correcta": false,
+     "explicacion": "El precio sube, pero por la menor oferta y no por un aumento de la demanda."
+    }
+   ],
+   "hitos": []
+  },
+  {
+   "id": "e1-58",
+   "tema": "economia",
+   "unidad": "Formación económica: mercado y Estado",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Tres empresas concentran casi toda la venta de un medicamento. Sus gerentes se reúnen en secreto y acuerdan subir los precios en las mismas fechas y no competir con ofertas. ¿Qué situación describe este caso?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Competencia perfecta, porque hay varias empresas en el mercado.",
+     "correcta": false,
+     "explicacion": "En competencia perfecta ninguna empresa puede fijar el precio ni existen estos acuerdos."
+    },
+    {
+     "letra": "B",
+     "texto": "Colusión, porque las empresas se ponen de acuerdo para no competir.",
+     "correcta": true,
+     "explicacion": "La colusión es un acuerdo entre competidores para fijar precios o repartirse el mercado. Perjudica a los consumidores y en Chile es sancionada por la legislación de libre competencia."
+    },
+    {
+     "letra": "C",
+     "texto": "Fijación estatal, porque los precios suben en las mismas fechas.",
+     "correcta": false,
+     "explicacion": "El acuerdo es entre empresas privadas, sin participación del Estado."
+    },
+    {
+     "letra": "D",
+     "texto": "Monopolio, porque una sola empresa controla la venta del producto.",
+     "correcta": false,
+     "explicacion": "Hay tres empresas. La situación de partida es un oligopolio."
+    }
+   ],
+   "hitos": []
+  },
+  {
+   "id": "e1-59",
+   "tema": "economia",
+   "unidad": "Formación económica: mercado y Estado",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Durante varios meses, los precios de alimentos, arriendos y transporte suben en forma generalizada. Ante esto, el Banco Central eleva la tasa de interés. ¿Qué efecto busca principalmente con esta medida?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Fijar por ley el precio de los alimentos para evitar nuevas alzas.",
+     "correcta": false,
+     "explicacion": "El Banco Central no fija los precios de los productos."
+    },
+    {
+     "letra": "B",
+     "texto": "Aumentar los impuestos para financiar un mayor gasto fiscal.",
+     "correcta": false,
+     "explicacion": "Los impuestos se establecen por ley y no dependen del Banco Central."
+    },
+    {
+     "letra": "C",
+     "texto": "Abaratar el crédito para aumentar el consumo y reactivar la economía.",
+     "correcta": false,
+     "explicacion": "Subir la tasa encarece el crédito. Lo descrito correspondería a bajarla."
+    },
+    {
+     "letra": "D",
+     "texto": "Encarecer el crédito para moderar el gasto y contener la inflación.",
+     "correcta": true,
+     "explicacion": "Con créditos más caros, hogares y empresas tienden a gastar e invertir menos. La menor demanda ayuda a frenar el alza general de precios."
+    }
+   ],
+   "hitos": []
+  },
+  {
+   "id": "e1-60",
+   "tema": "economia",
+   "unidad": "Formación económica: mercado y Estado",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "«[…] a él le corresponde asumir directamente sólo aquellas funciones que las sociedades intermedias o particulares no están en condiciones de cumplir adecuadamente».",
+     "referencia": "Junta de Gobierno, Declaración de principios del Gobierno de Chile, 11 de marzo de 1974. El fragmento se refiere al Estado."
+    }
+   ],
+   "enunciado": "¿Qué relación entre Estado y mercado se deriva del principio descrito en el fragmento?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El Estado dirige la producción y los privados cumplen las metas que este fija.",
+     "correcta": false,
+     "explicacion": "Eso corresponde a una economía de planificación central."
+    },
+    {
+     "letra": "B",
+     "texto": "El Estado abandona toda función, incluidas la defensa y las relaciones exteriores.",
+     "correcta": false,
+     "explicacion": "El texto reconoce que hay funciones que el Estado debe asumir directamente."
+    },
+    {
+     "letra": "C",
+     "texto": "El Estado actúa en forma subsidiaria cuando los privados no pueden cumplir una función.",
+     "correcta": true,
+     "explicacion": "El texto limita la acción directa del Estado a lo que los particulares no pueden hacer bien. Es el principio de subsidiariedad, que sirvió de base al modelo económico de la dictadura."
+    },
+    {
+     "letra": "D",
+     "texto": "El Estado y los privados producen los mismos bienes para competir entre ellos.",
+     "correcta": false,
+     "explicacion": "El fragmento reserva al Estado lo que los particulares no pueden cumplir."
+    }
+   ],
+   "hitos": [
+    "chile-neoliberal",
+    "chile-const1980"
+   ]
+  },
+  {
+   "id": "e1-61",
+   "tema": "economia",
+   "unidad": "Modelos de desarrollo y política económica",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [
+    {
+     "tipo": "tabla",
+     "filas": [
+      [
+       "Característica",
+       "Modelo 1",
+       "Modelo 2"
+      ],
+      [
+       "Motor del crecimiento",
+       "Producción industrial para el mercado interno",
+       "Exportaciones con ventajas comparativas"
+      ],
+      [
+       "Aranceles",
+       "Altos",
+       "Bajos"
+      ],
+      [
+       "Papel del Estado",
+       "Empresario y promotor",
+       "Regulador y subsidiario"
+      ]
+     ],
+     "referencia": "Tabla elaborada para este ensayo."
+    }
+   ],
+   "enunciado": "¿A qué períodos de la historia económica de Chile corresponden los modelos 1 y 2, respectivamente?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A las décadas de 1940 a 1960 y al período posterior a 1975.",
+     "correcta": true,
+     "explicacion": "El modelo 1 es la industrialización por sustitución de importaciones, impulsada desde la CORFO. El modelo 2 es el neoliberal, aplicado desde mediados de la década de 1970."
+    },
+    {
+     "letra": "B",
+     "texto": "Al período posterior a 1975 y al ciclo del salitre.",
+     "correcta": false,
+     "explicacion": "Desde 1975 se redujeron los aranceles, al contrario del modelo 1."
+    },
+    {
+     "letra": "C",
+     "texto": "A las décadas de 1940 a 1960 y al gobierno de la Unidad Popular.",
+     "correcta": false,
+     "explicacion": "La Unidad Popular amplió el área estatal de la economía, al contrario del modelo 2."
+    },
+    {
+     "letra": "D",
+     "texto": "Al ciclo del salitre y a las décadas de 1940 a 1960.",
+     "correcta": false,
+     "explicacion": "El ciclo del salitre se basó en exportar una materia prima, no en la industria para el mercado interno."
+    }
+   ],
+   "hitos": [
+    "chile-corfo",
+    "chile-neoliberal"
+   ]
+  },
+  {
+   "id": "e1-62",
+   "tema": "economia",
+   "unidad": "Modelos de desarrollo y política económica",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "En una bahía operan varias industrias que generan empleo y contribuyen al crecimiento del país. Sus emisiones provocan intoxicaciones en las escuelas cercanas y afectan la pesca artesanal, costos que las empresas no pagan. ¿Qué concepto permite analizar este problema?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Escasez relativa, porque los recursos son insuficientes para cubrir las necesidades.",
+     "correcta": false,
+     "explicacion": "La escasez es un problema económico general y no explica quién paga el daño."
+    },
+    {
+     "letra": "B",
+     "texto": "Desarrollo sostenible, porque el crecimiento compensa los efectos ambientales.",
+     "correcta": false,
+     "explicacion": "El desarrollo sostenible exige equilibrar crecimiento, equidad y ambiente. El caso muestra lo contrario."
+    },
+    {
+     "letra": "C",
+     "texto": "Externalidad negativa, porque terceros asumen costos de una actividad que no realizan.",
+     "correcta": true,
+     "explicacion": "Las familias y los pescadores pagan con su salud y sus ingresos un costo que no está incluido en el precio de lo producido. Eso es una externalidad negativa y suele justificar la regulación ambiental."
+    },
+    {
+     "letra": "D",
+     "texto": "Ventaja comparativa, porque la zona produce a menor costo que otros lugares.",
+     "correcta": false,
+     "explicacion": "El concepto explica la especialización comercial, no los daños a terceros."
+    }
+   ],
+   "hitos": [
+    "universal-ambiente"
+   ]
+  },
+  {
+   "id": "e1-63",
+   "tema": "economia",
+   "unidad": "Derechos laborales",
+   "habilidad": "Pensamiento temporal y espacial",
+   "fuentes": [
+    {
+     "tipo": "tabla",
+     "filas": [
+      [
+       "Año",
+       "Medida laboral en Chile"
+      ],
+      [
+       "1907",
+       "Ley de descanso dominical"
+      ],
+      [
+       "1924",
+       "Leyes sobre contrato de trabajo, accidentes y sindicatos"
+      ],
+      [
+       "1931",
+       "Código del Trabajo"
+      ],
+      [
+       "2023",
+       "Ley que reduce en forma gradual la jornada de 45 a 40 horas semanales"
+      ]
+     ],
+     "referencia": "Tabla elaborada para este ensayo."
+    }
+   ],
+   "enunciado": "¿Qué interpretación de la evolución de los derechos laborales en Chile es coherente con la tabla?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El Estado ha ampliado por etapas la regulación de las condiciones de trabajo.",
+     "correcta": true,
+     "explicacion": "La tabla va desde una norma específica en 1907 hasta un código general en 1931, y muestra que la regulación de la jornada seguía en discusión en 2023. Es un proceso largo y todavía abierto."
+    },
+    {
+     "letra": "B",
+     "texto": "La protección del trabajo comenzó en Chile con la aprobación del Código de 1931.",
+     "correcta": false,
+     "explicacion": "Hay medidas anteriores, de 1907 y 1924."
+    },
+    {
+     "letra": "C",
+     "texto": "Los derechos laborales quedaron definidos por completo en una sola ley de 1907.",
+     "correcta": false,
+     "explicacion": "Después de 1907 se aprobaron otras leyes, un código y nuevas reformas."
+    },
+    {
+     "letra": "D",
+     "texto": "La regulación de la jornada laboral dejó de ser materia de ley durante el siglo XXI.",
+     "correcta": false,
+     "explicacion": "La ley de 2023 trata precisamente sobre la jornada."
+    }
+   ],
+   "hitos": [
+    "chile-leyes1924",
+    "chile-codigo1931",
+    "chile-laboral-hoy"
+   ]
+  },
+  {
+   "id": "e1-64",
+   "tema": "economia",
+   "unidad": "Derechos laborales",
+   "habilidad": "Pensamiento crítico",
+   "fuentes": [],
+   "enunciado": "Los trabajadores de una fábrica se organizan, eligen representantes y acuerdan con la empresa un reajuste salarial y mejores condiciones de seguridad, que quedan escritos en un contrato para todo el grupo. ¿Qué mecanismo de protección de los derechos laborales se ejerce en esta situación?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El seguro de cesantía, que entrega ingresos a quienes pierden su empleo.",
+     "correcta": false,
+     "explicacion": "En el caso nadie ha perdido su empleo."
+    },
+    {
+     "letra": "B",
+     "texto": "La negociación colectiva, que permite acordar condiciones comunes de trabajo.",
+     "correcta": true,
+     "explicacion": "Los trabajadores negocian como grupo, por medio de representantes, y el resultado es un contrato colectivo. Así equilibran en parte la diferencia de poder con el empleador."
+    },
+    {
+     "letra": "C",
+     "texto": "El contrato individual, que fija las condiciones de cada persona por separado.",
+     "correcta": false,
+     "explicacion": "El acuerdo se aplica a todo el grupo, no a una sola persona."
+    },
+    {
+     "letra": "D",
+     "texto": "El arbitraje judicial, que impone la decisión de un juez a ambas partes.",
+     "correcta": false,
+     "explicacion": "Las partes llegan a un acuerdo sin que un tercero resuelva."
+    }
+   ],
+   "hitos": [
+    "chile-plan-laboral"
+   ]
+  },
+  {
+   "id": "e1-65",
+   "tema": "economia",
+   "unidad": "Derechos laborales",
+   "habilidad": "Análisis de fuentes de información",
+   "fuentes": [
+    {
+     "tipo": "texto",
+     "texto": "Texto 1. «Con la aplicación elijo mi horario. Si un día quiero estudiar, no me conecto y nadie me pide explicaciones».",
+     "referencia": "Repartidor de una plataforma digital."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Texto 2. «Nadie me obliga a conectarme, pero si me enfermo no gano, y la aplicación decide cuántos pedidos recibo».",
+     "referencia": "Repartidora de la misma plataforma. Testimonios ficticios elaborados para este ensayo."
+    }
+   ],
+   "enunciado": "¿Qué tensión del mundo del trabajo actual se reconoce al comparar los testimonios?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La que existe entre el trabajo industrial y el trabajo agrícola en las zonas rurales.",
+     "correcta": false,
+     "explicacion": "Ambos testimonios se refieren a repartidores de plataformas digitales."
+    },
+    {
+     "letra": "B",
+     "texto": "La que existe entre los salarios fijados por ley y los que negocian los sindicatos.",
+     "correcta": false,
+     "explicacion": "Ninguno de los testimonios menciona sindicatos ni salarios legales."
+    },
+    {
+     "letra": "C",
+     "texto": "La que existe entre la flexibilidad horaria y la protección de quienes trabajan.",
+     "correcta": true,
+     "explicacion": "El primer testimonio valora elegir el horario. El segundo muestra el costo: falta de ingresos en caso de enfermedad y dependencia de las decisiones de la aplicación."
+    },
+    {
+     "letra": "D",
+     "texto": "La que existe entre trabajadores calificados y máquinas que reemplazan su labor.",
+     "correcta": false,
+     "explicacion": "La aplicación asigna pedidos, pero los testimonios no hablan de reemplazo por máquinas."
+    }
+   ],
+   "hitos": [
+    "chile-laboral-hoy"
+   ]
+  }
+ ]
+}

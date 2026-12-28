@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practica Historia para la PAES</title>
+<meta name="description" content="Preguntas tipo PAES de Historia y Ciencias Sociales por tema, ensayo con cronómetro y líneas de tiempo interactivas.">
+<link rel="icon" href="/assets/icono.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fuentes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/sitio.css">
+</head>
+<body>
+<script src="/assets/js/marco.js"></script>
+<main id="contenido">
+<section class="portada amarilla"><div class="in">
+  <div>
+    <h1>Practica Historia para la PAES</h1>
+    <p class="bajada">Responde por tema, mira por qué cada alternativa está bien o mal y descubre qué te falta repasar.</p>
+    <div class="fila"><a class="btn" href="/practica/">Elegir qué practicar</a><a class="btn claro" href="/ensayo/">Hacer el ensayo completo</a></div>
+  </div>
+  <div class="hoja" id="muestra" aria-live="polite"><p>Cargando una pregunta…</p></div>
+</div></section>
+<section class="banda"><div class="in">
+  <h2>¿Qué quieres que te pregunten?</h2>
+  <div class="temas">
+    <a href="/practica/?tema=chile" style="--k:var(--chile)"><h3>Historia de Chile</h3><p>De la Independencia a la vuelta a la democracia.</p><b data-n="chile"></b></a>
+    <a href="/practica/?tema=mundo" style="--k:var(--mundo)"><h3>Historia universal</h3><p>Estados nacionales, guerras mundiales, Guerra Fría y globalización.</p><b data-n="mundo"></b></a>
+    <a href="/practica/?tema=ciudadania" style="--k:var(--ciudadania)"><h3>Formación ciudadana</h3><p>Democracia, instituciones, justicia y medios.</p><b data-n="ciudadania"></b></a>
+    <a href="/practica/?tema=economia" style="--k:var(--economia)"><h3>Sistema económico</h3><p>Mercado, modelos de desarrollo y derechos laborales.</p><b data-n="economia"></b></a>
+  </div>
+</div></section>
+<section class="banda rosa"><div class="in">
+  <h2>Dos siglos para recorrer</h2>
+  <p style="margin-top:12px">Cada hito trae causas, consecuencias y cómo estudiarlo para la prueba.</p>
+  <div class="cinta" id="cinta"></div>
+  <div class="fila" style="margin-top:18px"><a class="btn" href="/lineas-de-tiempo/#chile">Línea de Chile</a><a class="btn claro" href="/lineas-de-tiempo/#universal">Línea universal</a></div>
+</div></section>
+<section class="banda"><div class="in dos">
+  <div><h2>Así pregunta la PAES</h2><p>Contamos los temas de 655 preguntas publicadas por DEMRE. Una de cada tres trae una fuente, y más de una de cada cuatro pide una causa o una consecuencia.</p><a class="btn claro" href="/como-es-la-paes/">Ver qué preguntan y cómo</a></div>
+  <div><h2>Mídete con el material oficial</h2><p>Abre una prueba en la página de DEMRE, cronométrate aquí y anota tu resultado para comparar tus intentos.</p><a class="btn claro" href="/material-oficial/">Ir al material oficial</a></div>
+</div></section>
+</main>
+<script src="/lineas-de-tiempo/datos-universal.js"></script>
+<script src="/lineas-de-tiempo/datos-chile.js"></script>
+<script type="module" src="/assets/js/inicio.js"></script>
+</body>
+</html>

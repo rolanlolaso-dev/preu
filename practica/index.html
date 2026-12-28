@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evalúa tu conocimiento</title>
+<meta name="description" content="Elige temas de Historia para la PAES y practica con explicación en cada respuesta.">
+<link rel="icon" href="/assets/icono.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fuentes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/sitio.css">
+</head>
+<body>
+<script src="/assets/js/marco.js"></script>
+<main id="contenido">
+<div id="elegir">
+  <div class="amarilla banda"><div class="in"><h1>Evalúa tu conocimiento</h1><p style="margin:14px 0 0;font-size:20px">Elige qué quieres que te pregunten. Después de cada respuesta ves la explicación.</p></div></div>
+  <form class="in banda" id="form">
+    <fieldset><legend>Temas</legend><div class="opciones" id="temas"></div></fieldset>
+    <fieldset><legend>Unidad</legend><div class="campos" style="max-width:560px;margin:0"><label><span class="saltar">Unidad del temario</span><select id="unidad" style="margin:0"></select></label></div></fieldset>
+    <fieldset><legend>Cuáles preguntas</legend><div class="opciones">
+      <label class="op"><input type="radio" name="cuales" value="todas" checked><span>Todas</span></label>
+      <label class="op"><input type="radio" name="cuales" value="nuevas"><span>Las que no he respondido</span></label>
+      <label class="op"><input type="radio" name="cuales" value="malas"><span>Las que fallé</span></label></div></fieldset>
+    <fieldset><legend>Cuántas</legend><div class="opciones">
+      <label class="op"><input type="radio" name="n" value="5"><span>5</span></label>
+      <label class="op"><input type="radio" name="n" value="10" checked><span>10</span></label>
+      <label class="op"><input type="radio" name="n" value="20"><span>20</span></label>
+      <label class="op"><input type="radio" name="n" value="999"><span>Todas las que haya</span></label></div></fieldset>
+    <fieldset><legend>Cronómetro</legend><div class="opciones">
+      <label class="op"><input type="checkbox" id="ver-reloj" checked><span>Mostrar el tiempo mientras respondo</span></label></div></fieldset>
+    <div class="fila"><button class="btn" id="partir" disabled>Empezar</button><span id="hay" role="status"></span></div>
+  </form>
+</div>
+<div id="juego" hidden>
+  <div class="barra"><div class="in"><span class="avance" id="avance"></span><span class="reloj" id="reloj" role="timer" aria-label="Tiempo"></span><button class="btn claro" id="terminar" type="button">Terminar</button></div></div>
+  <div class="in angosto banda"><div id="pregunta" tabindex="-1" style="outline:0"></div><div class="pasos"><button class="btn" id="seguir" type="button" hidden></button></div></div>
+</div>
+<div id="fin" class="in angosto banda" hidden><h1 tabindex="-1" id="fin-t" style="outline:0;margin-bottom:28px">Tu resultado</h1><div id="res"></div>
+  <div class="fila sec"><button class="btn" type="button" id="otra">Practicar de nuevo</button><a class="btn claro" href="/mi-progreso/">Ver mi progreso</a></div></div>
+</main>
+<script src="/lineas-de-tiempo/datos-universal.js"></script>
+<script src="/lineas-de-tiempo/datos-chile.js"></script>
+<script type="module" src="/assets/js/practica.js"></script>
+</body>
+</html>

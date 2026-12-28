@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ensayo con cronómetro</title>
+<meta name="description" content="Ensayo tipo PAES de Historia y Ciencias Sociales: 65 preguntas en 2 horas.">
+<link rel="icon" href="/assets/icono.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fuentes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/sitio.css">
+</head>
+<body>
+<script src="/assets/js/marco.js"></script>
+<main id="contenido">
+<div id="intro"><div class="amarilla banda"><div class="in"><h1>Ensayo con cronómetro</h1><p style="margin:14px 0 0;font-size:20px">65 preguntas en 2 horas, en el mismo orden de la prueba: ciudadanía, historia y economía.</p></div></div>
+  <div class="in banda" id="lista"><p>Cargando el ensayo…</p></div></div>
+<div id="juego" hidden>
+  <div class="barra"><div class="in"><span class="avance" id="avance"></span><span class="reloj" id="reloj" role="timer" aria-label="Tiempo restante"></span><button class="btn claro" type="button" id="pausa">Pausar</button><button class="btn" type="button" id="entregar">Entregar</button></div></div>
+  <div class="in"><div class="aviso" id="confirma" style="margin:24px 0 0" hidden></div></div>
+  <div class="in zona" id="zona">
+    <div><div id="pregunta" tabindex="-1" style="outline:0"></div>
+      <div class="fila pasos"><button class="btn claro" type="button" id="ant">Anterior</button><button class="btn" type="button" id="sig">Siguiente</button><button class="btn claro" type="button" id="duda" aria-pressed="false">Marcar para revisar</button></div></div>
+    <aside class="lado"><h3 style="margin-bottom:12px">Hoja de respuestas</h3><div class="mapa" id="mapa"></div></aside>
+  </div>
+</div>
+<div id="fin" class="in angosto banda" hidden><h1 tabindex="-1" id="fin-t" style="outline:0;margin-bottom:28px">Tu resultado</h1><div id="res"></div>
+  <p class="nota sec">Este resultado cuenta respuestas correctas. No lo convertimos a puntaje PAES, porque esa equivalencia la calcula DEMRE para cada prueba.</p>
+  <div class="fila"><a class="btn" href="/mi-progreso/">Ver mi progreso</a><a class="btn claro" href="/practica/">Practicar por tema</a></div></div>
+</main>
+<script src="/lineas-de-tiempo/datos-universal.js"></script>
+<script src="/lineas-de-tiempo/datos-chile.js"></script>
+<script type="module" src="/assets/js/ensayo.js"></script>
+</body>
+</html>

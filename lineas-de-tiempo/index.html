@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Líneas de tiempo</title>
+<meta name="description" content="Dos líneas de tiempo interactivas para la PAES: historia universal e historia de Chile.">
+<link rel="icon" href="/assets/icono.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fuentes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/sitio.css">
+<style>
+:root{--bg:#fff;--ink:#17151c;--soft:#57535f;--line:#d9d5df;
+--main:#1d3fbb;--mainInk:#1d3fbb;--b1:#eef2ff;--b2:#dfe6ff;
+--pol:#2447c7;--eco:#a34a00;--soc:#a81f77;--int:#34303d;--der:#0a7263}
+body[data-l=chile]{--main:#c1122f;--mainInk:#b50f2b;--b1:#fff1f1;--b2:#ffe0e1}
+*{box-sizing:border-box;min-width:0}
+body{font-size:16px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+header.tl{background:var(--main);color:#fff;padding-top:22px}
+header.tl :focus-visible{outline-color:#fff}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02em}
+header.tl p{margin:8px 0 18px;max-width:60ch}
+.tl h1{font-stretch:84%}.tabs{display:flex;gap:6px}
+.tabs button{border:0;background:#0003;color:#fff;font-weight:700;padding:12px 18px;min-height:48px;border-radius:10px 10px 0 0}
+.tabs [aria-selected=true]{background:var(--bg);color:var(--mainInk)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;padding-block:16px}
+.tools input,.tools select{height:44px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);padding:0 12px;flex:1 1 200px;max-width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:6px;flex-basis:100%}
+.chip{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:none;font-size:15px}
+.chip i{width:14px;height:14px;border-radius:4px;background:var(--k)}
+.chip[aria-pressed=false]{opacity:.55;text-decoration:line-through}
+.bar{display:flex;align-items:center;gap:8px;padding-bottom:10px}
+.bar .scroll{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:thin}
+.bar .scroll button{flex:none;border:0;background:none;min-height:44px;padding:0 10px;font-size:15px;color:var(--soft);border-bottom:3px solid transparent}
+.bar .scroll [aria-current=true]{color:var(--mainInk);font-weight:700;border-color:var(--main)}
+.zoom{display:flex;gap:4px}
+.zoom button,.nav button{width:44px;height:44px;border:1.5px solid var(--line);border-radius:8px;background:none;font-size:20px;line-height:1}
+button:disabled{opacity:.35;cursor:default}
+#stage{overflow-x:auto;position:relative;background:var(--b1);border-block:3px solid var(--main);cursor:grab;scrollbar-width:auto;scrollbar-color:var(--main) var(--b2)}
+#stage.drag{cursor:grabbing;user-select:none;scroll-behavior:auto}
+#track{position:relative}
+.per{position:absolute;top:0;bottom:0;background:var(--b1)}.per:nth-child(even){background:var(--b2)}
+.per b{position:sticky;left:10px;display:inline-block;max-width:100%;padding:8px 10px 0;font-size:15px;line-height:1.15;color:var(--mainInk)}
+.tick{position:absolute;top:44px;bottom:0;border-left:1px solid color-mix(in srgb,var(--ink) 14%,transparent);padding-left:4px;font-size:13px;color:var(--soft);line-height:1}
+.ev{position:absolute;border:0;background:none;padding:0;text-align:left;font-size:14px;line-height:1.2}
+.ev i{display:block;height:9px;min-width:14px;border-radius:5px;background:var(--k);margin-bottom:4px}
+.ev span{display:block;width:max-content;max-width:176px;padding:1px 5px 3px;border-radius:5px}
+.ev b{display:block;color:var(--k);font-weight:800}
+.ev:hover span{background:var(--bg)}
+.ev[aria-pressed=true]{z-index:2}
+.ev[aria-pressed=true] span{background:var(--main);color:#fff}.ev[aria-pressed=true] b{color:#fff}
+.none{padding:60px 16px;text-align:center}
+.none button{border:0;background:var(--main);color:#fff;border-radius:8px;min-height:44px;padding:0 18px;font-weight:700}
+#det{padding-block:30px 40px;scroll-margin-top:10px}
+.head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.practicar{margin:20px 0 0}.yr{font-stretch:84%;font-size:clamp(44px,8vw,84px);font-weight:800;line-height:.95;color:var(--mainInk);letter-spacing:-.03em}
+.nav{display:flex;gap:6px}
+main h2{font-size:clamp(25px,3.6vw,38px);line-height:1.1;margin:10px 0 4px;font-weight:800}
+.meta{color:var(--soft);margin:0 0 14px}
+.tag{color:var(--k);font-weight:700}
+.lead{font-size:18px;max-width:68ch;margin:0 0 22px}
+.cq{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+h3{font-size:18px;margin:0 0 6px;font-weight:700}
+ul{margin:0;padding-left:20px}li{margin-bottom:5px}
+.paes{background:var(--main);color:#fff;border-radius:12px;padding:18px 20px;margin-top:24px}
+.paes p{margin:0;max-width:75ch}
+.rel{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.rel h3{flex-basis:100%;margin:0}
+.rel button{border:1.5px solid var(--other);color:var(--ink);background:none;border-radius:8px;min-height:44px;padding:6px 14px;text-align:left}
+.rel b{color:var(--otherInk)}
+body[data-l=chile] .rel{--other:#1d3fbb;--otherInk:var(--other)}
+body[data-l=universal] .rel{--other:#b50f2b;--otherInk:var(--other)}
+.foot{color:var(--soft);font-size:15px;margin:18px 0 0;max-width:80ch}
+a{color:inherit}
+.all{background:var(--b1);padding-block:36px 48px}
+.all h2{margin:0 0 18px}
+#list{columns:3 290px;column-gap:32px}
+#list section{break-inside:avoid;margin-bottom:22px}
+#list h3{color:var(--mainInk);border-bottom:2px solid var(--main);padding-bottom:4px}
+#list button{display:grid;grid-template-columns:46px 1fr;gap:8px;width:100%;border:0;background:none;text-align:left;padding:7px 0;min-height:38px;line-height:1.3}
+#list button b{color:var(--k)}
+#list button:hover span{text-decoration:underline}
+footer.tlp{padding-block:26px 40px;color:var(--soft);font-size:15px}
+footer.tlp p{max-width:85ch;margin:0 0 8px}
+@media(max-width:600px){.cq{grid-template-columns:1fr;gap:18px}.tabs button{flex:1;padding:10px 8px}#list button{min-height:44px;align-items:center}.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}.chip{flex:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body data-l="chile">
+<script src="/assets/js/marco.js"></script>
+<header class="tl"><div class="in">
+  <h1>Líneas de tiempo</h1>
+  <p>Toca un hito para ver sus causas, sus consecuencias y cómo estudiarlo. Desliza hacia los lados para avanzar en el tiempo.</p>
+  <div class="tabs" role="tablist" aria-label="Línea de tiempo">
+    <button role="tab" id="tab-universal" data-l="universal">Historia universal</button>
+    <button role="tab" id="tab-chile" data-l="chile">Historia de Chile</button>
+  </div>
+</div></header>
+<main id="contenido">
+  <div class="in">
+    <div class="tools">
+      <input id="q" type="search" placeholder="Buscar un hecho, persona o concepto" aria-label="Buscar">
+      <select id="u" aria-label="Unidad del temario"></select>
+      <div class="chips" id="chips" role="group" aria-label="Temas"></div>
+    </div>
+    <div class="bar">
+      <div class="scroll" id="pers" role="group" aria-label="Períodos"></div>
+      <div class="zoom"><button id="zout" aria-label="Alejar">−</button><button id="zin" aria-label="Acercar">+</button></div>
+    </div>
+  </div>
+  <div id="stage" tabindex="0" role="region" aria-label="Línea de tiempo, se desplaza hacia los lados"><div id="track"></div></div>
+  <article id="det" class="in" aria-live="polite"></article>
+  <div class="all"><div class="in"><h2 id="lt"></h2><div id="list"></div></div></div>
+</main>
+<footer class="in tlp">
+  <p>Selección de contenidos según el <a href="https://demre.cl/publicaciones/pdf/2027-26-03-19-temario-paes-regular-historia.pdf">temario PAES Regular de Historia y Ciencias Sociales, admisión 2027</a>, que comienza en el siglo XIX. Los hitos marcados como contexto no aparecen por nombre en el temario.</p>
+  <p>Las recomendaciones «Para la PAES» son orientaciones de estudio propias.</p>
+</footer>
+<script src="datos-universal.js"></script>
+<script src="datos-chile.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const LINEAS = { universal: UNIVERSAL, chile: CHILE };
+const TEMAS = { pol: 'Política', eco: 'Economía', soc: 'Sociedad y cultura', int: 'Guerras y relaciones internacionales', der: 'Derechos y ciudadanía' };
+const UNIDADES = {
+  a: 'Estado-nación en América y Europa, siglo XIX', b: 'Chile en el siglo XIX', c: 'Primera mitad del siglo XX',
+  d: 'Nuevo orden de posguerra', e: 'Guerra Fría', f: 'América Latina, segunda mitad del siglo XX',
+  g: 'Fin de la Guerra Fría y globalización', h: 'Chile a mediados del siglo XX', i: 'Dictadura y retorno a la democracia',
+  j: 'Formación ciudadana', k: 'Sistema económico', l: 'Derechos laborales'
+};
+const ZOOM = [10, 15, 22, 34, 52], TOP = 66;
+// Unidades de la línea de tiempo y su nombre en el banco de preguntas (campo «unidad»).
+const PRACTICA = {
+  a: 'Estado-nación en América y Europa, siglo XIX', b: 'Chile durante el siglo XIX', c: 'Primera mitad del siglo XX',
+  d: 'Segunda mitad del siglo XX y nuevo orden internacional', h: 'Chile a mediados del siglo XX', i: 'Dictadura militar y retorno a la democracia',
+  j: 'Estado, democracia y ciudadanía', k: 'Modelos de desarrollo y política económica', l: 'Derechos laborales'
+};
+PRACTICA.e = PRACTICA.f = PRACTICA.g = PRACTICA.d;
+// Un hito puede estar en varias unidades: se prefiere la propia de cada línea.
+const unidadPractica = h => PRACTICA[[...h.u].find(k => (st.l === 'chile' ? 'bhi' : 'acdefg').includes(k)) || h.u[0]];
+const PRIMERO = { universal: 'crisis29', chile: 'agraria' };
+for (const L of Object.values(LINEAS)) {
+  L.hitos.sort((a, b) => a.a - b.a || (a.z || a.a) - (b.z || b.a));
+  for (const h of L.hitos) h.busca = norm([h.t, h.f, h.r, h.p, ...h.c, ...h.q].join(' '));
+}
+const st = { l: 'chile', sel: null, zoom: 3, q: '', u: '', off: [] };
+const linea = () => LINEAS[st.l];
+const hito = (l, id) => LINEAS[l].hitos.find(h => h.id === id);
+const visibles = () => linea().hitos.filter(h => !st.off.includes(h.k) && (!st.u || h.u.includes(st.u)) && norm(st.q).split(/\s+/).every(w => h.busca.includes(w)));
+const anios = h => h.z && h.z !== h.a ? h.a + '–' + (h.z > 2025 && st.l === 'universal' ? 'hoy' : h.z) : h.a;
+
+function controles() {
+  document.body.dataset.l = st.l;
+  for (const b of document.querySelectorAll('[role=tab]')) b.setAttribute('aria-selected', b.dataset.l === st.l);
+  const usadas = Object.keys(UNIDADES).filter(k => linea().hitos.some(h => h.u.includes(k)));
+  if (!usadas.includes(st.u)) st.u = '';
+  $('u').innerHTML = '<option value="">Todo el temario</option>' + usadas.map(k => `<option value="${k}">${UNIDADES[k]}</option>`).join('');
+  $('u').value = st.u; $('q').value = st.q;
+  $('chips').innerHTML = Object.entries(TEMAS).map(([k, t]) => `<button class="chip" data-k="${k}" style="--k:var(--${k})" aria-pressed="${!st.off.includes(k)}"><i></i>${t}</button>`).join('');
+  $('pers').innerHTML = linea().periodos.map((p, i) => `<button data-p="${i}">${p.t}</button>`).join('');
+}
+
+function dibujar() {
+  const hs = visibles(), px = ZOOM[st.zoom], P = linea().periodos, ini = P[0].a, fin = P[P.length - 1].z;
+  $('zout').disabled = st.zoom === 0; $('zin').disabled = st.zoom === ZOOM.length - 1;
+  const paso = px < 15 ? 20 : px > 40 ? 5 : 10;
+  let ticks = '';
+  for (let y = Math.ceil(ini / paso) * paso; y < fin; y += paso) ticks += `<div class="tick" style="left:${(y - ini) * px}px">${y}</div>`;
+  $('track').style.width = (fin - ini) * px + 'px';
+  $('track').innerHTML = `<div>${P.map(p => `<div class="per" style="left:${(p.a - ini) * px}px;width:${(p.z - p.a) * px}px"><b>${p.t}</b></div>`).join('')}</div>${ticks}` +
+    hs.map(h => `<button class="ev" data-id="${h.id}" style="--k:var(--${h.k});left:${(h.a - ini) * px}px" aria-pressed="${h.id === st.sel}"><i style="width:${((h.z || h.a) - h.a) * px}px"></i><span><b>${anios(h)}</b>${esc(h.t)}</span></button>`).join('');
+  // Cada hito son dos rectángulos: la barra de duración y su etiqueta. Se ubica en el primer espacio libre.
+  const W = (fin - ini) * px, puestos = [], els = [...$('track').querySelectorAll('.ev')];
+  const med = els.map(e => { const s = e.lastElementChild; return [e.offsetLeft, e.firstElementChild.offsetWidth, s.offsetWidth, s.offsetHeight]; });
+  const choca = (r, y) => puestos.some(q => r[0] < q[2] + 10 && q[0] < r[2] + 10 && r[1] + y < q[3] + 5 && q[1] < r[3] + y + 5);
+  let fondo = 230;
+  els.forEach((e, i) => {
+    const [x, bw, sw, sh] = med[i], lx = Math.min(x, Math.max(0, W - 8 - sw));
+    if (lx !== x) e.lastElementChild.style.marginLeft = lx - x + 'px';
+    const rs = [[x, 0, x + bw, 9], [lx, 9, lx + sw, 13 + sh]];
+    let y = TOP;
+    while (rs.some(r => choca(r, y))) y += 4;
+    for (const r of rs) puestos.push([r[0], r[1] + y, r[2], r[3] + y]);
+    e.style.top = y + 'px';
+    fondo = Math.max(fondo, y + 13 + sh);
+  });
+  $('track').style.height = fondo + 14 + 'px';
+  $('lt').textContent = hs.length === linea().hitos.length ? `Los ${hs.length} hitos de ${st.l === 'chile' ? 'la historia de Chile' : 'la historia universal'}` : hs.length === 1 ? '1 hito encontrado' : hs.length + ' hitos encontrados';
+  $('list').innerHTML = hs.length ? P.map((p, i) => {
+    const g = hs.filter(h => periodo(h) === i);
+    return g.length ? `<section><h3>${p.t}</h3>${g.map(h => `<button data-id="${h.id}" style="--k:var(--${h.k})"><b>${h.a}</b><span>${esc(h.t)}</span></button>`).join('')}</section>` : '';
+  }).join('') : '<p>No hay hitos con esos filtros.</p><div class="none" style="padding:0;text-align:left"><button id="limpiar">Quitar filtros</button></div>';
+  marcarPeriodo();
+}
+function periodo(h) { const P = linea().periodos; let r = 0; P.forEach((p, i) => { if (h.a >= p.a) r = i; }); return r; }
+
+function detalle() {
+  const h = hito(st.l, st.sel), hs = visibles(), i = hs.findIndex(x => x.id === h.id);
+  const ant = i < 0 ? null : hs[i - 1], sig = i < 0 ? hs[0] : hs[i + 1];
+  const otra = st.l === 'chile' ? 'universal' : 'chile';
+  const rel = otra === 'universal' ? (h.x || []).map(id => hito('universal', id)) : CHILE.hitos.filter(c => (c.x || []).includes(h.id));
+  rel.sort((a, b) => a.a - b.a);
+  $('det').innerHTML = `<div class="head"><div class="yr">${anios(h)}</div><div class="nav"><button data-id="${ant ? ant.id : ''}" aria-label="Hito anterior" ${ant ? '' : 'disabled'}>←</button><button data-id="${sig ? sig.id : ''}" aria-label="Hito siguiente" ${sig ? '' : 'disabled'}>→</button></div></div>
+  <h2>${esc(h.t)}</h2>
+  <p class="meta"><span class="tag" style="--k:var(--${h.k})">${TEMAS[h.k]}</span> · ${esc(h.f)}</p>
+  <p class="lead">${esc(h.r)}</p>
+  <div class="cq"><div><h3>Causas</h3><ul>${h.c.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div><div><h3>Consecuencias</h3><ul>${h.q.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div></div>
+  <div class="paes"><h3>Para la PAES</h3><p>${esc(h.p)}</p></div>
+  ${rel.length ? `<div class="rel"><h3>${otra === 'chile' ? 'Conexión con Chile' : 'Conexión con el mundo'}</h3>${rel.map(r => `<button data-go="${otra}" data-id="${r.id}"><b>${r.a}</b> ${esc(r.t)}</button>`).join('')}</div>` : ''}
+  <p class="practicar"><a class="btn" href="/practica/?unidad=${encodeURIComponent(unidadPractica(h))}">Practicar esta unidad</a></p>
+  <p class="foot">${h.ctx ? 'Contexto' : 'Temario'}: ${[...h.u].map(k => UNIDADES[k]).join('; ')}.${h.s ? ` Fuente: <a href="${esc(h.s[1])}">${esc(h.s[0])}</a>.` : ''}</p>`;
+}
+function centrar(suave) {
+  const e = $('track').querySelector(`.ev[data-id="${st.sel}"]`);
+  if (e) $('stage').scrollTo({ left: e.offsetLeft - Math.max(20, ($('stage').clientWidth - 200) / 2), behavior: suave && !matchMedia('(prefers-reduced-motion:reduce)').matches ? 'smooth' : 'auto' });
+}
+function elegir(id, o = {}) {
+  if (o.l && o.l !== st.l) { st.l = o.l; st.q = ''; st.u = ''; st.off = []; st.sel = id; controles(); dibujar(); }
+  st.sel = id;
+  for (const e of $('track').querySelectorAll('.ev')) e.setAttribute('aria-pressed', e.dataset.id === id);
+  detalle();
+  if (o.centro) centrar(!o.l);
+  if (o.ver) { const t = $('det').getBoundingClientRect().top; if (t > innerHeight * .7 || t < 0) $('det').scrollIntoView({ block: t < 0 ? 'start' : innerHeight < 900 ? 'start' : 'end' }); }
+  const hash = '#' + st.l + '-' + id;
+  if (location.hash !== hash) try { history.replaceState(null, '', hash); } catch { }
+}
+function ruta() {
+  const m = location.hash.match(/^#(universal|chile)(?:-(.+))?$/);
+  st.l = m ? m[1] : st.l;
+  st.sel = m && m[2] && hito(st.l, m[2]) ? m[2] : PRIMERO[st.l];
+  controles(); dibujar(); detalle(); centrar();
+}
+function marcarPeriodo() {
+  const P = linea().periodos, y = P[0].a + ($('stage').scrollLeft + $('stage').clientWidth / 2) / ZOOM[st.zoom];
+  let r = 0; P.forEach((p, i) => { if (y >= p.a) r = i; });
+  [...$('pers').children].forEach((b, i) => {
+    const on = i === r;
+    if (on && b.getAttribute('aria-current') !== 'true') $('pers').scrollLeft = b.offsetLeft - $('pers').offsetLeft - 40;
+    b.setAttribute('aria-current', on);
+  });
+}
+function filtrar() { dibujar(); const hs = visibles(); if (hs.length && !hs.some(h => h.id === st.sel)) elegir(hs[0].id); else detalle(); centrar(); }
+function zoom(d) {
+  const s = $('stage'), y = (s.scrollLeft + s.clientWidth / 2) / ZOOM[st.zoom];
+  st.zoom = Math.min(ZOOM.length - 1, Math.max(0, st.zoom + d));
+  dibujar(); s.scrollLeft = y * ZOOM[st.zoom] - s.clientWidth / 2;
+}
+
+let arrastre = null, movio = false;
+$('stage').addEventListener('pointerdown', e => { movio = false; if (e.pointerType === 'mouse' && e.button === 0 && e.offsetY < $('stage').clientHeight) arrastre = { x: e.clientX, s: $('stage').scrollLeft }; });
+addEventListener('pointermove', e => { if (!arrastre) return; const d = e.clientX - arrastre.x; if (Math.abs(d) > 5) { movio = true; $('stage').classList.add('drag'); } if (movio) $('stage').scrollLeft = arrastre.s - d; });
+addEventListener('pointerup', () => { arrastre = null; $('stage').classList.remove('drag'); });
+$('stage').addEventListener('scroll', marcarPeriodo, { passive: true });
+$('stage').addEventListener('keydown', e => {
+  if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+  const hs = visibles(), n = hs[hs.findIndex(h => h.id === st.sel) + (e.key === 'ArrowRight' ? 1 : -1)];
+  if (n) { e.preventDefault(); elegir(n.id, { centro: 1 }); }
+});
+$('track').addEventListener('click', e => { const b = e.target.closest('.ev'); if (b && !movio) elegir(b.dataset.id, { ver: 1 }); });
+$('list').addEventListener('click', e => {
+  if (e.target.id === 'limpiar') { st.q = ''; st.u = ''; st.off = []; controles(); filtrar(); return; }
+  const b = e.target.closest('[data-id]'); if (b) elegir(b.dataset.id, { centro: 1, ver: 1 });
+});
+$('det').addEventListener('click', e => {
+  const b = e.target.closest('button[data-id]'); if (!b) return;
+  const lab = b.getAttribute('aria-label');
+  elegir(b.dataset.id, { l: b.dataset.go, centro: 1, ver: 1 });
+  if (lab) { const n = $('det').querySelector(`[aria-label="${lab}"]`); if (n && !n.disabled) n.focus({ preventScroll: true }); }
+});
+document.querySelector('.tabs').addEventListener('click', e => { const b = e.target.closest('[data-l]'); if (b && b.dataset.l !== st.l) elegir(PRIMERO[b.dataset.l], { l: b.dataset.l, centro: 1 }); });
+$('chips').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; const k = b.dataset.k; st.off = st.off.includes(k) ? st.off.filter(x => x !== k) : [...st.off, k]; b.setAttribute('aria-pressed', !st.off.includes(k)); filtrar(); });
+$('pers').addEventListener('click', e => { const b = e.target.closest('[data-p]'); if (!b) return; const P = linea().periodos, p = P[b.dataset.p]; $('stage').scrollTo({ left: ((p.a + p.z) / 2 - P[0].a) * ZOOM[st.zoom] - $('stage').clientWidth / 2, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); });
+$('q').addEventListener('input', e => { st.q = e.target.value; filtrar(); });
+$('u').addEventListener('change', e => { st.u = e.target.value; filtrar(); });
+$('zin').onclick = () => zoom(1); $('zout').onclick = () => zoom(-1);
+addEventListener('hashchange', ruta);
+
+ruta(); document.fonts?.ready.then(() => { dibujar(); centrar(); });
+}
+</script>
+<script type="module">import { contarEstudio } from '/assets/js/comun.js'; contarEstudio();</script>
+</body>
+</html>
