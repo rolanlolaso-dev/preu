@@ -110,7 +110,7 @@ const notas = p => { const qs = p.escenas.filter(e => e.q && e.id); return { ok:
 
 function pintarPortada() {
   document.body.style.setProperty('--mar', GUION.partes[0].mar);
-  panel.innerHTML = `<div class="hoja-cap portada-cap"><p class="anios">${esc(GUION.a.replace('-', ' a '))}</p><h1>${esc(GUION.t)}</h1><p class="lema">${esc(GUION.lema)}</p>
+  panel.innerHTML = `<div class="hoja-cap portada-cap"><p class="anios">${esc(GUION.a.replace('-', ' a '))}</p><h1${GUION.t.split(" ").some(p => p.length > 12) ? " class=\"largo\"" : ""}>${esc(GUION.t)}</h1><p class="lema">${esc(GUION.lema)}</p>
     <ol class="partes">${GUION.partes.map((p, i) => { const h = guardado.hecho[p.id]; return `<li><button type="button" data-parte="${i}" style="--k:${p.mar}"><i>${i + 1}</i><span><b>${esc(p.t)}</b><small>${esc(p.a.replace('-', ' a '))}. ${esc(p.b)}.</small>${h ? `<em>Terminada: ${h.ok} de ${h.n} correctas</em>` : ''}</span></button></li>`; }).join('')}</ol></div>`;
   $('parte').textContent = ''; $('avance').innerHTML = ''; $('pie').hidden = true; $('escuchar').hidden = true;
 }
