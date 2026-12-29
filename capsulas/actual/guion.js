@@ -4,7 +4,7 @@ const FUENTES = [
   ['Simon Collier y William F. Sater, Historia de Chile, 1808-2017 (Akal, 2018), capítulo 15'],
   ['Biblioteca del Congreso Nacional, Historia política desde 1990', 'https://www.bcn.cl/historiapolitica/hitos_periodo/detalle_periodo.html?per=1990-2022'],
   ['Alberto Mayol, Big Bang. Estallido social 2019 (Catalonia, 2019)'],
-  ['Chile despertó. Lecturas desde la Historia del estallido social de octubre (Universidad de Chile, 2019)'],
+  ['Mauricio Folchi (editor), Chile despertó. Lecturas desde la Historia del estallido social de octubre (Universidad de Chile, 2019)'],
   ['Biblioteca del Congreso Nacional, Acuerdo por la Paz Social y la Nueva Constitución', 'https://www.bcn.cl/procesoconstituyente/detalle_cronograma?id=f_cronograma-1'],
   ['Biblioteca del Congreso Nacional, plebiscito nacional de 2020', 'https://www.bcn.cl/procesoconstituyente/plebiscito2020'],
   ['Biblioteca del Congreso Nacional, plebiscito constitucional de 2022', 'https://www.bcn.cl/procesoconstituyente/plebiscito2022'],
@@ -17,7 +17,9 @@ const FUENTES = [
   ['Ley Chile, ley 21.419, Pensión Garantizada Universal', 'https://www.bcn.cl/leychile/navegar?idLey=21419'],
   ['Ley Chile, ley 21.735, reforma de pensiones', 'https://www.bcn.cl/leychile/navegar?idNorma=1212060'],
   ['Biblioteca del Congreso Nacional, reseña de Gabriel Boric', 'https://www.bcn.cl/historiapolitica/resenas_biograficas/wiki/Gabriel_Boric_Font'],
-  ['Biblioteca del Congreso Nacional, reseña de José Antonio Kast', 'https://www.bcn.cl/historiapolitica/resenas_biograficas/wiki/Jos%C3%A9_Antonio_Kast_Rist']
+  ['Biblioteca del Congreso Nacional, reseña de José Antonio Kast', 'https://www.bcn.cl/historiapolitica/resenas_biograficas/wiki/Jos%C3%A9_Antonio_Kast_Rist'],
+  ['Radio Universidad de Chile, 5 de mayo de 2018: por qué las estudiantes se toman las universidades', 'https://radio.uchile.cl/2018/05/05/feminismo-en-toma-por-que-las-mujeres-estan-paralizando-las-universidades/'],
+  ['Radio Universidad de Chile, 28 de noviembre de 2016: la propuesta de No+AFP', 'https://radio.uchile.cl/2016/11/28/noafp-presenta-propuesta-de-sistema-de-pensiones-tripartito/']
 ];
 
 const GENTE = {
@@ -56,7 +58,7 @@ const GUION = {
         { t: 'Las dos lograron una nueva constitución', e: 'El debate constitucional se abrió después de 2019.' }] },
       { f: '2015 a 2018', t: 'De la calle a la ley', x: ['En su segundo gobierno, Bachelet promulga la *Ley de Inclusión*: termina con el lucro, el copago y la selección en colegios con aporte del Estado.', 'La *gratuidad* universitaria queda en la ley para los estudiantes de menores ingresos.'], c: [10, 11, 1], esc: 'pasos', d: { t: 'De la demanda a la ley', l: [['2006', 'Marchan los secundarios'], ['2011', 'Marchan los universitarios'], ['2015', 'Ley de Inclusión'], ['2018', 'Ley de Educación Superior', 1]] }, gente: ['bachelet'] },
       { f: '2002 en adelante', t: 'La Araucanía', x: ['Comunidades *mapuche* reclaman tierras que hoy están en manos de fundos y forestales. Hay ocupaciones, ataques incendiarios y represión.', 'Entre los muertos están *Matías Catrileo*, en 2008, y el matrimonio *Luchsinger Mackay*, en 2013. Los historiadores hablan de una *deuda histórica*.'], c: [1], cam: [-75, -40.2, -70, -36.6], ver: ['mapZ', 'temuco', 'conce'] },
-      { f: '2016 y 2018', t: 'Pensiones y feminismo', x: ['En 2016 crecen las marchas *contra las AFP*. Quien ganó poco o pasó años sin contrato jubila con muy poco.', 'En 2018 estudiantes se toman universidades contra el acoso y la discriminación. Es el *mayo feminista*.'], c: [3, 4], esc: 'dos', d: { a: { t: 'No más AFP', l: ['Pensiones más bajas de lo prometido', 'Que el empleador también aporte'] }, b: { t: 'Tomas feministas', l: ['Protocolos contra el acoso', 'Educación no sexista'] } }, gente: ['feminista'] },
+      { f: '2016 y 2018', t: 'Pensiones y feminismo', x: ['En 2016 crecen las marchas *contra las AFP*. Quien ganó poco o pasó años sin contrato jubila con muy poco.', 'En 2018 estudiantes se toman universidades contra el acoso y la discriminación. Es el *mayo feminista*.'], c: [3, 4, 18, 19], esc: 'dos', d: { a: { t: 'No más AFP', l: ['Pensiones más bajas de lo prometido', 'Que el empleador también aporte'] }, b: { t: 'Tomas feministas', l: ['Protocolos que sirvan contra el acoso', 'Educación no sexista'] } }, gente: ['feminista'] },
       { fin: 1, t: 'Fin de la primera parte', x: ['La reforma de *2005* terminó con varios enclaves autoritarios.', 'Los *estudiantes* llevaron la educación al centro de la política.', 'Pensiones, género y tierras mapuche sumaron *demandas nuevas y antiguas*.'], cam: VISTAS.centro, ver: ['stgo', 'valpo', 'talca'] }
     ] },
     { id: 'estallido', t: 'Estallido y constituciones', a: '2019-2023', b: 'Octubre de 2019, la pandemia y dos propuestas rechazadas', mar: '#2c2440', escenas: [

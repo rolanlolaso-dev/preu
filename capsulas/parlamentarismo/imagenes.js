@@ -1,6 +1,7 @@
 // Imágenes de la cápsula. a archivo en assets/capsulas/parlamentarismo/ · t título · autor · anio · lic licencia · u página de origen · o encuadre
 window.IMAGENES = {
   "pmontt": {"a": "pmontt.webp", "t": "Pedro Montt", "anio": "hacia 1906", "u": "https://www.memoriachilena.gob.cl/602/w3-article-68357.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
+  "barros": {"a": "barros.webp", "t": "Ramón Barros Luco", "autor": "autor no identificado", "anio": "hacia 1910", "u": "https://commons.wikimedia.org/wiki/File:Barros_Luco2.jpg", "lic": "Dominio público"},
   "recabarren": {"a": "recabarren.webp", "t": "Luis Emilio Recabarren", "anio": "1924", "u": "https://www.memoriachilena.gob.cl/602/w3-article-98737.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
   "labarca": {"a": "labarca.webp", "t": "Amanda Labarca, en un acto de 1949", "anio": "1949", "u": "https://www.memoriachilena.gob.cl/602/w3-article-75837.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
   "mistral": {"a": "mistral.webp", "t": "Gabriela Mistral", "anio": "1917", "u": "https://www.memoriachilena.gob.cl/602/w3-article-99062.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},

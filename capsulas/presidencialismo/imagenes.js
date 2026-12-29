@@ -2,6 +2,7 @@
 window.IMAGENES = {
   "alessandri": {"a": "alessandri.webp", "t": "Arturo Alessandri", "anio": "1920", "u": "https://www.memoriachilena.gob.cl/602/w3-article-80754.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
   "ibanez": {"a": "ibanez.webp", "t": "Carlos Ibáñez del Campo en uniforme", "anio": "hacia 1927", "u": "https://www.memoriachilena.gob.cl/602/w3-article-98757.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
+  "montero": {"a": "montero.webp", "t": "Juan Esteban Montero", "autor": "autor no identificado", "anio": "1932", "u": "https://commons.wikimedia.org/wiki/File:Juan_Esteban_Montero_1932_cropped.jpg", "lic": "Dominio público"},
   "davila": {"a": "davila.webp", "t": "Carlos Dávila", "anio": "hacia 1932", "u": "https://www.memoriachilena.gob.cl/602/w3-article-80818.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
   "grove": {"a": "grove.webp", "t": "Marmaduke Grove", "anio": "1932", "u": "https://www.memoriachilena.gob.cl/602/w3-article-80810.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
   "aguirre": {"a": "aguirre.webp", "t": "Pedro Aguirre Cerda", "anio": "1938", "u": "https://www.memoriachilena.gob.cl/602/w3-article-75401.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},

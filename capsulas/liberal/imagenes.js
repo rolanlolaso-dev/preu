@@ -1,9 +1,11 @@
 // Imágenes de la cápsula. a archivo en assets/capsulas/liberal/ · t título · autor · anio · lic licencia · u página de origen · o encuadre
 window.IMAGENES = {
+  "errazuriz": {"a": "errazuriz.webp", "t": "Federico Errázuriz Zañartu", "autor": "autor no identificado", "anio": "siglo XIX", "u": "https://commons.wikimedia.org/wiki/File:Federico_Err%C3%A1zuriz_Za%C3%B1artu.jpg", "lic": "Dominio público"},
   "tarrago": {"a": "tarrago.webp", "t": "Antonia Tarragó", "anio": "publicada en 1928", "u": "https://www.memoriachilena.gob.cl/602/w3-article-630033.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
   "lebrun": {"a": "lebrun.webp", "t": "Isabel Le Brun", "anio": "hacia 1895", "u": "https://www.memoriachilena.gob.cl/602/w3-article-61757.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
   "santamaria": {"a": "santamaria.webp", "t": "Domingo Santa María", "anio": "hacia 1880", "u": "https://www.memoriachilena.gob.cl/602/w3-article-98891.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
   "saavedra": {"a": "saavedra.webp", "t": "Cornelio Saavedra", "autor": "Spencer y Cía., Memoria Chilena", "anio": "hacia 1885", "u": "https://www.memoriachilena.gob.cl/602/w3-article-99645.html", "lic": "Patrimonio cultural común"},
+  "quilapan": {"a": "quilapan.webp", "t": "Quilapán, según una pintura", "autor": "Martín Boneo", "anio": "siglo XIX", "u": "https://commons.wikimedia.org/wiki/File:Lonko-Kilapan-2.jpg", "lic": "Dominio público"},
   "pinto": {"a": "pinto.webp", "t": "Aníbal Pinto", "anio": "1877", "u": "https://www.memoriachilena.gob.cl/602/w3-article-85886.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
   "prat": {"a": "prat.webp", "t": "Arturo Prat", "anio": "siglo XIX", "u": "https://www.memoriachilena.gob.cl/602/w3-article-98303.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
   "grau": {"a": "grau.webp", "t": "Miguel Grau", "anio": "hacia 1879", "u": "https://www.memoriachilena.gob.cl/602/w3-article-70466.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
