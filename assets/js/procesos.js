@@ -1,6 +1,8 @@
 import { esc, contarEstudio } from './comun.js';
 import { aniosProceso, persona, hito, lista, fuentes, cita, enlacesPersonas, enlacesHitos } from './historia.js';
 
+// Procesos que ya tienen cápsula animada en /capsulas/.
+const CAPSULAS = ['emancipacion'];
 const main = document.getElementById('contenido');
 const p = PROCESOS.find(x => x.id === main.dataset.proceso);
 
@@ -13,7 +15,7 @@ if (p) {
     <p class="anios">${aniosProceso(p)}</p>
     <h1>${esc(p.t)}</h1>
     <p class="entrada">${esc(p.r)}</p>
-    ${temas.length ? `<p><a class="btn" href="#profundizar">Profundizar en ${temas.length} temas</a></p>` : ''}
+    <p>${CAPSULAS.includes(p.id) ? `<a class="btn" href="/capsulas/${p.id}/">Ver la cápsula animada</a> ` : ''}${temas.length ? `<a class="btn${CAPSULAS.includes(p.id) ? ' claro' : ''}" href="#profundizar">Profundizar en ${temas.length} temas</a>` : ''}</p>
   </div></section>
   <section class="banda"><div class="in ficha-cuerpo">
     <div class="relato"><h2>Qué sucedió</h2>${p.s.map(([t, l]) => `<h3>${esc(t)}</h3>${l.map(x => `<p>${cita(x, p.fu)}</p>`).join('')}`).join('')}
