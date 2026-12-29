@@ -43,6 +43,7 @@ function dibujarEscena(e, ant) {
   const g = $('gente'), antes = (ant?.gente || []).join(), ahora = (e.gente || []).join();
   if (antes !== ahora || !!ant?.versus !== !!e.versus) g.innerHTML = (e.gente || []).map(retrato).join('');
   g.classList.toggle('versus', !!e.versus);
+  escenario.classList.toggle('con-gente', escenario.classList.contains('dibujo') && !!e.gente?.length); escenario.style.setProperty('--gw', `${g.childElementCount ? (e.versus || escenario.clientWidth < 620 && escenario.classList.contains('con-gente') ? 1 : g.childElementCount) * (g.firstElementChild.offsetWidth + 16) : 0}px`); escenario.style.setProperty('--gh', `${g.offsetHeight + 16}px`);
   $('fecha').textContent = e.f || '';
   $('fecha').hidden = !e.f;
   $('aclara').textContent = e.nota || ''; $('aclara').hidden = !e.nota;

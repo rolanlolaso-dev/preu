@@ -8,6 +8,7 @@ const suave = t => t < 0 ? 0 : t > 1 ? 1 : t * t * (3 - 2 * t);
 const azar = n => { const x = Math.sin(n * 127.1) * 43758.5453; return x - Math.floor(x); };
 
 const CAPAS = [
+  ['planeta', 0.00024414, 0.12744141, 0.99951172, 0.70947266],
   ['mundo', .16101074, .30114746, .62768555, .69616699],
   ['norte', .28277588, .53131104, .3171997, .58294678],
   ['austral', .2861023, .61639404, .32775879, .68957519],
@@ -46,7 +47,7 @@ function enLinea(L, D, f) {
 
 export function crearMapa(lienzo, ELEMENTOS, base, alPintar = () => {}, capas = ['chile', 'centro']) {
   const g = lienzo.getContext('2d'), quieto = matchMedia('(prefers-reduced-motion:reduce)').matches;
-  const fotos = CAPAS.filter(([n]) => n === 'mundo' || capas.includes(n)).map(([n, ...c]) => { const i = new Image(); i.src = `${base}${n}.webp`; i.onload = () => pedir(); return { n, i, c }; });
+  const fotos = CAPAS.filter(([n]) => n === 'planeta' || n === 'mundo' || capas.includes(n)).map(([n, ...c]) => { const i = new Image(); i.src = `${base}${n}.webp`; i.onload = () => pedir(); return { n, i, c }; });
   let W = 1, H = 1, K = 1, dpr = 1, margenes = [{ l: 0, t: 0, r: 0, b: 0 }], caja = [-76, -44, -66, -26], cam = null, viaje = null, tinte = null, mar = '#ffcb2e', marDesde = mar, marT = 0, pend = 0;
   const vivos = new Map(); // id -> { e, t0, sale, fase, desde }
 
