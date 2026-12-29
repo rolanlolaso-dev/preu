@@ -1,8 +1,11 @@
 // Imágenes de la cápsula. a archivo en assets/capsulas/parlamentarismo/ · t título · autor · anio · lic licencia · u página de origen · o encuadre
 window.IMAGENES = {
+  "sanfuentes": {"a": "sanfuentes.webp", "t": "Juan Luis Sanfuentes", "autor": "autor no identificado", "anio": "hacia 1915", "u": "https://commons.wikimedia.org/wiki/File:Juan_Luis_Sanfuentes_Presidente_de_Chile_(2).jpg", "lic": "Dominio público"},
+  "jmontt": {"a": "jmontt.webp", "t": "Jorge Montt", "autor": "autor no identificado", "anio": "siglo XIX", "u": "https://commons.wikimedia.org/wiki/File:Jorge_Montt_%C3%81lvarez.jpg", "lic": "Dominio público"},
   "pmontt": {"a": "pmontt.webp", "t": "Pedro Montt", "anio": "hacia 1906", "u": "https://www.memoriachilena.gob.cl/602/w3-article-68357.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
   "barros": {"a": "barros.webp", "t": "Ramón Barros Luco", "autor": "autor no identificado", "anio": "hacia 1910", "u": "https://commons.wikimedia.org/wiki/File:Barros_Luco2.jpg", "lic": "Dominio público"},
   "recabarren": {"a": "recabarren.webp", "t": "Luis Emilio Recabarren", "anio": "1924", "u": "https://www.memoriachilena.gob.cl/602/w3-article-98737.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
+  "teresa": {"a": "teresa.webp", "t": "Teresa Flores", "autor": "Luis Pizarro, fotograma de una película", "anio": "1924", "lic": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:Teresa_Flores.jpg"},
   "labarca": {"a": "labarca.webp", "t": "Amanda Labarca, en un acto de 1949", "anio": "1949", "u": "https://www.memoriachilena.gob.cl/602/w3-article-75837.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
   "mistral": {"a": "mistral.webp", "t": "Gabriela Mistral", "anio": "1917", "u": "https://www.memoriachilena.gob.cl/602/w3-article-99062.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
   "alessandri": {"a": "alessandri.webp", "t": "Arturo Alessandri", "anio": "1920", "u": "https://www.memoriachilena.gob.cl/602/w3-article-80753.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},

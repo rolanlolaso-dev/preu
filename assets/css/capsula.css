@@ -223,3 +223,6 @@ button.pin:hover i{background:var(--amarillo)}
 .con-lamina #gente .lamina button,.con-lamina #gente .lamina.alta button{width:auto}.con-lamina #gente .lamina img{width:auto;height:58px}.con-lamina #gente:not(.versus) button{width:auto}.con-lamina #gente:not(.versus) li:not(.lamina) img,.con-lamina #gente:not(.versus) li:not(.lamina) i{width:50px;height:58px}.con-lamina #gente:not(.versus) span{display:none}
 .con-lamina #capa>:not(.esc-dos){padding:48px 14px calc(var(--gh) + 4px)}}
 .album button{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch}
+/* Celular: en las escenas de dos columnas los retratos van chicos y abajo; las listas largas, en una línea por paso */
+@media(max-width:820px){.con-gente:has(.esc-dos) #gente:not(.versus){flex-direction:row}.con-gente:has(.esc-dos) #gente:not(.versus) button{width:auto}.con-gente:has(.esc-dos) #gente:not(.versus) span{display:none}.con-gente:has(.esc-dos) #gente:not(.versus) li:not(.lamina) :is(img,i){width:42px;height:48px}
+#capa .esc-pasos li:nth-last-child(n+6),#capa .esc-pasos li:nth-last-child(n+6)~li{padding-bottom:6px}#capa .esc-pasos li:nth-last-child(n+6) :is(b,span),#capa .esc-pasos li:nth-last-child(n+6)~li :is(b,span){display:inline;margin-right:8px}}
