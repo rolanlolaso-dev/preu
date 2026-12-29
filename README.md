@@ -24,6 +24,7 @@ Importa el repositorio en https://vercel.com/new, deja «Framework Preset» en �
 | Historias de vida | `personajes/datos-vidas.js` |
 | Procesos históricos | `procesos/datos-procesos.js` |
 | Temas para profundizar | `procesos/datos-temas.js` |
+| Cápsulas animadas | `capsulas/<proceso>/guion.js` (textos, mapas y preguntas) e `imagenes.js` (retratos, pinturas y sus créditos) |
 | Historiadores | `historiadores/datos-historiadores.js` |
 | Nombres con que se reconoce a cada historiador en una fuente | `assets/js/autores.js` |
 | Preguntas | `datos/preguntas/` |
@@ -54,6 +55,10 @@ Los campos están explicados al inicio de cada archivo de datos. Las fichas, los
 Las citas se escriben dentro del texto: `{1}` o `{1,3}` enlaza a la primera o a la primera y tercera fuente de la lista de esa ficha, proceso, tema o historia. El mismo revisor avisa si un párrafo no tiene cita o si una fuente quedó sin usar.
 
 Los textos son propios y citan sus fuentes. No se copian párrafos de libros ni de sitios.
+
+## Editar cápsulas animadas
+
+Cada cápsula es una carpeta en `capsulas/`. Todo lo que se lee está en su `guion.js`: las escenas van en orden y al inicio del archivo se explica cada campo. Para cambiar un texto, una fecha o una pregunta basta con editar ahí. `imagenes.js` guarda el título, autor, licencia y enlace de cada imagen, que la cápsula muestra en Fuentes. El motor es común a todas: `assets/js/capsula.js` (pantallas y preguntas), `capsula-mapa.js` (mapa) y `capsula-escenas.js` (escenas dibujadas). Después de editar, ejecuta `node herramientas/revisar-capsulas.mjs`. Para que el botón aparezca en la página del proceso, agrega su `id` a `CAPSULAS` en `assets/js/procesos.js`.
 
 ## Editar historiadores
 

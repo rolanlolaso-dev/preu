@@ -1,0 +1,13 @@
+// Imágenes de la cápsula. a archivo en assets/capsulas/radicales/ · t título · autor · anio · lic licencia · u página de origen · o encuadre
+window.IMAGENES = {
+  "aguirre": {"a": "aguirre.webp", "t": "Pedro Aguirre Cerda", "anio": "1938", "u": "https://www.memoriachilena.gob.cl/602/w3-article-75401.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
+  "rios": {"a": "rios.webp", "t": "Juan Antonio Ríos", "autor": "autor no identificado", "anio": "hacia 1942", "u": "https://commons.wikimedia.org/wiki/File:Juan_Antonio_R%C3%ADos_(cropped).jpg", "lic": "Dominio público"},
+  "gonzalez": {"a": "gonzalez.webp", "t": "Gabriel González Videla", "autor": "autor no identificado", "anio": "1946", "u": "https://commons.wikimedia.org/wiki/File:Gabriel_Gonzalez_Videla.jpg", "lic": "Dominio público"},
+  "mistral": {"a": "mistral.webp", "t": "Gabriela Mistral", "anio": "1920", "u": "https://www.memoriachilena.gob.cl/602/w3-article-99061.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
+  "caffarena": {"a": "caffarena.webp", "t": "Elena Caffarena", "autor": "autor no identificado", "anio": "1928", "u": "https://commons.wikimedia.org/wiki/File:Srta._Elena_Caffarena_M..jpg", "lic": "Dominio público"},
+  "labarca": {"a": "labarca.webp", "t": "Amanda Labarca en la promulgación del voto femenino", "anio": "1949", "u": "https://www.memoriachilena.gob.cl/602/w3-article-75837.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
+  "nobel": {"a": "nobel.webp", "t": "Mistral recibe el Premio Nobel", "anio": "1945", "alt": "Gabriela Mistral recibe el premio de manos del rey de Suecia.", "u": "https://www.memoriachilena.gob.cl/602/w3-article-99063.html", "alta": 1, "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
+  "ibanez": {"a": "ibanez.webp", "t": "Carlos Ibáñez del Campo en uniforme", "anio": "hacia 1927", "u": "https://www.memoriachilena.gob.cl/602/w3-article-98757.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
+  "votofem": {"a": "votofem.webp", "t": "Irma Salas en la promulgación del voto femenino", "anio": "1949", "alt": "Una mujer lee un discurso frente a un micrófono.", "u": "https://www.memoriachilena.gob.cl/602/w3-article-75839.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
+  "neruda": {"a": "neruda.webp", "t": "Pablo Neruda, en 1963", "autor": "editorial Mondadori", "anio": "1963", "u": "https://commons.wikimedia.org/wiki/File:Pablo_Neruda_1963.jpg", "lic": "Dominio público"}
+};
