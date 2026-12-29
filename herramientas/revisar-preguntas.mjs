@@ -33,7 +33,12 @@ for (const banco of indice.bancos) {
     cuenta[q.tema] = (cuenta[q.tema] || 0) + 1;
   }
 }
-for (const e of indice.ensayos) if (!indice.bancos.includes(e.banco)) errores.push(`${e.titulo}: su banco no está en "bancos"`);
+for (const e of indice.ensayos) {
+  if (!e.preguntas) { if (!indice.bancos.includes(e.banco)) errores.push(`${e.titulo}: su banco no está en "bancos"`); continue; }
+  if (e.preguntas.length !== 65) errores.push(`${e.titulo}: tiene ${e.preguntas.length} preguntas y no 65`);
+  if (new Set(e.preguntas).size !== e.preguntas.length) errores.push(`${e.titulo}: repite una pregunta`);
+  for (const id of e.preguntas) if (!vistos.has(id)) errores.push(`${e.titulo}: la pregunta "${id}" no existe`);
+}
 console.log(`${vistos.size} preguntas:`, cuenta);
 if (errores.length) { console.error(errores.join('\n')); process.exit(1); }
 console.log('Sin errores.');

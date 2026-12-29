@@ -9,7 +9,10 @@ export async function cargar() {
   const bancos = await Promise.all(indice.bancos.map(b => json(RUTA + b)));
   // Los bancos de un proceso histórico marcan sus preguntas para poder practicarlo por separado.
   for (const b of bancos) if (b.proceso) for (const q of b.preguntas) q.proceso = b.proceso;
-  return { todas: bancos.flatMap(b => b.preguntas), procesos: bancos.filter(b => b.proceso).map(b => ({ id: b.proceso, t: b.titulo })), ensayos: indice.ensayos.map(e => ({ ...e, preguntas: bancos[indice.bancos.indexOf(e.banco)].preguntas })) };
+  const todas = bancos.flatMap(b => b.preguntas), porId = new Map(todas.map(q => [q.id, q]));
+  // Un ensayo es un banco completo (banco) o una lista de ids tomados de cualquier banco (preguntas).
+  const deEnsayo = e => e.preguntas ? e.preguntas.map(id => porId.get(id)) : bancos[indice.bancos.indexOf(e.banco)].preguntas;
+  return { todas, procesos: bancos.filter(b => b.proceso).map(b => ({ id: b.proceso, t: b.titulo })), ensayos: indice.ensayos.map(e => ({ ...e, preguntas: deEnsayo(e) })) };
 }
 export const errorCarga = el => { el.innerHTML = '<div class="aviso"><h3>No se pudieron cargar las preguntas</h3><p>Revisa tu conexión y vuelve a cargar la página.</p></div>'; };
 

@@ -1,6 +1,8 @@
 {
   "bancos": [
     "ensayo-01.json",
+    "ensayo-02.json",
+    "ensayo-03.json",
     "emancipacion.json",
     "organizacion.json",
     "conservador.json",
@@ -14,6 +16,8 @@
     "actual.json"
   ],
   "ensayos": [
-    { "id": "ensayo-01", "titulo": "Ensayo 1", "banco": "ensayo-01.json", "minutos": 120 }
+    {"id": "ensayo-01", "titulo": "Ensayo 1", "banco": "ensayo-01.json", "minutos": 120},
+    {"id": "ensayo-02", "titulo": "Ensayo 2", "preguntas": ["e2-c01", "concertacion-03", "e2-c02", "e2-c03", "actual-01", "e2-c04", "e2-c05", "actual-04", "e2-c06", "e2-c07", "actual-05", "e2-c08", "e2-c09", "e2-c10", "e2-m01", "e2-m02", "e2-m03", "e2-m04", "e2-m05", "organizacion-05", "organizacion-08", "conservador-01", "conservador-02", "conservador-06", "conservador-08", "liberal-01", "liberal-04", "liberal-05", "parlamentarismo-01", "parlamentarismo-04", "parlamentarismo-07", "e2-m06", "e2-m07", "e2-m08", "e2-m09", "e2-m10", "e2-m11", "presidencialismo-01", "presidencialismo-02", "presidencialismo-08", "radicales-02", "radicales-05", "radicales-07", "e2-m12", "e2-m13", "e2-m14", "e2-m15", "e2-m16", "proyectos-02", "proyectos-07", "proyectos-08", "dictadura-02", "dictadura-07", "dictadura-08", "concertacion-05", "conservador-03", "liberal-08", "parlamentarismo-05", "presidencialismo-06", "radicales-01", "proyectos-04", "dictadura-04", "dictadura-05", "concertacion-06", "actual-07"], "minutos": 120},
+    {"id": "ensayo-03", "titulo": "Ensayo 3", "preguntas": ["e3-c01", "concertacion-07", "e3-c02", "e3-c03", "concertacion-08", "e3-c04", "e3-c05", "actual-02", "e3-c06", "e3-c07", "actual-03", "e3-c08", "e3-c09", "actual-08", "e3-m01", "e3-m02", "e3-m03", "e3-m04", "e3-m05", "e3-m06", "emancipacion-06", "organizacion-01", "organizacion-03", "organizacion-04", "conservador-04", "conservador-05", "conservador-07", "liberal-02", "liberal-03", "liberal-07", "parlamentarismo-02", "parlamentarismo-03", "e3-m07", "e3-m08", "e3-m09", "e3-m10", "e3-m11", "parlamentarismo-08", "presidencialismo-04", "presidencialismo-07", "radicales-03", "radicales-04", "radicales-08", "e3-m12", "e3-m13", "e3-m14", "e3-m15", "e3-m16", "proyectos-01", "proyectos-03", "proyectos-06", "dictadura-01", "dictadura-06", "concertacion-01", "concertacion-04", "organizacion-02", "liberal-06", "parlamentarismo-06", "presidencialismo-03", "presidencialismo-05", "radicales-06", "proyectos-05", "dictadura-03", "concertacion-02", "actual-06"], "minutos": 120}
   ]
 }
