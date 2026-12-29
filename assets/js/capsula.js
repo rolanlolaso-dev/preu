@@ -25,7 +25,7 @@ const escenario = $('escenario'), panel = $('panel');
 /* ---------- Retratos y pinturas ---------- */
 const iniciales = n => n.replace(/^(Lord|José de) /, '').split(' ').filter(x => /^[A-ZÁÉÍÓÚÑ]/.test(x)).slice(0, 2).map(x => x[0]).join('');
 const foto = id => FOTOS[id] ? `<img src="${RUTA}${GUION.id}/${FOTOS[id].a}" alt="" style="object-position:${FOTOS[id].o || '50% 20%'}">` : `<i aria-hidden="true">${iniciales(GENTE[id].n)}</i>`;
-const lamina = (id, i) => `<li class="lamina" style="--i:${i}"><button type="button" data-lamina="${id}" aria-label="Ampliar: ${esc(FOTOS[id].t)}"><img src="${RUTA}${GUION.id}/${FOTOS[id].a}" alt="${esc(FOTOS[id].alt || '')}" style="object-position:${FOTOS[id].o || '50% 50%'}"><span>${esc(FOTOS[id].pie || FOTOS[id].t)}${FOTOS[id].anio ? `, ${esc(FOTOS[id].anio)}` : ''}</span></button></li>`;
+const lamina = (id, i) => `<li class="lamina${FOTOS[id].alta ? ' alta' : ''}" style="--i:${i}"><button type="button" data-lamina="${id}" aria-label="Ampliar: ${esc(FOTOS[id].t)}"><img src="${RUTA}${GUION.id}/${FOTOS[id].a}" alt="${esc(FOTOS[id].alt || '')}" style="object-position:${FOTOS[id].o || '50% 50%'}"><span>${esc(FOTOS[id].pie || FOTOS[id].t)}${FOTOS[id].anio ? `, ${esc(FOTOS[id].anio)}` : ''}</span></button></li>`;
 const retrato = (id, i) => !GENTE[id] ? (FOTOS[id] ? lamina(id, i) : '') : `<li style="--k:${BANDOS[GENTE[id].b]};--i:${i}"><button type="button" data-gente="${id}" aria-label="Ver quién es ${esc(GENTE[id].n)}">${foto(id)}<span><b>${esc(GENTE[id].n)}</b>${esc(GENTE[id].r)}</span></button></li>`;
 
 function dibujarEscena(e, ant) {
@@ -45,7 +45,7 @@ function dibujarEscena(e, ant) {
   const g = $('gente'), antes = (ant?.gente || []).join(), ahora = (e.gente || []).join();
   if (antes !== ahora || !!ant?.versus !== !!e.versus) g.innerHTML = (e.gente || []).map(retrato).join('');
   g.classList.toggle('versus', !!e.versus);
-  escenario.classList.toggle('con-gente', escenario.classList.contains('dibujo') && !!e.gente?.length); escenario.style.setProperty('--gw', `${g.childElementCount ? (e.versus || escenario.clientWidth < 620 && escenario.classList.contains('con-gente') ? 1 : g.childElementCount) * (g.firstElementChild.offsetWidth + 16) : 0}px`); escenario.style.setProperty('--gh', `${g.offsetHeight + 16}px`);
+  escenario.classList.toggle('con-gente', escenario.classList.contains('dibujo') && !!e.gente?.length); escenario.classList.toggle('con-lamina', escenario.classList.contains('con-gente') && !!g.querySelector('.lamina')); escenario.style.setProperty('--gw', `${g.childElementCount ? (e.versus || escenario.clientWidth < 620 && escenario.classList.contains('con-gente') ? 1 : g.childElementCount) * (g.firstElementChild.offsetWidth + 16) : 0}px`); escenario.style.setProperty('--gh', `${g.offsetHeight + 16}px`);
   $('fecha').textContent = e.f || '';
   $('fecha').hidden = !e.f;
   $('aclara').textContent = e.nota || ''; $('aclara').hidden = !e.nota;

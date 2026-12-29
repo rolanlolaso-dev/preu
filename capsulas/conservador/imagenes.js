@@ -1,1 +1,13 @@
-window.IMAGENES = {};
+// Imágenes de la cápsula. a archivo en assets/capsulas/conservador/ · t título · autor · anio · lic licencia · u página de origen · o encuadre
+window.IMAGENES = {
+  "portales": {"a": "portales.webp", "t": "Diego Portales", "anio": "siglo XIX", "u": "https://www.memoriachilena.gob.cl/602/w3-article-121260.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
+  "marianoegana": {"a": "marianoegana.webp", "t": "Mariano Egaña", "autor": "Raymond Monvoisin, Memoria Chilena", "anio": "siglo XIX", "u": "https://www.memoriachilena.gob.cl/602/w3-article-68012.html", "lic": "Patrimonio cultural común"},
+  "blanco": {"a": "blanco.webp", "t": "Manuel Blanco Encalada", "anio": "siglo XIX", "u": "https://www.memoriachilena.gob.cl/602/w3-article-100277.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
+  "bello": {"a": "bello.webp", "t": "Andrés Bello", "anio": "siglo XIX", "u": "https://www.memoriachilena.gob.cl/602/w3-article-100335.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
+  "lastarria": {"a": "lastarria.webp", "t": "José Victorino Lastarria", "autor": "Carlos Díaz, Memoria Chilena", "anio": "hacia 1855", "u": "https://www.memoriachilena.gob.cl/602/w3-article-99196.html", "lic": "Patrimonio cultural común"},
+  "bilbao": {"a": "bilbao.webp", "t": "Francisco Bilbao", "autor": "H. Meyer, Memoria Chilena", "anio": "1856", "u": "https://www.memoriachilena.gob.cl/602/w3-article-70129.html", "lic": "Patrimonio cultural común"},
+  "montt": {"a": "montt.webp", "t": "Manuel Montt", "anio": "siglo XIX", "u": "https://www.memoriachilena.gob.cl/602/w3-article-68206.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
+  "puerto": {"a": "puerto.webp", "t": "Valparaíso visto desde el mar", "autor": "Johann Moritz Rugendas, Memoria Chilena", "anio": "hacia 1840", "alt": "Dibujo de la bahía de Valparaíso con botes, barcos y cerros con casas.", "u": "https://www.memoriachilena.gob.cl/602/w3-article-67949.html", "lic": "Patrimonio cultural común"},
+  "patio": {"a": "patio.webp", "t": "Patio de la Universidad de Chile", "anio": "hacia 1900", "alt": "Patio interior de la casa central, con columnas y galerías en dos pisos.", "u": "https://www.memoriachilena.gob.cl/602/w3-article-68384.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"},
+  "plazaV": {"a": "plazav.webp", "t": "Plaza de Valdivia", "anio": "1877", "alt": "Plaza de Valdivia rodeada de casas de madera de dos pisos.", "u": "https://www.memoriachilena.gob.cl/602/w3-article-99613.html", "autor": "autor no identificado, Memoria Chilena", "lic": "Patrimonio cultural común"}
+};
