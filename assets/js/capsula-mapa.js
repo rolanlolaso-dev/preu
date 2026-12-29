@@ -9,8 +9,12 @@ const azar = n => { const x = Math.sin(n * 127.1) * 43758.5453; return x - Math.
 
 const CAPAS = [
   ['mundo', .16101074, .30114746, .62768555, .69616699],
+  ['norte', .28277588, .53131104, .3171997, .58294678],
+  ['austral', .2861023, .61639404, .32775879, .68957519],
   ['chile', .28471375, .57606506, .31666565, .63482667],
   ['centro', .29916382, .59292221, .31027603, .60457993],
+  ['araucania', .29277039, .60868835, .30444336, .62287140],
+  ['lima', .28499985, .53301048, .28722191, .53499985],
   ['chacabuco', .30327749, .59680271, .3039999, .59746504],
   ['santiago', .30291653, .59829521, .30422211, .59932709]
 ];
@@ -40,9 +44,9 @@ function enLinea(L, D, f) {
   return [L[i - 1][0] + (L[i][0] - L[i - 1][0]) * t, L[i - 1][1] + (L[i][1] - L[i - 1][1]) * t, i];
 }
 
-export function crearMapa(lienzo, ELEMENTOS, base, alPintar = () => {}) {
+export function crearMapa(lienzo, ELEMENTOS, base, alPintar = () => {}, capas = ['chile', 'centro']) {
   const g = lienzo.getContext('2d'), quieto = matchMedia('(prefers-reduced-motion:reduce)').matches;
-  const fotos = CAPAS.map(([n, ...c]) => { const i = new Image(); i.src = `${base}${n}.webp`; i.onload = () => pedir(); return { n, i, c }; });
+  const fotos = CAPAS.filter(([n]) => n === 'mundo' || capas.includes(n)).map(([n, ...c]) => { const i = new Image(); i.src = `${base}${n}.webp`; i.onload = () => pedir(); return { n, i, c }; });
   let W = 1, H = 1, K = 1, dpr = 1, margenes = [{ l: 0, t: 0, r: 0, b: 0 }], caja = [-76, -44, -66, -26], cam = null, viaje = null, tinte = null, mar = '#ffcb2e', marDesde = mar, marT = 0, pend = 0;
   const vivos = new Map(); // id -> { e, t0, sale, fase, desde }
 
@@ -119,6 +123,7 @@ export function crearMapa(lienzo, ELEMENTOS, base, alPintar = () => {}) {
       const [x, y] = px(e.w), c = BANDOS[e.c] || BANDOS.neu, p = suave((t - v.t0 - (e.ret || 0)) / 380); if (p <= 0) return; a *= Math.min(1, p * 2);
       const r = K * (e.tipo === 'batalla' ? 10 : e.r || 6) * (e.tipo === 'batalla' ? 1.6 - .6 * p : p);
       g.globalAlpha = a; g.fillStyle = c; g.strokeStyle = '#fffaf3'; g.lineWidth = 2.5; g.beginPath(); g.arc(x, y, r, 0, TAU); g.fill(); g.stroke();
+      if (e.num) { g.font = `800 ${Math.max(11, r * .72 | 0)}px Archivo,sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#fff'; g.fillText(e.num, x, y + 1); }
       if (e.tipo === 'batalla') { g.lineWidth = 2.4; g.lineCap = 'round'; g.beginPath(); g.moveTo(x - 4.5, y - 4.5); g.lineTo(x + 4.5, y + 4.5); g.moveTo(x + 4.5, y - 4.5); g.lineTo(x - 4.5, y + 4.5); g.stroke(); }
       if (e.tipo === 'pulso' && !quieto) { const f = (t / 1700) % 1; g.globalAlpha = a * (1 - f) * .8; g.strokeStyle = c; g.lineWidth = 3; g.beginPath(); g.arc(x, y, r + f * 24, 0, TAU); g.stroke(); }
       g.globalAlpha = 1; marcas.push([x - r, y - r, x + r, y + r, e.id]); rotulo(e, x, y, r, a);

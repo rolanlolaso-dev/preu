@@ -4,6 +4,7 @@ import { $, esc, guardarSesion, contarEstudio } from './comun.js';
 import { crearMapa, BANDOS } from './capsula-mapa.js';
 import { ESCENAS, CUADRO } from './capsula-escenas.js';
 
+Object.assign(BANDOS, GUION.bandos);
 const RUTA = '/assets/capsulas/', FOTOS = window.IMAGENES || {}, CLAVE = `capsula-${GUION.id}`;
 const rico = t => esc(t).replace(/\*([^*]+)\*/g, '<b>$1</b>');
 const plano = t => t.replace(/\*/g, '');
@@ -16,20 +17,21 @@ for (const p of GUION.partes) p.escenas.reduce((ant, e) => { if (e.mas) e.ver = 
 const vistos = p => GUION.partes.slice(0, p + 1).flatMap((q, i) => q.escenas.slice(0, i < p ? undefined : st.i + 1).flatMap(e => e.gente || []));
 
 const st = { p: -1, i: 0, resp: {}, inicio: 0 };
-const mapa = crearMapa($('lienzo'), MAPA, `${RUTA}mapas/`, colocarPines);
+const mapa = crearMapa($('lienzo'), MAPA, `${RUTA}mapas/`, colocarPines, GUION.capas);
 const escenario = $('escenario'), panel = $('panel');
 
 /* ---------- Retratos y pinturas ---------- */
 const iniciales = n => n.replace(/^(Lord|José de) /, '').split(' ').filter(x => /^[A-ZÁÉÍÓÚÑ]/.test(x)).slice(0, 2).map(x => x[0]).join('');
 const foto = id => FOTOS[id] ? `<img src="${RUTA}${GUION.id}/${FOTOS[id].a}" alt="" style="object-position:${FOTOS[id].o || '50% 20%'}">` : `<i aria-hidden="true">${iniciales(GENTE[id].n)}</i>`;
-const retrato = (id, i) => `<li style="--k:${BANDOS[GENTE[id].b]};--i:${i}"><button type="button" data-gente="${id}" aria-label="Ver quién es ${esc(GENTE[id].n)}">${foto(id)}<span><b>${esc(GENTE[id].n)}</b>${esc(GENTE[id].r)}</span></button></li>`;
+const lamina = (id, i) => `<li class="lamina" style="--i:${i}"><button type="button" data-lamina="${id}" aria-label="Ampliar: ${esc(FOTOS[id].t)}"><img src="${RUTA}${GUION.id}/${FOTOS[id].a}" alt="${esc(FOTOS[id].alt || '')}" style="object-position:${FOTOS[id].o || '50% 50%'}"><span>${esc(FOTOS[id].pie || FOTOS[id].t)}${FOTOS[id].anio ? `, ${esc(FOTOS[id].anio)}` : ''}</span></button></li>`;
+const retrato = (id, i) => !GENTE[id] ? (FOTOS[id] ? lamina(id, i) : '') : `<li style="--k:${BANDOS[GENTE[id].b]};--i:${i}"><button type="button" data-gente="${id}" aria-label="Ver quién es ${esc(GENTE[id].n)}">${foto(id)}<span><b>${esc(GENTE[id].n)}</b>${esc(GENTE[id].r)}</span></button></li>`;
 
 function dibujarEscena(e, ant) {
-  const esPar = e.esc && ant?.esc && e.esc.split(':')[0] === ant.esc.split(':')[0], capa = $('capa');
+  const esPar = e.esc && ant?.esc && e.esc.split(':')[0] === ant.esc.split(':')[0] && ant.d === e.d, capa = $('capa');
   escenario.classList.toggle('dibujo', !!e.esc && !e.cam || !!e.esc && !e.ver);
   if (!esPar || e.esc?.startsWith('bandera')) {
     capa.innerHTML = '';
-    if (e.esc) { const [n, f] = e.esc.split(':'); capa.innerHTML = ESCENAS[n](+(f || 1)); }
+    if (e.esc) { const [n, f] = e.esc.split(':'); capa.innerHTML = ESCENAS[n](+(f || 1), e.d, { w: escenario.clientWidth, h: escenario.clientHeight, foto: id => FOTOS[id] && `${RUTA}${GUION.id}/${FOTOS[id].a}`, fotos: FOTOS }); }
   }
   if (e.esc) {
     const [n, f] = e.esc.split(':'); capa.firstElementChild.dataset.fase = f || 1;
@@ -139,11 +141,12 @@ function mostrar(p, i, foco = true) {
   if (p < 0) {
     delete document.body.dataset.tipo; $('partes').hidden = true;
     pintarPortada(); $('capa').innerHTML = $('cuadro').innerHTML = $('gente').innerHTML = $('pines').innerHTML = ''; escenario.className = ''; $('fecha').hidden = $('aclara').hidden = true;
-    mapa.color(GUION.partes[0].mar, null); margenes(); mapa.ir([-79.5, -41.5, -66.5, -28.5]); mapa.ver(escenario.clientWidth < 620 ? ['stgo', 'valdivia', 'coquimbo'] : ['stgo', 'rancagua', 'chacabuco', 'valdivia', 'mendoza', 'coquimbo'], true);
+    mapa.color(GUION.partes[0].mar, null); margenes(); mapa.ir(GUION.portada.cam); mapa.ver(GUION.portada.ver, true);
     history.replaceState(null, '', location.pathname + location.search); return;
   }
   const q = parte(), e = q.escenas[i];
   document.body.style.setProperty('--mar', q.mar); document.body.dataset.parte = q.id;
+  const [r, v, a] = [1, 3, 5].map(j => parseInt(q.mar.slice(j, j + 2), 16)); document.body.classList.toggle('oscuro', r * .3 + v * .59 + a * .11 < 130);
   if (nuevaParte) mapa.color(q.mar, q.tono);
   $('parte').textContent = q.t; $('pie').hidden = false; $('escuchar').hidden = !voz;
   document.body.dataset.tipo = e.q && e.q !== 'mapa' ? 'pregunta' : e.fin ? 'fin' : 'relato'; $('partes').hidden = false;
@@ -161,7 +164,7 @@ function mostrar(p, i, foco = true) {
 function terminar(p) {
   const qs = p.escenas.filter(e => e.q && e.id && st.resp[e.id]?.fin), n = notas(p);
   guardado.hecho[p.id] = n; anotar();
-  if (qs.length) guardarSesion({ id: `${CLAVE}-${p.id}-${st.inicio}`, tipo: 'capsula', titulo: `Cápsula: ${p.t}`, fecha: Date.now(), segundos: Math.round((Date.now() - st.inicio) / 1000), respuestas: qs.map(e => ({ id: e.id, tema: 'chile', unidad: 'Chile durante el siglo XIX', letra: LETRAS[st.resp[e.id].el] || 'A', ok: st.resp[e.id].ok })) });
+  if (qs.length) guardarSesion({ id: `${CLAVE}-${p.id}-${st.inicio}`, tipo: 'capsula', titulo: `Cápsula: ${p.t}`, fecha: Date.now(), segundos: Math.round((Date.now() - st.inicio) / 1000), respuestas: qs.map(e => ({ id: e.id, tema: 'chile', unidad: GUION.unidad, letra: LETRAS[st.resp[e.id].el] || 'A', ok: st.resp[e.id].ok })) });
 }
 const avanzar = () => { const p = parte(); if (!p) return mostrar(0, 0); if (st.i < p.escenas.length - 1) mostrar(st.p, st.i + 1); else mostrar(GUION.partes[st.p + 1] ? st.p + 1 : -1, 0); };
 const volver = () => { if (st.p < 0) return; st.i ? mostrar(st.p, st.i - 1) : mostrar(-1, 0); };
@@ -177,17 +180,18 @@ function hablar() {
 
 /* ---------- Ventanas ---------- */
 function abrir(html) { $('ventana').innerHTML = `<div>${html}<button type="button" class="btn" data-cerrar>Volver a la historia</button></div>`; $('ventana').showModal(); $('ventana').scrollTop = 0; }
-const credito = f => f ? `<p class="nota">Imagen: ${esc(f.t)}${f.autor ? `, ${esc(f.autor)}` : ''}${f.anio ? `, ${esc(f.anio)}` : ''}. ${f.lic ? `${esc(f.lic)}. ` : ''}${f.u ? `<a href="${esc(f.u)}" target="_blank" rel="noopener">Ver original</a>` : ''}</p>` : '<p class="nota">Sin retrato confirmado de uso libre.</p>';
+const credito = f => f ? `<p class="nota">Imagen: ${esc(f.t)}${f.autor ? `, ${esc(f.autor)}` : ''}${f.anio ? `, ${esc(f.anio)}` : ''}. ${f.lic ? `${esc(f.lic)}. ` : ''}${f.u ? `<a href="${esc(f.u)}" target="_blank" rel="noopener">Ver original</a>` : ''}</p>` : '<p class="nota">No encontramos un retrato que se pueda usar libremente.</p>';
 function verPersona(id) {
   const g = GENTE[id];
   abrir(`<div class="persona" style="--k:${BANDOS[g.b]}"><div class="marco">${foto(id)}</div><div><h2>${esc(g.n)}</h2><p class="rol">${esc(g.r)}</p><p>${esc(g.d)}</p>${g.ficha ? `<p><a href="/personajes/#${g.ficha}">Leer su ficha completa</a></p>` : ''}${credito(FOTOS[id])}</div></div>`);
 }
+function verLamina(id) { const f = FOTOS[id]; abrir(`<figure class="grande"><img src="${RUTA}${GUION.id}/${f.a}" alt="${esc(f.alt || f.t)}"></figure><h2>${esc(f.pie || f.t)}</h2>${credito(f)}`); }
 function verGente() {
   const v = new Set(st.p < 0 ? [] : vistos(st.p)), ids = Object.keys(GENTE);
-  abrir(`<h2>Personajes de esta historia</h2><p>${v.size ? `Ya conociste a ${v.size} de ${ids.length}.` : `Son ${ids.length}. Los irás conociendo al avanzar.`} El color del marco indica el bando: <b style="color:${BANDOS.pat}">patriotas</b> y <b>realistas</b>.</p><ul class="album">${ids.map(id => retrato(id, 0).replace('<li ', `<li ${v.has(id) ? '' : 'class="nuevo" '}`)).join('')}</ul>`);
+  abrir(`<h2>Personajes de esta historia</h2><p>${v.size ? `Ya conociste a ${v.size} de ${ids.length}.` : `Son ${ids.length}. Los irás conociendo al avanzar.`} El color del marco indica el bando: ${GUION.leyenda.map(([b, t]) => `<b style="color:${BANDOS[b]}">${esc(t)}</b>`).join(', ')}.</p><ul class="album">${ids.map(id => retrato(id, 0).replace('<li ', `<li ${v.has(id) ? '' : 'class="nuevo" '}`)).join('')}</ul>`);
 }
 function verFuentes() {
-  abrir(`<h2>Fuentes y créditos</h2><h3>De dónde sale la historia</h3><ol>${enlaces(FUENTES.map((_, i) => i + 1))}</ol><h3>Imágenes</h3><p>En estos años no existía la fotografía. Las imágenes son retratos, grabados y pinturas, muchas hechas décadas después de los hechos.</p>${Object.keys(FOTOS).length ? `<ul>${Object.values(FOTOS).map(f => `<li>${f.u ? `<a href="${esc(f.u)}" target="_blank" rel="noopener">${esc(f.t)}</a>` : esc(f.t)}${f.autor ? `, ${esc(f.autor)}` : ''}${f.anio ? `, ${esc(f.anio)}` : ''}. ${esc(f.lic || '')}</li>`).join('')}</ul>` : ''}
+  abrir(`<h2>Fuentes y créditos</h2><h3>De dónde sale la historia</h3><ol>${enlaces(FUENTES.map((_, i) => i + 1))}</ol><h3>Imágenes</h3><p>${esc(GUION.imagenes)}</p>${Object.keys(FOTOS).length ? `<ul>${Object.values(FOTOS).map(f => `<li>${f.u ? `<a href="${esc(f.u)}" target="_blank" rel="noopener">${esc(f.t)}</a>` : esc(f.t)}${f.autor ? `, ${esc(f.autor)}` : ''}${f.anio ? `, ${esc(f.anio)}` : ''}. ${esc(f.lic || '')}</li>`).join('')}</ul>` : ''}
     <h3>Mapas</h3><p>Relieve dibujado con datos de elevación de Terrain Tiles (Mapzen, en AWS Open Data), que reúne SRTM, GMTED2010 y ETOPO1, entre otros. Las rutas y las posiciones de las batallas son esquemas aproximados.</p>`);
 }
 
@@ -201,6 +205,7 @@ document.addEventListener('click', ev => {
   else if (b.dataset.borrar !== undefined) { const e = parte().escenas[st.i]; delete st.resp[e.id]; pintarPanel(true); }
   else if (b.dataset.parte !== undefined) { st.p = -1; mostrar(+b.dataset.parte, 0); }
   else if (b.dataset.ir !== undefined) mostrar(st.p, +b.dataset.ir);
+  else if (b.dataset.lamina) verLamina(b.dataset.lamina);
   else if (b.dataset.gente) verPersona(b.dataset.gente);
   else if (b.dataset.cerrar !== undefined) $('ventana').close();
 });
@@ -209,7 +214,9 @@ addEventListener('keydown', ev => {
   if ($('ventana').open || ev.altKey || ev.ctrlKey || ev.metaKey) return;
   if (ev.key === 'ArrowRight') { ev.preventDefault(); avanzar(); } else if (ev.key === 'ArrowLeft') { ev.preventDefault(); volver(); }
 });
-new ResizeObserver(() => { margenes(parte()?.escenas[st.i]); mapa.medidas(); }).observe(escenario);
+new ResizeObserver(() => {
+  const e0 = parte()?.escenas[st.i]; if (e0?.esc?.startsWith('linea')) dibujarEscena(e0, null);
+  margenes(parte()?.escenas[st.i]); mapa.medidas(); }).observe(escenario);
 addEventListener('pagehide', callar);
 document.fonts?.ready.then(mapa.pedir);
 

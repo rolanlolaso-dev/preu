@@ -137,6 +137,9 @@ const VISTA = { chile: [-75.5, -42.6, -69, -29.2], centro: [-72.4, -35.8, -68.4,
 const GUION = {
   id: 'emancipacion', t: 'Emancipación', a: '1810-1823', volver: '/procesos/emancipacion/', practicar: '/practica/?proceso=emancipacion',
   lema: 'De jurar lealtad a un rey preso a fundar una república. Tres partes, una sola historia: avanza a tu ritmo y responde en el camino.',
+  unidad: 'Chile durante el siglo XIX', capas: ['chile', 'centro', 'chacabuco', 'santiago'], portada: { cam: [-79.5, -41.5, -66.5, -28.5], ver: ['stgo', 'valdivia', 'coquimbo', 'conce'] },
+  leyenda: [['pat', 'patriotas'], ['rea', 'realistas'], ['neu', 'otros']],
+  imagenes: 'En estos años no existía la fotografía. Las imágenes son retratos, grabados y pinturas, muchas hechas décadas después de los hechos. La excepción es Javiera Carrera, que vivió lo suficiente para que le tomaran un daguerrotipo.',
   partes: [
     { id: 'patria-vieja', t: 'Patria Vieja', a: '1810-1814', b: 'De la Primera Junta al desastre de Rancagua', mar: '#ffcb2e', escenas: [
       { f: '1808', t: 'Todo empieza lejos de Chile', x: ['Napoleón se apodera de España, destierra al rey *Fernando VII* y pone en el trono a su propio hermano, José.', 'Los españoles se levantan contra los franceses. Para gobernar mientras no está el rey, forman *juntas* en distintas ciudades.'], c: [1], cam: [-14, 34, 14, 52.5], ver: ['paris', 'madrid', 'invasion', 'prision'], gente: ['napoleon', 'fernando'] },
