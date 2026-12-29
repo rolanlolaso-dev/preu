@@ -2,7 +2,7 @@ import { esc, contarEstudio } from './comun.js';
 import { aniosProceso, persona, hito, lista, fuentes, cita, enlacesPersonas, enlacesHitos } from './historia.js';
 
 // Procesos que ya tienen cápsula animada en /capsulas/.
-const CAPSULAS = ['emancipacion', 'organizacion', 'conservador'];
+const CAPSULAS = ['emancipacion', 'organizacion', 'conservador', 'liberal'];
 const main = document.getElementById('contenido');
 const p = PROCESOS.find(x => x.id === main.dataset.proceso);
 
