@@ -222,3 +222,4 @@ button.pin:hover i{background:var(--amarillo)}
 @media(max-width:820px){.con-lamina #gente:not(.versus){flex-direction:row}#gente .lamina.alta button{width:92px}
 .con-lamina #gente .lamina button,.con-lamina #gente .lamina.alta button{width:auto}.con-lamina #gente .lamina img{width:auto;height:58px}.con-lamina #gente:not(.versus) button{width:auto}.con-lamina #gente:not(.versus) li:not(.lamina) img,.con-lamina #gente:not(.versus) li:not(.lamina) i{width:50px;height:58px}.con-lamina #gente:not(.versus) span{display:none}
 .con-lamina #capa>:not(.esc-dos){padding:48px 14px calc(var(--gh) + 4px)}}
+.album button{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch}
