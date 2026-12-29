@@ -3,6 +3,8 @@
 import { $, esc, guardarSesion, contarEstudio } from './comun.js';
 import { crearMapa, BANDOS } from './capsula-mapa.js';
 import { ESCENAS, CUADRO } from './capsula-escenas.js';
+// Dice si un color de fondo es claro, para elegir letra oscura o blanca.
+function claro(hex) { const [r, v, a] = [1, 3, 5].map(j => parseInt(hex.slice(j, j + 2), 16)); return r * .3 + v * .59 + a * .11 >= 130; }
 
 Object.assign(BANDOS, GUION.bandos);
 const RUTA = '/assets/capsulas/', FOTOS = window.IMAGENES || {}, CLAVE = `capsula-${GUION.id}`;
@@ -111,7 +113,7 @@ const notas = p => { const qs = p.escenas.filter(e => e.q && e.id); return { ok:
 function pintarPortada() {
   document.body.style.setProperty('--mar', GUION.partes[0].mar);
   panel.innerHTML = `<div class="hoja-cap portada-cap"><p class="anios">${esc(GUION.a.replace('-', ' a '))}</p><h1${GUION.t.split(" ").some(p => p.length > 12) ? " class=\"largo\"" : ""}>${esc(GUION.t)}</h1><p class="lema">${esc(GUION.lema)}</p>
-    <ol class="partes">${GUION.partes.map((p, i) => { const h = guardado.hecho[p.id]; return `<li><button type="button" data-parte="${i}" style="--k:${p.mar}"><i>${i + 1}</i><span><b>${esc(p.t)}</b><small>${esc(p.a.replace('-', ' a '))}. ${esc(p.b)}.</small>${h ? `<em>Terminada: ${h.ok} de ${h.n} correctas</em>` : ''}</span></button></li>`; }).join('')}</ol></div>`;
+    <ol class="partes">${GUION.partes.map((p, i) => { const h = guardado.hecho[p.id]; return `<li><button type="button" data-parte="${i}" style="--k:${p.mar};--n:${claro(p.mar) ? '#17181a' : '#fff'}"><i>${i + 1}</i><span><b>${esc(p.t)}</b><small>${esc(p.a.replace('-', ' a '))}. ${esc(p.b)}.</small>${h ? `<em>Terminada: ${h.ok} de ${h.n} correctas</em>` : ''}</span></button></li>`; }).join('')}</ol></div>`;
   $('parte').textContent = ''; $('avance').innerHTML = ''; $('pie').hidden = true; $('escuchar').hidden = true;
 }
 
@@ -147,7 +149,7 @@ function mostrar(p, i, foco = true) {
   }
   const q = parte(), e = q.escenas[i];
   document.body.style.setProperty('--mar', q.mar); document.body.dataset.parte = q.id;
-  const [r, v, a] = [1, 3, 5].map(j => parseInt(q.mar.slice(j, j + 2), 16)); document.body.classList.toggle('oscuro', r * .3 + v * .59 + a * .11 < 130);
+  document.body.classList.toggle('oscuro', !claro(q.mar));
   if (nuevaParte) mapa.color(q.mar, q.tono);
   $('parte').textContent = q.t; $('pie').hidden = false; $('escuchar').hidden = !voz;
   document.body.dataset.tipo = e.q && e.q !== 'mapa' ? 'pregunta' : e.fin ? 'fin' : 'relato'; $('partes').hidden = false;

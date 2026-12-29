@@ -39,7 +39,7 @@ const MAPA = {
 
 const GUION = {
   id: 'dictadura', t: 'Dictadura militar', a: '1973-1990', volver: '/procesos/dictadura/', practicar: '/practica/?proceso=dictadura',
-  lema: 'Diecisiete años en que se persiguió a miles de personas y se cambió por completo la economía. Y cómo se salió de ahí con un lápiz.',
+  lema: 'Diecisiete años en que se persiguió a miles de personas y se cambió por completo la economía. Terminaron con una votación.',
   unidad: 'Chile entre 1950 y 1990', capas: ['chile', 'centro', 'norte', 'austral', 'santiago'], portada: { cam: [-80, -56, -62, -17.5], ver: ['stgo', 'pisagua', 'conce', 'parenas'] },
   bandos: { reg: '#4b5a2a', dem: '#d41c4e', neu: '#3a3550' }, leyenda: [['reg', 'dictadura'], ['dem', 'víctimas, defensores y oposición'], ['neu', 'otros lugares']],
   imagenes: 'Casi todas las imágenes son fotografías de la época. Cada una indica su autor, si se conoce, y de dónde viene.',
