@@ -12,7 +12,8 @@ const FUENTES = [
   ['Mario Garcés, Tomando su sitio. El movimiento de pobladores de Santiago, 1957-1970 (LOM, 2002)'],
   ['Heidi Tinsman, La tierra para el que la trabaja. Género, sexualidad y movilizaciones campesinas en la Reforma Agraria chilena (LOM, 2009)'],
   ['Verónica Valdivia, Nacionales y gremialistas. El parto de la nueva derecha política chilena, 1964-1973 (LOM, 2008)'],
-  ['Biblioteca del Congreso Nacional, 50 años del golpe', 'https://www.bcn.cl/conmemoracion50-septiembre-1973/golpe_estado.html']
+  ['Biblioteca del Congreso Nacional, 50 años del golpe', 'https://www.bcn.cl/conmemoracion50-septiembre-1973/golpe_estado.html'],
+  ['Memoria Chilena: Poblamiento', 'https://www.memoriachilena.gob.cl/602/w3-article-93813.html']
 ];
 
 const GENTE = {
@@ -55,7 +56,7 @@ const GUION = {
     { id: 'desgaste', t: 'El modelo se agota', a: '1952-1964', b: 'Ibáñez, la CUT, La Victoria y Jorge Alessandri', mar: '#ffcb2e', escenas: [
       { f: '1952 a 1955', t: 'Los precios corren más rápido', x: ['*Carlos Ibáñez* promete barrer con la politiquería, pero cambia ministros sin parar.', 'La *inflación* llega a *88%* en 1955. Suben los sueldos para alcanzar los precios, y eso empuja otra alza.'], c: [1], esc: 'pasos', d: { t: 'La espiral de los precios', l: [['1', 'El Estado gasta más de lo que recibe'], ['2', 'Suben los precios'], ['3', 'Los trabajadores piden reajuste'], ['4', 'Suben otra vez los precios', 1]] }, gente: ['ibanez'] },
       { f: 'Febrero de 1953', t: 'Nace la CUT', x: ['Los sindicatos se unen en la *Central Única de Trabajadores*. La preside *Clotario Blest*, dirigente de los empleados públicos y cristiano.', 'Será la gran voz de los trabajadores hasta 1973.'], c: [4, 1], cam: [-71.3, -33.85, -70, -33.05], ver: ['stgoP'], gente: ['blest'] },
-      { f: '30 de octubre de 1957', t: 'La toma de La Victoria', x: ['De noche, más de mil familias del *Zanjón de la Aguada* ocupan un terreno vacío. Llevan palos, frazadas y una bandera.', 'Se organizan, reparten sitios y resisten. Así nace *La Victoria*.'], c: [10], cam: [-70.78, -33.55, -70.55, -33.4], ver: ['stgo', 'toma', 'victoria'], gente: ['victoriaF'] },
+      { f: '30 de octubre de 1957', t: 'La toma de La Victoria', x: ['Dos incendios dejan sin nada a familias de las callampas del *Zanjón de la Aguada*. De noche ocupan la chacra La Feria.', 'Se ordena desalojarlas, pero interviene el arzobispo *José María Caro* y se quedan. Así nace *La Victoria*.'], c: [14, 10], cam: [-70.78, -33.55, -70.55, -33.4], ver: ['stgo', 'toma', 'victoria'], gente: ['victoriaF'] },
       { f: '1958', t: 'Un papel que cambia todo', x: ['Antes cada partido imprimía sus votos y el patrón podía vigilar. La *cédula única* la imprime el Estado.', 'Comprar votos se vuelve mucho más difícil. Los campesinos pueden votar distinto que su patrón.'], c: [1, 4], esc: 'cambio', d: { ta: 'Antes', tb: 'Desde 1958', a: ['Votos impresos por cada partido', 'El patrón entrega el voto'], b: ['Una sola cédula oficial', 'Secreto efectivo', 'Más castigo al fraude'] } },
       { f: '1958 a 1964', t: 'Votan muchos más', x: ['En 1962 se facilita la inscripción. El electorado pasa de *1,2 millones a 2,9 millones*.', 'Muchos de los nuevos votantes son pobres de la ciudad y del campo. Los partidos tienen que hablarles.'], c: [1], esc: 'barras', d: { t: 'Personas inscritas para votar', l: [['1958', 1156576, '1.156.576'], ['1964', 2915114, '2.915.114', 1]], n: 'Según Collier y Sater.', max: 3600000 } },
       { q: 'alt', id: 'cap-py-01', t: 'La cédula única', p: '¿Qué consecuencia política tuvo la cédula única de 1958?', c: [1], a: [
